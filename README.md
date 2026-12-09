@@ -1,0 +1,17 @@
+# mtg_construction
+
+Notes and data for building Magic: The Gathering Commander decks.
+
+## Staples by colour identity
+Each file lists the manabase first (lands, then mana rocks) and then general staples, using EDHREC data filtered to the Upgraded and Optimized brackets. [METHOD.md](METHOD.md) explains how a staple is defined and where the data comes from.
+
+| Colours | Identity |
+|---|---|
+| — | [Colorless](staples/colorless.md) |
+| W · U · B · R · G | [Mono-White](staples/mono-white.md) · [Mono-Blue](staples/mono-blue.md) · [Mono-Black](staples/mono-black.md) · [Mono-Red](staples/mono-red.md) · [Mono-Green](staples/mono-green.md) |
+| Allied pairs | [Azorius WU](staples/azorius.md) · [Dimir UB](staples/dimir.md) · [Rakdos BR](staples/rakdos.md) · [Gruul RG](staples/gruul.md) · [Selesnya GW](staples/selesnya.md) |
+| Enemy pairs | [Orzhov WB](staples/orzhov.md) · [Izzet UR](staples/izzet.md) · [Golgari BG](staples/golgari.md) · [Boros RW](staples/boros.md) · [Simic GU](staples/simic.md) |
+| Shards | [Bant GWU](staples/bant.md) · [Esper WUB](staples/esper.md) · [Grixis UBR](staples/grixis.md) · [Jund BRG](staples/jund.md) · [Naya RGW](staples/naya.md) |
+| Wedges | [Abzan WBG](staples/abzan.md) · [Jeskai URW](staples/jeskai.md) · [Sultai BGU](staples/sultai.md) · [Mardu RWB](staples/mardu.md) · [Temur GUR](staples/temur.md) |
+| Four-colour | [Yore-Tiller (no G)](staples/yore-tiller.md) · [Glint-Eye (no W)](staples/glint-eye.md) · [Dune-Brood (no U)](staples/dune-brood.md) · [Ink-Treader (no B)](staples/ink-treader.md) · [Witch-Maw (no R)](staples/witch-maw.md) |
+| Five-colour | [WUBRG](staples/five-color.md) |
