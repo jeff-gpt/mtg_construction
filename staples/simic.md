@@ -12,6 +12,21 @@ Basic lands: Island 96%, Forest 96%.
 
 **Mana rocks**: Sol Ring 80% · Arcane Signet 63% · Simic Signet 28% · Talisman of Curiosity 21% · Thought Vessel 20% · Fellwar Stone 9.4% · Basalt Monolith 6.7% · Lotus Petal 6.6% · Commander's Sphere 6.3% · Chrome Mox 6.1% · then Mox Amber, Mana Vault, Brass Infiniscope
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Tropical Island
+- **Shocklands**: Breeding Pool
+- **Fetchlands** (finds the land types shown): Misty Rainforest (Island/Forest) · Flooded Strand (Island) · Polluted Delta (Island) · Wooded Foothills (Forest) · Windswept Heath (Forest) · Scalding Tarn (Island) · Verdant Catacombs (Forest)
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Yavimaya Coast
+- **Checklands** (untapped with duals and shocks): Hinterland Harbor
+- **Battlebond lands**: Rejuvenating Springs
+- **Horizon lands**: Waterlogged Grove
+- **Utility**: Boseiju, Who Endures · Otawara, Soaring City · Gaea's Cradle · Yavimaya, Cradle of Growth · Minamo, School at Water's Edge · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Curiosity · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Reliquary Tower (land) — Opt #2 (54%) / Upg #1 (55%)
@@ -47,3 +62,13 @@ Basic lands: Island 96%, Forest 96%.
 **Optimized-leaning**: Fierce Guardianship #7 · Worldly Tutor #10 · Mana Drain #15 · Mystic Remora #22 · Mystical Tutor #27 · Force of Will #29 · Crop Rotation #32 · Finale of Devastation #33 · Exploration #36 · Hullbreaker Horror #38 · Ancient Tomb (land) #39
 
 **Upgraded-leaning**: Rogue's Passage (land) #20 · Alchemist's Refuge (land) #24 · Negate #25 · Aesi, Tyrant of Gyre Strait #27 · Scute Swarm #29 · Hardened Scales #30 · Sakura-Tribe Elder #32 · Explore #35 · Mosswort Bridge (land) #36 · Garruk's Uprising #38 · Avenger of Zendikar #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 6,939 decks)
+_Source: edhrec.com/staples/simic/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Birds of Paradise 93% · 2. Fierce Guardianship 91% · 3. Mystic Remora 90% · 4. Force of Will 89% · 5. Rhystic Study 89% · 6. Boseiju, Who Endures 88% · 7. Finale of Devastation 86% · 8. Otawara, Soaring City 86% · 9. Flusterstorm 84% · 10. Ancient Tomb 83%
+Then: Llanowar Elves · Pact of Negation · Swan Song · Mental Misstep · Elvish Mystic · Force of Negation · Delighted Halfling · Mindbreak Trap · Fyndhorn Elves · Hullbreaker Horror · Thrasios, Triton Hero · Elvish Spirit Guide · Chord of Calling · Enduring Vitality · Gaea's Cradle · Seedborn Muse · Worldly Tutor · Phyrexian Metamorph · Consecrated Sphinx · Nature's Rhythm · Green Sun's Zenith · Endurance · The One Ring · Crop Rotation · An Offer You Can't Refuse · Faerie Mastermind · Cyclonic Rift · Veil of Summer · Mirage Mirror · Wan Shi Tong, Librarian
+
+**Not in the Upgraded/Optimized lists above**: Flusterstorm #9 · Pact of Negation #12 · Mental Misstep #14 · Force of Negation #16 · Delighted Halfling #17 · Mindbreak Trap #18 · Fyndhorn Elves #19 · Thrasios, Triton Hero #21 · Elvish Spirit Guide #22 · Chord of Calling #23 · Enduring Vitality #24 · Gaea's Cradle #25 · Phyrexian Metamorph #28 · Consecrated Sphinx #29 · Nature's Rhythm #30 · Green Sun's Zenith #31 · Endurance #32 · The One Ring #33 · Faerie Mastermind #36 · Veil of Summer #38 · Mirage Mirror #39 · Wan Shi Tong, Librarian #40
+<!-- cedh:end -->

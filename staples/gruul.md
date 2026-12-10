@@ -12,6 +12,20 @@ Basic lands: Forest 97%, Mountain 97%.
 
 **Mana rocks**: Sol Ring 77% · Arcane Signet 61% · Gruul Signet 22% · Talisman of Impulse 22% · Fellwar Stone 10% · Thought Vessel 10% · Thran Dynamo 7.6% · Herd Heirloom 7.3% · Mind Stone 6.4% · Cursed Mirror 6.2% · then Gilded Lotus, Commander's Sphere, Lotus Petal
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Taiga
+- **Shocklands**: Stomping Ground
+- **Fetchlands** (finds the land types shown): Wooded Foothills (Mountain/Forest) · Bloodstained Mire (Mountain) · Windswept Heath (Forest) · Scalding Tarn (Mountain) · Verdant Catacombs (Forest) · Arid Mesa (Mountain) · Misty Rainforest (Forest)
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Karplusan Forest
+- **Checklands** (untapped with duals and shocks): Rootbound Crag
+- **Battlebond lands**: Spire Garden
+- **Utility**: Sokenzan, Crucible of Defiance · Boseiju, Who Endures · Gaea's Cradle · Yavimaya, Cradle of Growth · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Impulse · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Beast Within — Opt #2 (48%) / Upg #1 (57%)
@@ -49,3 +63,13 @@ Basic lands: Forest 97%, Mountain 97%.
 **Optimized-leaning**: Ancient Tomb (land) #20 · Sylvan Library #23 · Gamble #24 · Aggravated Assault #26 · Eternal Witness #27 · Crop Rotation #31 · Fyndhorn Elves #35 · Veil of Summer #37 · Finale of Devastation #39
 
 **Upgraded-leaning**: Mosswort Bridge (land) #18 · Unnatural Growth #24 · Sakura-Tribe Elder #29 · Vandalblast #32 · Decimate #33 · The Great Henge #34 · Tamiyo's Safekeeping #35 · Xenagos, God of Revels #38 · Goreclaw, Terror of Qal Sisma #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 4,256 decks)
+_Source: edhrec.com/staples/gruul/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Ancient Tomb 91% · 2. Worldly Tutor 90% · 3. Boseiju, Who Endures 88% · 4. Jeska's Will 87% · 5. Gamble 87% · 6. Pyroblast 86% · 7. Red Elemental Blast 85% · 8. Deflecting Swat 85% · 9. Veil of Summer 85% · 10. Birds of Paradise 82%
+Then: Simian Spirit Guide · Elvish Spirit Guide · Delighted Halfling · Tinder Wall · Crop Rotation · Treasonous Ogre · Rite of Flame · Seething Song · Noxious Revival · Ragavan, Nimble Pilferer · Orcish Lumberjack · Eldritch Evolution · Underworld Breach · Pyretic Ritual · Gaea's Cradle · Dualcaster Mage · Food Chain · Twinflame · Desperate Ritual · Molten Duplication · Squee, the Immortal · City of Traitors · Wheel of Fortune · Hexing Squelcher · Eternal Witness · Lightning Bolt · Heat Shimmer · Electroduplicate · Force of Vigor · Hellkite Courser
+
+**Not in the Upgraded/Optimized lists above**: Pyroblast #6 · Red Elemental Blast #7 · Simian Spirit Guide #11 · Elvish Spirit Guide #12 · Tinder Wall #14 · Treasonous Ogre #16 · Rite of Flame #17 · Seething Song #18 · Noxious Revival #19 · Ragavan, Nimble Pilferer #20 · Orcish Lumberjack #21 · Eldritch Evolution #22 · Underworld Breach #23 · Pyretic Ritual #24 · Gaea's Cradle #25 · Dualcaster Mage #26 · Food Chain #27 · Twinflame #28 · Desperate Ritual #29 · Molten Duplication #30 · Squee, the Immortal #31 · City of Traitors #32 · Wheel of Fortune #33 · Hexing Squelcher #34 · Lightning Bolt #36 · Heat Shimmer #37 · Electroduplicate #38 · Force of Vigor #39 · Hellkite Courser #40
+<!-- cedh:end -->

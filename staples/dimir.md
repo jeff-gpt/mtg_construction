@@ -12,6 +12,20 @@ Basic lands: Island 97%, Swamp 97%.
 
 **Mana rocks**: Sol Ring 87% · Arcane Signet 84% · Talisman of Dominance 58% · Dimir Signet 58% · Fellwar Stone 31% · Thought Vessel 31% · Mind Stone 28% · Commander's Sphere 15% · Patchwork Banner 8.6% · Sky Diamond 7.4% · then Charcoal Diamond, Lotus Petal, Midnight Clock, The Soul Stone, Bender's Waterskin, Chrome Mox, Thran Dynamo, Mox Amber, Everflowing Chalice
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Underground Sea
+- **Shocklands**: Watery Grave
+- **Fetchlands** (finds the land types shown): Polluted Delta (Island/Swamp) · Flooded Strand (Island) · Bloodstained Mire (Swamp) · Marsh Flats (Swamp) · Scalding Tarn (Island) · Verdant Catacombs (Swamp) · Misty Rainforest (Island)
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Underground River
+- **Checklands** (untapped with duals and shocks): Drowned Catacomb
+- **Battlebond lands**: Morphic Pool
+- **Utility**: Otawara, Soaring City · Takenuma, Abandoned Mire · Minamo, School at Water's Edge · Urborg, Tomb of Yawgmoth · Phyrexian Tower · Bojuka Bog · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Dominance · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Counterspell — Opt #1 (61%) / Upg #1 (60%)
@@ -43,3 +57,13 @@ Basic lands: Island 97%, Swamp 97%.
 **Optimized-leaning**: Demonic Tutor #5 · Fierce Guardianship #6 · Vampiric Tutor #7 · Mystical Tutor #12 · Force of Will #19 · Mystic Remora #21 · Ancient Tomb (land) #27 · Force of Negation #28 · Dauthi Voidwalker #33 · Sensei's Divining Top #34 · Ornithopter #36 · Roaming Throne #37 · Thassa's Oracle #38 · Lim-Dûl's Vault #39 · Notion Thief #40
 
 **Upgraded-leaning**: Swiftfoot Boots #16 · Frantic Search #18 · Drown in the Loch #23 · Withering Torment #25 · Propaganda #27 · Kindred Discovery #30 · Pongify #31 · Gray Merchant of Asphodel #33 · Victimize #34 · Hullbreaker Horror #35 · Consuming Aberration #36 · Infernal Grasp #37 · Go for the Throat #38 · Reality Shift #39 · Singularity Rupture #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 5,706 decks)
+_Source: edhrec.com/staples/dimir/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Vampiric Tutor 91% · 2. Demonic Tutor 90% · 3. Thassa's Oracle 88% · 4. Force of Will 87% · 5. Rhystic Study 86% · 6. Mystic Remora 86% · 7. Fierce Guardianship 86% · 8. Dark Ritual 85% · 9. Demonic Consultation 84% · 10. Mystical Tutor 83%
+Then: Force of Negation · Otawara, Soaring City · Tainted Pact · Flusterstorm · Mental Misstep · Imperial Seal · Deadly Rollick · Orcish Bowmasters · Mindbreak Trap · An Offer You Can't Refuse · Opposition Agent · Swan Song · Ancient Tomb · Lim-Dûl's Vault · Pact of Negation · Brainstorm · Misdirection · Cyclonic Rift · The One Ring · Dauthi Voidwalker · Mockingbird · Commandeer · Dismember · Ornithopter · Changeling Outcast · Flare of Denial · Wishclaw Talisman · Snuff Out · Mana Drain · Cabal Ritual
+
+**Not in the Upgraded/Optimized lists above**: Demonic Consultation #9 · Tainted Pact #13 · Flusterstorm #14 · Mental Misstep #15 · Imperial Seal #16 · Orcish Bowmasters #18 · Mindbreak Trap #19 · Opposition Agent #21 · Pact of Negation #25 · Misdirection #27 · The One Ring #29 · Mockingbird #31 · Commandeer #32 · Dismember #33 · Flare of Denial #36 · Wishclaw Talisman #37 · Snuff Out #38 · Cabal Ritual #40
+<!-- cedh:end -->

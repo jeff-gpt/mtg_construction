@@ -12,6 +12,22 @@ Basic lands: Island 94%, Plains 92%, Swamp 92%.
 
 **Mana rocks**: Sol Ring 90% · Arcane Signet 88% · Talisman of Dominance 52% · Talisman of Progress 47% · Talisman of Hierarchy 47% · Fellwar Stone 33% · Orzhov Signet 29% · Dimir Signet 28% · Azorius Signet 27% · Thought Vessel 26% · then Commander's Sphere, Chromatic Lantern, Mind Stone, Lotus Petal, Chrome Mox, Mana Vault, Mox Opal, Relic of Legends, Decanter of Endless Water, Mox Diamond
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Tundra · Underground Sea · Scrubland
+- **Shocklands**: Hallowed Fountain · Watery Grave · Godless Shrine
+- **Fetchlands** (finds the land types shown): Flooded Strand (Plains/Island) · Polluted Delta (Island/Swamp) · Marsh Flats (Plains/Swamp) · Bloodstained Mire (Swamp) · Windswept Heath (Plains) · Scalding Tarn (Island) · Verdant Catacombs (Swamp) · Arid Mesa (Plains) · Misty Rainforest (Island)
+- **Triomes** (enter tapped, but fetchable): Raffine's Tower
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Adarkar Wastes · Underground River · Caves of Koilos
+- **Checklands** (untapped with duals and shocks): Glacial Fortress · Drowned Catacomb · Isolated Chapel
+- **Battlebond lands**: Sea of Clouds · Morphic Pool · Vault of Champions
+- **Horizon lands**: Silent Clearing
+- **Utility**: Eiganjo, Seat of the Empire · Otawara, Soaring City · Takenuma, Abandoned Mire · Minamo, School at Water's Edge · Urborg, Tomb of Yawgmoth · Phyrexian Tower · Bojuka Bog · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Progress · Talisman of Dominance · Talisman of Hierarchy · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Swords to Plowshares — Opt #1 (72%) / Upg #1 (69%)
@@ -46,3 +62,13 @@ Basic lands: Island 94%, Plains 92%, Swamp 92%.
 **Optimized-leaning**: Demonic Tutor #6 · Fierce Guardianship #7 · Enlightened Tutor #11 · Vampiric Tutor #12 · Teferi's Protection #13 · Force of Will #25 · The One Ring #28 · Ancient Tomb (land) #29 · Grand Abolisher #30 · Mystical Tutor #34 · Force of Negation #35 · Bolas's Citadel #38
 
 **Upgraded-leaning**: Baleful Strix #15 · Arcane Denial #18 · Damn #19 · Brainstorm #27 · Authority of the Consuls #30 · Despark #32 · Negate #35 · Supreme Verdict #36 · Phyrexian Arena #37 · Generous Gift #38 · Snuff Out #39 · Vindicate #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 10,374 decks)
+_Source: edhrec.com/staples/esper/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Rhystic Study 95% · 2. Demonic Tutor 94% · 3. Vampiric Tutor 93% · 4. Mystic Remora 92% · 5. Force of Will 92% · 6. Esper Sentinel 90% · 7. Thassa's Oracle 90% · 8. Enlightened Tutor 89% · 9. Dark Ritual 88% · 10. Ancient Tomb 87%
+Then: Silence · Demonic Consultation · Tainted Pact · Smothering Tithe · Swan Song · Force of Negation · Flusterstorm · Fierce Guardianship · Otawara, Soaring City · Orcish Bowmasters · Mental Misstep · Mindbreak Trap · Grand Abolisher · Swords to Plowshares · Lotho, Corrupt Shirriff · Imperial Seal · Pact of Negation · Ranger-Captain of Eos · An Offer You Can't Refuse · The One Ring · Mystical Tutor · Wishclaw Talisman · Opposition Agent · Cyclonic Rift · Voice of Victory · Gleaming Splendor · Drannith Magistrate · Urza's Saga · Borne Upon a Wind · Mockingbird
+
+**Not in the Upgraded/Optimized lists above**: Thassa's Oracle #7 · Silence #11 · Demonic Consultation #12 · Tainted Pact #13 · Flusterstorm #17 · Orcish Bowmasters #20 · Mental Misstep #21 · Mindbreak Trap #22 · Imperial Seal #26 · Pact of Negation #27 · Ranger-Captain of Eos #28 · Wishclaw Talisman #32 · Opposition Agent #33 · Voice of Victory #35 · Gleaming Splendor #36 · Drannith Magistrate #37 · Urza's Saga #38 · Borne Upon a Wind #39 · Mockingbird #40
+<!-- cedh:end -->

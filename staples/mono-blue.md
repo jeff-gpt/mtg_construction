@@ -12,6 +12,14 @@ Basic lands: Island 94%.
 
 **Mana rocks**: Sol Ring 84% · Arcane Signet 65% · Thought Vessel 51% · Mind Stone 34% · Sky Diamond 21% · Fellwar Stone 20% · Midnight Clock 18% · Everflowing Chalice 16% · Bender's Waterskin 13% · Thran Dynamo 13% · then Decanter of Endless Water, Lotus Petal, Gilded Lotus, Mana Vault, Basalt Monolith, Caged Sun, Mox Opal, Chrome Mox, Throne of Eldraine, Extraplanar Lens
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Utility**: Otawara, Soaring City · Minamo, School at Water's Edge · Mystic Sanctuary · Nykthos, Shrine to Nyx · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Sapphire Medallion · Fellwar Stone · Lion's Eye Diamond
+- **Basics**: mostly Island. Fetchlands only thin the deck or trigger landfall here.
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core** (in the top 40 for both brackets):
 - Counterspell — Opt #1 (72%) / Upg #1 (69%)
@@ -45,4 +53,14 @@ Basic lands: Island 94%.
 
 **Optimized-leaning**: Mystical Tutor #8 · Fierce Guardianship #9 · Force of Will #15 · Dramatic Reversal #20 · Isochron Scepter #22 · Force of Negation #25 · Urza's Saga (land) #29 · Sensei's Divining Top #32 · Thassa's Oracle #35 · Ancient Tomb (land) #36 · Muddle the Mixture #37 · The One Ring #38
 
-**Upgraded-leaning**: Aetherize #13 · Reality Shift #22 · Opt #25 · Preordain #26 · Laboratory Maniac #27 · Snap #31 · Archmage Emeritus #32 · Teferi's Ageless Insight #33 · Archmage's Charm #34 · Nykthos (land) #38 · Castle Vantress (land) #39 · War Room (land) #40
+**Upgraded-leaning**: Aetherize #13 · Reality Shift #22 · Opt #25 · Preordain #26 · Laboratory Maniac #27 · Snap #31 · Archmage Emeritus #32 · Teferi's Ageless Insight #33 · Archmage's Charm #34 · Nykthos, Shrine to Nyx (land) #38 · Castle Vantress (land) #39 · War Room (land) #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 5,256 decks)
+_Source: edhrec.com/staples/mono-blue/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Rhystic Study 88% · 2. Force of Will 88% · 3. Mystic Remora 87% · 4. Fierce Guardianship 86% · 5. Ancient Tomb 82% · 6. Force of Negation 80% · 7. Urza's Saga 79% · 8. Swan Song 79% · 9. Otawara, Soaring City 77% · 10. The One Ring 76%
+Then: Mystical Tutor · Flusterstorm · Pact of Negation · Mental Misstep · Dramatic Reversal · Cyclonic Rift · Mindbreak Trap · Mana Drain · An Offer You Can't Refuse · Isochron Scepter · Sensei's Divining Top · Minamo, School at Water's Edge · Fabricate · Whir of Invention · Hullbreaker Horror · Seat of the Synod · Sapphire Medallion · Inventors' Fair · Phyrexian Metamorph · Tezzeret the Seeker · Transmute Artifact · Muddle the Mixture · Faerie Mastermind · Manifold Key · Voltaic Key · Cephalid Coliseum · Tezzeret, Cruel Captain · Chain of Vapor · Mystic Sanctuary · City of Traitors
+
+**Not in the Upgraded/Optimized lists above**: Flusterstorm #12 · Pact of Negation #13 · Mental Misstep #14 · Mindbreak Trap #17 · Minamo, School at Water's Edge #22 · Whir of Invention #24 · Inventors' Fair #28 · Tezzeret the Seeker #30 · Transmute Artifact #31 · Faerie Mastermind #33 · Manifold Key #34 · Voltaic Key #35 · Cephalid Coliseum #36 · Tezzeret, Cruel Captain #37 · Chain of Vapor #38 · City of Traitors #40
+<!-- cedh:end -->

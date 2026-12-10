@@ -12,6 +12,22 @@ Basic lands: Forest 96%, Swamp 96%, Mountain 95%.
 
 **Mana rocks**: Sol Ring 81% · Arcane Signet 69% · Talisman of Resilience 13% · Fellwar Stone 11% · Talisman of Indulgence 11% · Talisman of Impulse 11% · Commander's Sphere 8.2% · Wickersmith's Tools 7.8% · Golgari Signet 7.5% · Gruul Signet 7.1% · then Rakdos Signet, Thought Vessel, Chromatic Lantern
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Badlands · Taiga · Bayou
+- **Shocklands**: Blood Crypt · Stomping Ground · Overgrown Tomb
+- **Fetchlands** (finds the land types shown): Bloodstained Mire (Swamp/Mountain) · Wooded Foothills (Mountain/Forest) · Verdant Catacombs (Swamp/Forest) · Polluted Delta (Swamp) · Windswept Heath (Forest) · Marsh Flats (Swamp) · Scalding Tarn (Mountain) · Arid Mesa (Mountain) · Misty Rainforest (Forest)
+- **Triomes** (enter tapped, but fetchable): Ziatora's Proving Ground
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Sulfurous Springs · Karplusan Forest · Llanowar Wastes
+- **Checklands** (untapped with duals and shocks): Dragonskull Summit · Rootbound Crag · Woodland Cemetery
+- **Battlebond lands**: Luxury Suite · Spire Garden · Undergrowth Stadium
+- **Horizon lands**: Nurturing Peatland
+- **Utility**: Takenuma, Abandoned Mire · Sokenzan, Crucible of Defiance · Boseiju, Who Endures · Urborg, Tomb of Yawgmoth · Phyrexian Tower · Bojuka Bog · Gaea's Cradle · Yavimaya, Cradle of Growth · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Indulgence · Talisman of Impulse · Talisman of Resilience · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Ignoble Hierarch — Opt #1 (61%) / Upg #1 (58%)
@@ -46,3 +62,13 @@ Basic lands: Forest 96%, Swamp 96%, Mountain 95%.
 **Optimized-leaning**: Demonic Tutor #4 · Vampiric Tutor #9 · Deflecting Swat #15 · Worldly Tutor #22 · Dark Ritual #26 · Deadly Rollick #27 · Ancient Tomb (land) #34 · Delighted Halfling #35 · Sylvan Safekeeper #36 · Abrupt Decay #37 · Azusa, Lost but Seeking #38 · Exploration #39
 
 **Upgraded-leaning**: Sakura-Tribe Elder #13 · Braids, Arisen Nightmare #17 · Putrefy #18 · Terminate #23 · Rampant Growth #24 · Exploration Broodship #29 · Horizon Explorer #30 · Oracle of Mul Daya #31 · Lightning Greaves #32 · Tear Asunder #33 · Chaos Warp #35 · Titania, Protector of Argoth #36
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 2,565 decks)
+_Source: edhrec.com/staples/jund/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Demonic Tutor 92% · 2. Vampiric Tutor 92% · 3. Birds of Paradise 88% · 4. Dark Ritual 87% · 5. Ignoble Hierarch 86% · 6. Ancient Tomb 81% · 7. Simian Spirit Guide 76% · 8. Veil of Summer 76% · 9. Deflecting Swat 75% · 10. Elvish Spirit Guide 75%
+Then: Boseiju, Who Endures · Imperial Seal · Worldly Tutor · Diabolic Intent · Culling the Weak · Underworld Breach · Ragavan, Nimble Pilferer · Hexing Squelcher · Pyroblast · Red Elemental Blast · Gamble · Crop Rotation · Culling Ritual · Tinder Wall · Orcish Bowmasters · Reanimate · Cabal Ritual · Deathrite Shaman · Entomb · Delighted Halfling · Shifting Woodland · Abrupt Decay · Eldritch Evolution · Gaea's Cradle · Emergence Zone · Rite of Flame · Orcish Lumberjack · Wishclaw Talisman · Noxious Revival · Ad Nauseam
+
+**Not in the Upgraded/Optimized lists above**: Simian Spirit Guide #7 · Veil of Summer #8 · Elvish Spirit Guide #10 · Imperial Seal #12 · Diabolic Intent #14 · Culling the Weak #15 · Underworld Breach #16 · Ragavan, Nimble Pilferer #17 · Hexing Squelcher #18 · Pyroblast #19 · Red Elemental Blast #20 · Gamble #21 · Culling Ritual #23 · Tinder Wall #24 · Orcish Bowmasters #25 · Cabal Ritual #27 · Deathrite Shaman #28 · Entomb #29 · Shifting Woodland #31 · Eldritch Evolution #33 · Gaea's Cradle #34 · Emergence Zone #35 · Rite of Flame #36 · Orcish Lumberjack #37 · Wishclaw Talisman #38 · Noxious Revival #39 · Ad Nauseam #40
+<!-- cedh:end -->

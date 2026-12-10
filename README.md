@@ -3,7 +3,7 @@
 Notes and data for building Magic: The Gathering Commander decks.
 
 ## Staples by colour identity
-Each file lists the manabase first (lands, then mana rocks) and then general staples, using EDHREC data filtered to the Upgraded and Optimized brackets. [METHOD.md](METHOD.md) explains how a staple is defined and where the data comes from.
+Each file lists the manabase first (lands, then mana rocks) and then general staples, using EDHREC data filtered to the Upgraded and Optimized brackets. Each file also has a price-insensitive manabase and the cEDH (bracket 5) staples, because this project ignores card price. [METHOD.md](METHOD.md) explains how a staple is defined and where the data comes from.
 
 | Colours | Identity |
 |---|---|

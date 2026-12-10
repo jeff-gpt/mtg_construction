@@ -14,6 +14,22 @@ Basic lands: Forest 87%, Plains 86%, Swamp 83%, Mountain 82%.
 
 **Mana rocks**: Sol Ring 78% · Arcane Signet 71% · Chromatic Lantern 31% · Fellwar Stone 31% · Commander's Sphere 12% · Chrome Mox 9.9% · Lotus Petal 8.8% · Mox Diamond 8.3% · Talisman of Conviction 6.7% · Talisman of Hierarchy 6.5% · then Relic of Legends, Talisman of Resilience, Gruul Signet, Talisman of Unity, Mana Vault, Talisman of Impulse, Boros Signet, Talisman of Indulgence, Mox Amber, Orzhov Signet
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Badlands · Taiga · Savannah · Scrubland · Bayou · Plateau
+- **Shocklands**: Blood Crypt · Stomping Ground · Temple Garden · Godless Shrine · Overgrown Tomb · Sacred Foundry
+- **Fetchlands** (finds the land types shown): Bloodstained Mire (Swamp/Mountain) · Wooded Foothills (Mountain/Forest) · Windswept Heath (Plains/Forest) · Marsh Flats (Plains/Swamp) · Verdant Catacombs (Swamp/Forest) · Arid Mesa (Plains/Mountain) · Flooded Strand (Plains) · Polluted Delta (Swamp) · Scalding Tarn (Mountain) · Misty Rainforest (Forest)
+- **Triomes** (enter tapped, but fetchable): Savai Triome · Indatha Triome · Ziatora's Proving Ground · Jetmir's Garden
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Sulfurous Springs · Karplusan Forest · Brushland · Caves of Koilos · Llanowar Wastes · Battlefield Forge
+- **Checklands** (untapped with duals and shocks): Dragonskull Summit · Rootbound Crag · Sunpetal Grove · Isolated Chapel · Woodland Cemetery · Clifftop Retreat
+- **Battlebond lands**: Luxury Suite · Spire Garden · Bountiful Promenade · Vault of Champions · Undergrowth Stadium · Spectator Seating
+- **Horizon lands**: Horizon Canopy · Silent Clearing · Nurturing Peatland · Sunbaked Canyon
+- **Utility**: Takenuma, Abandoned Mire · Sokenzan, Crucible of Defiance · Boseiju, Who Endures · Eiganjo, Seat of the Empire · Urborg, Tomb of Yawgmoth · Phyrexian Tower · Bojuka Bog · Gaea's Cradle · Yavimaya, Cradle of Growth · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Indulgence · Talisman of Impulse · Talisman of Unity · Talisman of Hierarchy · Talisman of Resilience · Talisman of Conviction · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Swords to Plowshares — Opt #1 (68%) / Upg #1 (59%)
@@ -49,3 +65,13 @@ Basic lands: Forest 87%, Plains 86%, Swamp 83%, Mountain 82%.
 **Optimized-leaning**: Demonic Tutor #3 · Vampiric Tutor #10 · Deflecting Swat #12 · Enlightened Tutor #13 · Worldly Tutor #16 · Sylvan Library #24 · Grand Abolisher #29 · Eladamri's Call #30 · Deathrite Shaman #33 · Ancient Tomb (land) #35 · Deadly Rollick #39
 
 **Upgraded-leaning**: Rampant Growth #20 · Annie Joins Up #26 · Flawless Maneuver #27 · Adeline, Resplendent Cathar #29 · Ruinous Ultimatum #30 · Champion of Lambholt #31 · Blasphemous Act #33 · Beast Within #35 · Ohran Frostfang #36 · Kodama's Reach #38 · Skullclamp #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 566 decks)
+_Source: edhrec.com/staples/dune-brood/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Demonic Tutor 95% · 2. Birds of Paradise 95% · 3. Vampiric Tutor 94% · 4. Esper Sentinel 91% · 5. Silence 90% · 6. Enlightened Tutor 90% · 7. Ignoble Hierarch 86% · 8. Deflecting Swat 86% · 9. Boseiju, Who Endures 86% · 10. Deathrite Shaman 83%
+Then: Ancient Tomb · Ranger-Captain of Eos · Orcish Bowmasters · Worldly Tutor · Gaea's Cradle · Diabolic Intent · Veil of Summer · Eldritch Evolution · Grand Abolisher · Finale of Devastation · Abrupt Decay · Swords to Plowshares · Birthing Pod · Voice of Victory · Kiki-Jiki, Mirror Breaker · Felidar Guardian · Pyroblast · Red Elemental Blast · Karmic Guide · Drannith Magistrate · Opposition Agent · Imperial Seal · Survival of the Fittest · Delighted Halfling · Lotho, Corrupt Shirriff · Crop Rotation · Chord of Calling · Mayhem Devil · Vivien on the Hunt · Ragavan, Nimble Pilferer
+
+**Not in the Upgraded/Optimized lists above**: Silence #5 · Ranger-Captain of Eos #12 · Orcish Bowmasters #13 · Gaea's Cradle #15 · Diabolic Intent #16 · Veil of Summer #17 · Eldritch Evolution #18 · Finale of Devastation #20 · Abrupt Decay #21 · Birthing Pod #23 · Voice of Victory #24 · Kiki-Jiki, Mirror Breaker #25 · Felidar Guardian #26 · Pyroblast #27 · Red Elemental Blast #28 · Karmic Guide #29 · Drannith Magistrate #30 · Opposition Agent #31 · Imperial Seal #32 · Survival of the Fittest #33 · Lotho, Corrupt Shirriff #35 · Crop Rotation #36 · Chord of Calling #37 · Mayhem Devil #38 · Vivien on the Hunt #39 · Ragavan, Nimble Pilferer #40
+<!-- cedh:end -->

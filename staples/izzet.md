@@ -12,6 +12,21 @@ Basic lands: Island 98%, Mountain 97%.
 
 **Mana rocks**: Sol Ring 86% · Arcane Signet 81% · Talisman of Creativity 54% · Izzet Signet 54% · Thought Vessel 35% · Fellwar Stone 32% · Mind Stone 22% · Resonating Lute 22% · Lotus Petal 14% · Commander's Sphere 12% · then Thran Dynamo, Mox Amber, Chrome Mox, Mana Vault, Midnight Clock, Tablet of Discovery, Mox Opal, Decanter of Endless Water, Cursed Mirror, Sky Diamond
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Volcanic Island
+- **Shocklands**: Steam Vents
+- **Fetchlands** (finds the land types shown): Scalding Tarn (Island/Mountain) · Flooded Strand (Island) · Polluted Delta (Island) · Bloodstained Mire (Mountain) · Wooded Foothills (Mountain) · Arid Mesa (Mountain) · Misty Rainforest (Island)
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Shivan Reef
+- **Checklands** (untapped with duals and shocks): Sulfur Falls
+- **Battlebond lands**: Training Center
+- **Horizon lands**: Fiery Islet
+- **Utility**: Otawara, Soaring City · Sokenzan, Crucible of Defiance · Minamo, School at Water's Edge · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Creativity · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Counterspell — Opt #1 (58%) / Upg #1 (57%)
@@ -47,3 +62,13 @@ Basic lands: Island 98%, Mountain 97%.
 **Optimized-leaning**: Mystical Tutor #7 · Rhystic Study #8 · Fierce Guardianship #9 · Deflecting Swat #14 · Mystic Remora #18 · Gitaxian Probe #24 · Gamble #25 · Mana Drain #27 · Force of Will #28 · Underworld Breach #34 · Otawara, Soaring City (land) #35
 
 **Upgraded-leaning**: Negate #15 · Swiftfoot Boots #17 · Big Score #19 · Mana Geyser #22 · Expressive Iteration #24 · Goblin Electromancer #27 · Guttersnipe #28 · Stormcatch Mentor #33 · Mizzix's Mastery #34 · Coruscation Mage #38 · Abrade #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 9,891 decks)
+_Source: edhrec.com/staples/izzet/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Fierce Guardianship 90% · 2. Mystic Remora 90% · 3. Deflecting Swat 88% · 4. Jeska's Will 86% · 5. Mystical Tutor 85% · 6. Gamble 85% · 7. Flusterstorm 84% · 8. Underworld Breach 82% · 9. Ancient Tomb 81% · 10. An Offer You Can't Refuse 80%
+Then: Mental Misstep · Rhystic Study · Simian Spirit Guide · Pact of Negation · Gitaxian Probe · Force of Will · Brain Freeze · Rite of Flame · Swan Song · Pyroblast · Otawara, Soaring City · Ragavan, Nimble Pilferer · Snap · Mindbreak Trap · Strike It Rich · Hexing Squelcher · Red Elemental Blast · Birgi, God of Storytelling · Force of Negation · Wheel of Fortune · Chain of Vapor · Frantic Search · Lightning Bolt · Borne Upon a Wind · The One Ring · Gut Shot · Curiosity · Cyclonic Rift · Pyretic Ritual · Windfall
+
+**Not in the Upgraded/Optimized lists above**: Flusterstorm #7 · Ancient Tomb #9 · Mental Misstep #11 · Simian Spirit Guide #13 · Pact of Negation #14 · Brain Freeze #17 · Rite of Flame #18 · Pyroblast #20 · Ragavan, Nimble Pilferer #22 · Mindbreak Trap #24 · Strike It Rich #25 · Hexing Squelcher #26 · Red Elemental Blast #27 · Birgi, God of Storytelling #28 · Force of Negation #29 · Wheel of Fortune #30 · Chain of Vapor #31 · Borne Upon a Wind #34 · The One Ring #35 · Gut Shot #36 · Pyretic Ritual #39
+<!-- cedh:end -->

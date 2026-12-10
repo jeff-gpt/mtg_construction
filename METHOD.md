@@ -18,6 +18,7 @@ For each of the 32 colour identities:
 | Lands | `/lands/{id}/popularity` | all |
 | Mana rocks | `/mana-rocks/{id}` | all |
 | Staples | `/staples/{id}/optimized` + `/staples/{id}/upgraded` | 4 + 3 |
+| cEDH staples | `/staples/{id}/cedh` (top 40, saved in `scripts/cedh_2026-12-10.txt`) | 5 |
 
 The staples pages do not include mana rocks (Sol Ring and others are on the rocks page). They do include utility lands, which are marked "(land)".
 
@@ -26,6 +27,13 @@ The top 40 of the Optimized (bracket 4) list and the top 40 of the Upgraded (bra
 - **Core**: in both top-40s, sorted by average rank. These are the most reliable staples for the colour identity.
 - **Optimized-leaning**: only in bracket 4. These are mostly tutors, free counterspells, fast mana, Ancient Tomb and The One Ring. Many of them are on Wizards' Game Changers list, which limits how many a deck can run in brackets 1–3.
 - **Upgraded-leaning**: only in bracket 3. These are more often ramp spells, value cards and commander-themed cards.
+
+## Price-insensitive additions
+This project is for theoretical deckbuilding, so card price is ignored. EDHREC inclusion rates undercount expensive cards: the original dual lands (Tundra, Underground Sea and the rest) rarely make the lists because they are on the Reserved List and cost hundreds of dollars each. Two sections make up for that:
+- **Price-insensitive manabase** (under Manabase in each file). This is built from rules in `scripts/price_insensitive.py`, not from EDHREC data. For each colour identity it lists every land cycle that fits: original duals, shocklands, fetchlands (with the land types each finds), triomes, any-colour lands, painlands, checklands, Battlebond and horizon lands, channel lands and other utility lands, then fast mana. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out.
+- **cEDH staples** (end of each file). These are the top 40 from EDHREC's bracket 5. Competitive decks are built with little regard for price, so this list is the closest data to "best cards ignoring cost". It is also full of combo pieces (Thassa's Oracle, Underworld Breach) and free interaction. Cards not already in the Upgraded/Optimized lists are called out separately.
+
+Re-run `python3 scripts/price_insensitive.py` after changing the rules or the cEDH data. It replaces its own blocks in place.
 
 ## Patterns across the 32 lists
 - **Universal**: Sol Ring (71–94%) and Arcane Signet in every identity. Command Tower (83–94%) in every multicolour identity, plus Exotic Orchard and Path of Ancestry in three or more colours. Lightning Greaves, Swiftfoot Boots, Reliquary Tower and Rogue's Passage show up almost everywhere.

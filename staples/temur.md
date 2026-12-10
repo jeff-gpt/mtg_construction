@@ -12,6 +12,22 @@ Basic lands: Forest 95%, Island 95%, Mountain 92%.
 
 **Mana rocks**: Sol Ring 82% · Arcane Signet 71% · Fellwar Stone 17% · Talisman of Creativity 16% · Talisman of Curiosity 15% · Talisman of Impulse 15% · Dragon's Hoard 11% · Lotus Petal 10% · Thought Vessel 9.7% · Chromatic Lantern 9.1% · then Simic Signet, Izzet Signet, Chrome Mox, Mox Amber, Gruul Signet, Mana Vault, Herd Heirloom, Carnelian Orb of Dragonkind, Commander's Sphere, Mox Diamond
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Taiga · Volcanic Island · Tropical Island
+- **Shocklands**: Stomping Ground · Steam Vents · Breeding Pool
+- **Fetchlands** (finds the land types shown): Wooded Foothills (Mountain/Forest) · Scalding Tarn (Island/Mountain) · Misty Rainforest (Island/Forest) · Flooded Strand (Island) · Polluted Delta (Island) · Bloodstained Mire (Mountain) · Windswept Heath (Forest) · Verdant Catacombs (Forest) · Arid Mesa (Mountain)
+- **Triomes** (enter tapped, but fetchable): Ketria Triome
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Karplusan Forest · Shivan Reef · Yavimaya Coast
+- **Checklands** (untapped with duals and shocks): Rootbound Crag · Sulfur Falls · Hinterland Harbor
+- **Battlebond lands**: Spire Garden · Training Center · Rejuvenating Springs
+- **Horizon lands**: Fiery Islet · Waterlogged Grove
+- **Utility**: Boseiju, Who Endures · Otawara, Soaring City · Sokenzan, Crucible of Defiance · Gaea's Cradle · Yavimaya, Cradle of Growth · Minamo, School at Water's Edge · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Impulse · Talisman of Creativity · Talisman of Curiosity · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Farseek — Opt #4 (44%) / Upg #1 (53%)
@@ -47,3 +63,13 @@ Basic lands: Forest 95%, Island 95%, Mountain 92%.
 **Optimized-leaning**: Fierce Guardianship #3 · Rhystic Study #5 · Worldly Tutor #9 · Mystical Tutor #20 · Mana Drain #24 · Swan Song #25 · Bloom Tender #26 · Ancient Tomb (land) #27 · Mystic Remora #28 · Eternal Witness #37 · Brainstorm #40
 
 **Upgraded-leaning**: Temur Battlecrier #20 · Growth Spiral #24 · Dragon Tempest #25 · Lathliss, Dragon Queen #26 · Arcane Denial #27 · Atarka, World Render #29 · Mosswort Bridge (land) #31 · Kessig Wolf Run (land) #33 · Sarkhan, Soul Aflame #35 · Rapid Hybridization #36 · Elemental Bond #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 7,315 decks)
+_Source: edhrec.com/staples/temur/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Birds of Paradise 92% · 2. Boseiju, Who Endures 86% · 3. Mystic Remora 84% · 4. Rhystic Study 83% · 5. Ancient Tomb 82% · 6. Fierce Guardianship 82% · 7. Deflecting Swat 80% · 8. Otawara, Soaring City 80% · 9. Gaea's Cradle 79% · 10. Force of Will 79%
+Then: Crop Rotation · Flusterstorm · Mental Misstep · Finale of Devastation · Pact of Negation · Mindbreak Trap · Veil of Summer · Chord of Calling · Eternal Witness · Snap · Elvish Spirit Guide · Delighted Halfling · Spellseeker · Hexing Squelcher · Noxious Revival · Shifting Woodland · Nature's Rhythm · Gamble · Swan Song · Cloud of Faeries · Enduring Vitality · Worldly Tutor · Badgermole Cub · Underworld Breach · Force of Negation · Minamo, School at Water's Edge · Wild Growth · Formidable Speaker · Brain Freeze · Emergence Zone
+
+**Not in the Upgraded/Optimized lists above**: Gaea's Cradle #9 · Force of Will #10 · Crop Rotation #11 · Flusterstorm #12 · Mental Misstep #13 · Finale of Devastation #14 · Pact of Negation #15 · Mindbreak Trap #16 · Veil of Summer #17 · Chord of Calling #18 · Snap #20 · Elvish Spirit Guide #21 · Spellseeker #23 · Hexing Squelcher #24 · Noxious Revival #25 · Shifting Woodland #26 · Nature's Rhythm #27 · Gamble #28 · Cloud of Faeries #30 · Enduring Vitality #31 · Badgermole Cub #33 · Underworld Breach #34 · Force of Negation #35 · Minamo, School at Water's Edge #36 · Wild Growth #37 · Formidable Speaker #38 · Brain Freeze #39 · Emergence Zone #40
+<!-- cedh:end -->

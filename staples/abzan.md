@@ -12,6 +12,22 @@ Basic lands: Forest 97%, Plains 96%, Swamp 95%.
 
 **Mana rocks**: Sol Ring 79% · Arcane Signet 67% · Talisman of Resilience 10% · Chromatic Lantern 9.9% · Orzhov Signet 9.9% · Selesnya Signet 9.8% · Talisman of Hierarchy 9.0% · Commander's Sphere 8.3% · Talisman of Unity 8.1% · Fellwar Stone 7.6% · then Staff of Compleation, Golgari Signet, Bag End Banquet
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Savannah · Scrubland · Bayou
+- **Shocklands**: Temple Garden · Godless Shrine · Overgrown Tomb
+- **Fetchlands** (finds the land types shown): Windswept Heath (Plains/Forest) · Marsh Flats (Plains/Swamp) · Verdant Catacombs (Swamp/Forest) · Flooded Strand (Plains) · Polluted Delta (Swamp) · Bloodstained Mire (Swamp) · Wooded Foothills (Forest) · Arid Mesa (Plains) · Misty Rainforest (Forest)
+- **Triomes** (enter tapped, but fetchable): Indatha Triome
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Brushland · Caves of Koilos · Llanowar Wastes
+- **Checklands** (untapped with duals and shocks): Sunpetal Grove · Isolated Chapel · Woodland Cemetery
+- **Battlebond lands**: Bountiful Promenade · Vault of Champions · Undergrowth Stadium
+- **Horizon lands**: Horizon Canopy · Silent Clearing · Nurturing Peatland
+- **Utility**: Eiganjo, Seat of the Empire · Takenuma, Abandoned Mire · Boseiju, Who Endures · Urborg, Tomb of Yawgmoth · Phyrexian Tower · Bojuka Bog · Gaea's Cradle · Yavimaya, Cradle of Growth · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Unity · Talisman of Hierarchy · Talisman of Resilience · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Swords to Plowshares — Opt #1 (69%) / Upg #1 (69%)
@@ -38,3 +54,13 @@ Basic lands: Forest 97%, Plains 96%, Swamp 95%.
 **Optimized-leaning**: Demonic Tutor #5 · Vampiric Tutor #13 · Teferi's Protection #16 · Smothering Tithe #18 · Sylvan Library #19 · Enlightened Tutor #21 · Crop Rotation #22 · Esper Sentinel #24 · Worldly Tutor #25 · Reanimate #28 · Avacyn's Pilgrim #29 · Field of the Dead (land) #31 · Shifting Woodland (land) #32 · Ancient Tomb (land) #33 · The One Ring #34 · Aura Shards #36 · The Gitrog Monster #37 · Ashnod's Altar #38 · Six #39 · Skullclamp #40
 
 **Upgraded-leaning**: Swiftfoot Boots #18 · Rampant Growth #19 · Beast Within #20 · Sakura-Tribe Elder #21 · Access Tunnel (land) #24 · Arbor Adherent #25 · Ripples of Undeath #26 · Rogue's Passage (land) #28 · Kodama's Reach #29 · Lightning Greaves #30 · Jaws of Defeat #31 · Sylvan Caryatid #32 · Dusk // Dawn #33 · Peregrin Took #34 · Despark #35 · Reliquary Tower (land) #36 · The Gaffer #37 · Treebeard, Gracious Host #38 · Samwise Gamgee #39 · The Battle of Bywater #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 2,432 decks)
+_Source: edhrec.com/staples/abzan/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Birds of Paradise 92% · 2. Boseiju, Who Endures 85% · 3. Vampiric Tutor 84% · 4. Orcish Bowmasters 82% · 5. Ranger-Captain of Eos 81% · 6. Delighted Halfling 81% · 7. Ancient Tomb 81% · 8. Gaea's Cradle 81% · 9. Opposition Agent 78% · 10. Avacyn's Pilgrim 76%
+Then: Elves of Deep Shadow · Crop Rotation · Drannith Magistrate · Deathrite Shaman · Chord of Calling · Esper Sentinel · Carrion Feeder · Phyrexian Tower · Deafening Silence · Sylvan Safekeeper · Demonic Tutor · Bloom Tender · Badgermole Cub · The Queen of Dale · Worldly Tutor · Shang-Chi, Master of Kung Fu · Nature's Rhythm · Archon of Emeria · Green Sun's Zenith · Devoted Druid · Enduring Vitality · Tyvar, Jubilant Brawler · Formidable Speaker · Aven Interrupter · Yavimaya, Cradle of Growth · Wall of Roots · Llanowar Elves · Swords to Plowshares · Grand Abolisher · Eidolon of Rhetoric
+
+**Not in the Upgraded/Optimized lists above**: Orcish Bowmasters #4 · Ranger-Captain of Eos #5 · Gaea's Cradle #8 · Opposition Agent #9 · Elves of Deep Shadow #11 · Drannith Magistrate #13 · Deathrite Shaman #14 · Chord of Calling #15 · Carrion Feeder #17 · Phyrexian Tower #18 · Deafening Silence #19 · Sylvan Safekeeper #20 · Bloom Tender #22 · Badgermole Cub #23 · The Queen of Dale #24 · Shang-Chi, Master of Kung Fu #26 · Nature's Rhythm #27 · Archon of Emeria #28 · Green Sun's Zenith #29 · Devoted Druid #30 · Enduring Vitality #31 · Tyvar, Jubilant Brawler #32 · Formidable Speaker #33 · Aven Interrupter #34 · Wall of Roots #36 · Llanowar Elves #37 · Grand Abolisher #39 · Eidolon of Rhetoric #40
+<!-- cedh:end -->

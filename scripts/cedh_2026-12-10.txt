@@ -1,0 +1,1347 @@
+# EDHREC cEDH (bracket 5) staples, top 40 per colour identity, fetched 2026-12-10, 2-year window.
+# Source: https://edhrec.com/staples/{slug}/cedh
+# Format: "@slug decks", then one card per line in rank order, "Card|NN" where EDHREC shows a %.
+
+@mono-white 1459
+Enlightened Tutor|87
+Swords to Plowshares|80
+Ancient Tomb|78
+Esper Sentinel|73
+Urza's Saga|73
+Silence|71
+Path to Exile|65
+Drannith Magistrate|58
+Smothering Tithe|58
+Grand Abolisher|57
+Eiganjo, Seat of the Empire
+The One Ring
+Gleaming Splendor
+Ranger-Captain of Eos
+Ancient Den
+Deafening Silence
+Vexing Bauble
+Ethersworn Canonist
+Archivist of Oghma
+Tezzeret, Cruel Captain
+Orim's Chant
+Pearl Medallion
+Recruiter of the Guard
+Walking Ballista
+Bilbo's Gambit
+Reprieve
+City of Traitors
+Blind Obedience
+Aven Mindcensor
+Inventors' Fair
+Touch the Spirit Realm
+Nykthos, Shrine to Nyx
+Voice of Victory
+Crystal Vein
+Mishra's Workshop
+Archon of Emeria
+Angel's Grace
+Land Tax
+Portable Hole
+Manifold Key
+
+@mono-blue 5256
+Rhystic Study|88
+Force of Will|88
+Mystic Remora|87
+Fierce Guardianship|86
+Ancient Tomb|82
+Force of Negation|80
+Urza's Saga|79
+Swan Song|79
+Otawara, Soaring City|77
+The One Ring|76
+Mystical Tutor
+Flusterstorm
+Pact of Negation
+Mental Misstep
+Dramatic Reversal
+Cyclonic Rift
+Mindbreak Trap
+Mana Drain
+An Offer You Can't Refuse
+Isochron Scepter
+Sensei's Divining Top
+Minamo, School at Water's Edge
+Fabricate
+Whir of Invention
+Hullbreaker Horror
+Seat of the Synod
+Sapphire Medallion
+Inventors' Fair
+Phyrexian Metamorph
+Tezzeret the Seeker
+Transmute Artifact
+Muddle the Mixture
+Faerie Mastermind
+Manifold Key
+Voltaic Key
+Cephalid Coliseum
+Tezzeret, Cruel Captain
+Chain of Vapor
+Mystic Sanctuary
+City of Traitors
+
+@mono-black 4674
+Dark Ritual|97
+Demonic Tutor|92
+Vampiric Tutor|90
+Cabal Ritual|86
+Ancient Tomb|82
+Reanimate|79
+Jet Medallion|78
+Culling the Weak|76
+Imperial Seal|75
+Urborg, Tomb of Yawgmoth|75
+Necropotence
+Phyrexian Tower
+Orcish Bowmasters
+Entomb
+Urza's Saga
+Beseech the Mirror
+Grim Tutor
+Bolas's Citadel
+Opposition Agent
+Deadly Rollick
+Gray Merchant of Asphodel
+Blood Pet
+Animate Dead
+Dauthi Voidwalker
+Sheoldred, the Apocalypse
+Wishclaw Talisman
+Nykthos, Shrine to Nyx
+Sensei's Divining Top
+Peer into the Abyss
+Sacrifice
+Buried Alive
+Praetor's Grasp
+Imp's Mischief
+Saw in Half
+Aetherflux Reservoir
+Lake of the Dead
+Crystal Vein
+The One Ring
+City of Traitors
+Dismember
+
+@mono-red 5042
+Jeska's Will|85
+Deflecting Swat|85
+Pyroblast|81
+Ancient Tomb|81
+Red Elemental Blast|80
+Simian Spirit Guide|76
+Urza's Saga|71
+Lightning Bolt|68
+The One Ring|60
+Abrade|59
+Untimely Malfunction
+Tibalt's Trickery
+Great Furnace
+Blood Moon
+Redirect Lightning
+Gamble
+Professional Face-Breaker
+Ragavan, Nimble Pilferer
+Vexing Bauble
+Rite of Flame
+Command Beacon
+Return the Favor
+Clock of Omens
+Chaos Warp
+Flare of Duplication
+Roaming Throne
+Treasure Vault
+Universal Automaton
+Xorn
+Dwarven Grunt
+Bloodfire Dwarf
+City of Traitors
+Maskwood Nexus
+Dwarven Scorcher
+Grafdigger's Cage
+Sculpting Steel
+Metallic Mimic
+Spark Mage
+Ruby Medallion
+Liberated Dwarf
+
+@mono-green 3289
+Crop Rotation|87
+Boseiju, Who Endures|87
+Green Sun's Zenith|86
+Finale of Devastation|86
+Yavimaya, Cradle of Growth|82
+Ancient Tomb|82
+Delighted Halfling|80
+Chord of Calling|79
+Gaea's Cradle|78
+Nature's Rhythm|71
+Elvish Spirit Guide
+Archdruid's Charm
+Ashaya, Soul of the Wild
+Allosaurus Shepherd
+Natural Order
+Shifting Woodland
+Endurance
+Worldly Tutor
+Sylvan Library
+Emergence Zone
+Eldritch Evolution
+Invasion of Ikoria
+Birds of Paradise
+Summoner's Pact
+Llanowar Elves
+Formidable Speaker
+Elvish Mystic
+Sylvan Safekeeper
+Veil of Summer
+Fyndhorn Elves
+Dryad Arbor
+Collector Ouphe
+Castle Garenbrig
+Force of Vigor
+Urza's Saga
+Eternal Witness
+Wild Growth
+Elvish Reclaimer
+City of Traitors
+Arbor Elf
+
+@colorless 749
+Forsaken Monument|95
+Mystic Forge|92
+Ancient Tomb|91
+Urza's Power Plant|91
+Urza's Tower|91
+Urza's Mine|91
+Urza's Saga|90
+The One Ring|87
+All Is Dust|87
+Sensei's Divining Top|86
+Inventors' Fair
+Metalworker
+Glaring Fleshraker
+Ugin, Eye of the Storms
+Manifold Key
+Urza's Workshop
+Voltaic Key
+Rings of Brighthearth
+Unwinding Clock
+Expedition Map
+Moonsilver Key
+Eldrazi Temple
+Kozilek's Command
+Clock of Omens
+Sculpting Steel
+Mishra's Workshop
+Echoes of Eternity
+Karn, the Great Creator
+War Room
+Liberator, Urza's Battlethopter
+Ugin's Labyrinth
+Wandering Archaic
+Tezzeret, Cruel Captain
+Sanctum of Ugin
+Fomori Vault
+Crystal Vein
+Deserted Temple
+Skittering Cicada
+Thespian's Stage
+Chimil, the Inner Sun
+
+@azorius 3228
+Rhystic Study|92
+Enlightened Tutor|90
+Mystic Remora|88
+Fierce Guardianship|88
+Force of Will|88
+Smothering Tithe|84
+Esper Sentinel|83
+Ancient Tomb|83
+Force of Negation|82
+Silence|82
+Otawara, Soaring City
+Swan Song
+Swords to Plowshares
+Flusterstorm
+Mental Misstep
+Urza's Saga
+The One Ring
+Cyclonic Rift
+Mindbreak Trap
+Mystical Tutor
+Pact of Negation
+Gleaming Splendor
+Teferi, Time Raveler
+Blind Obedience
+Drannith Magistrate
+An Offer You Can't Refuse
+Displacer Kitten
+Ranger-Captain of Eos
+Hullbreaker Horror
+Phyrexian Metamorph
+Grand Abolisher
+Minamo, School at Water's Edge
+Faerie Mastermind
+Wan Shi Tong, Librarian
+Path to Exile
+Mana Drain
+Grafdigger's Cage
+Archivist of Oghma
+Dramatic Reversal
+City of Traitors
+
+@dimir 5706
+Vampiric Tutor|91
+Demonic Tutor|90
+Thassa's Oracle|88
+Force of Will|87
+Rhystic Study|86
+Mystic Remora|86
+Fierce Guardianship|86
+Dark Ritual|85
+Demonic Consultation|84
+Mystical Tutor|83
+Force of Negation
+Otawara, Soaring City
+Tainted Pact
+Flusterstorm
+Mental Misstep
+Imperial Seal
+Deadly Rollick
+Orcish Bowmasters
+Mindbreak Trap
+An Offer You Can't Refuse
+Opposition Agent
+Swan Song
+Ancient Tomb
+Lim-Dûl's Vault
+Pact of Negation
+Brainstorm
+Misdirection
+Cyclonic Rift
+The One Ring
+Dauthi Voidwalker
+Mockingbird
+Commandeer
+Dismember
+Ornithopter
+Changeling Outcast
+Flare of Denial
+Wishclaw Talisman
+Snuff Out
+Mana Drain
+Cabal Ritual
+
+@rakdos 5316
+Dark Ritual|96
+Demonic Tutor|93
+Vampiric Tutor|91
+Deflecting Swat|88
+Red Elemental Blast|83
+Ancient Tomb|82
+Jeska's Will|82
+Pyroblast|82
+Simian Spirit Guide|79
+Ragavan, Nimble Pilferer|77
+Cabal Ritual
+Underworld Breach
+Rite of Flame
+Imperial Seal
+Gamble
+Orcish Bowmasters
+Hexing Squelcher
+Culling the Weak
+Birgi, God of Storytelling
+Deadly Rollick
+Wheel of Fortune
+Wishclaw Talisman
+Diabolic Intent
+Reanimate
+Flare of Duplication
+Dualcaster Mage
+Tainted Pact
+Pyretic Ritual
+Redirect Lightning
+Lightning Bolt
+Entomb
+Necropotence
+Final Fortune
+Desperate Ritual
+Saw in Half
+City of Traitors
+Opposition Agent
+Beseech the Mirror
+The One Ring
+Grinding Station
+
+@gruul 4256
+Ancient Tomb|91
+Worldly Tutor|90
+Boseiju, Who Endures|88
+Jeska's Will|87
+Gamble|87
+Pyroblast|86
+Red Elemental Blast|85
+Deflecting Swat|85
+Veil of Summer|85
+Birds of Paradise|82
+Simian Spirit Guide
+Elvish Spirit Guide
+Delighted Halfling
+Tinder Wall
+Crop Rotation
+Treasonous Ogre
+Rite of Flame
+Seething Song
+Noxious Revival
+Ragavan, Nimble Pilferer
+Orcish Lumberjack
+Eldritch Evolution
+Underworld Breach
+Pyretic Ritual
+Gaea's Cradle
+Dualcaster Mage
+Food Chain
+Twinflame
+Desperate Ritual
+Molten Duplication
+Squee, the Immortal
+City of Traitors
+Wheel of Fortune
+Hexing Squelcher
+Eternal Witness
+Lightning Bolt
+Heat Shimmer
+Electroduplicate
+Force of Vigor
+Hellkite Courser
+
+@selesnya 1838
+Birds of Paradise|84
+Boseiju, Who Endures|83
+Esper Sentinel|81
+Eladamri's Call|81
+Worldly Tutor|78
+Avacyn's Pilgrim|78
+Gaea's Cradle|78
+Enlightened Tutor|75
+Silence|75
+Ranger-Captain of Eos|75
+Crop Rotation
+Swords to Plowshares
+Finale of Devastation
+Delighted Halfling
+Elvish Spirit Guide
+Ancient Tomb
+Drannith Magistrate
+Green Sun's Zenith
+Llanowar Elves
+Chord of Calling
+Elvish Mystic
+Grand Abolisher
+Veil of Summer
+Fyndhorn Elves
+Badgermole Cub
+Formidable Speaker
+Yavimaya, Cradle of Growth
+Wild Growth
+Nature's Rhythm
+Endurance
+Sylvan Library
+Deafening Silence
+Legolas's Quick Reflexes
+Walking Ballista
+Kutzil, Malamet Exemplar
+Voice of Victory
+Collector Ouphe
+Path to Exile
+Carpet of Flowers
+Archivist of Oghma
+
+@orzhov 1666
+Demonic Tutor|89
+Dark Ritual|88
+Vampiric Tutor|87
+Esper Sentinel|84
+Swords to Plowshares|84
+Enlightened Tutor|83
+Ancient Tomb|79
+Silence|78
+Grand Abolisher|77
+Orcish Bowmasters|73
+Imperial Seal
+Ranger-Captain of Eos
+Smothering Tithe
+Opposition Agent
+Drannith Magistrate
+Archivist of Oghma
+Culling the Weak
+Animate Dead
+Entomb
+Diabolic Intent
+Deadly Rollick
+Lotho, Corrupt Shirriff
+Wishclaw Talisman
+Reanimate
+Path to Exile
+Voice of Victory
+Cabal Ritual
+The One Ring
+Necropotence
+Dauthi Voidwalker
+The Queen of Dale
+Urza's Saga
+Gleaming Splendor
+Phyrexian Tower
+Urborg, Tomb of Yawgmoth
+Beseech the Mirror
+Necromancy
+Orim's Chant
+Blind Obedience
+Dance of the Dead
+
+@izzet 9891
+Fierce Guardianship|90
+Mystic Remora|90
+Deflecting Swat|88
+Jeska's Will|86
+Mystical Tutor|85
+Gamble|85
+Flusterstorm|84
+Underworld Breach|82
+Ancient Tomb|81
+An Offer You Can't Refuse|80
+Mental Misstep
+Rhystic Study
+Simian Spirit Guide
+Pact of Negation
+Gitaxian Probe
+Force of Will
+Brain Freeze
+Rite of Flame
+Swan Song
+Pyroblast
+Otawara, Soaring City
+Ragavan, Nimble Pilferer
+Snap
+Mindbreak Trap
+Strike It Rich
+Hexing Squelcher
+Red Elemental Blast
+Birgi, God of Storytelling
+Force of Negation
+Wheel of Fortune
+Chain of Vapor
+Frantic Search
+Lightning Bolt
+Borne Upon a Wind
+The One Ring
+Gut Shot
+Curiosity
+Cyclonic Rift
+Pyretic Ritual
+Windfall
+
+@golgari 2860
+Demonic Tutor|89
+Dark Ritual|89
+Vampiric Tutor|86
+Birds of Paradise|79
+Boseiju, Who Endures|78
+Veil of Summer|78
+Worldly Tutor|76
+Ancient Tomb|75
+Deathrite Shaman|75
+Crop Rotation|73
+Abrupt Decay
+Elves of Deep Shadow
+Culling Ritual
+Culling the Weak
+Orcish Bowmasters
+Llanowar Elves
+Diabolic Intent
+Elvish Spirit Guide
+Assassin's Trophy
+Finale of Devastation
+Gaea's Cradle
+Delighted Halfling
+Imperial Seal
+Entomb
+Sylvan Library
+Elvish Mystic
+Cabal Ritual
+Green Sun's Zenith
+Opposition Agent
+Chord of Calling
+Fyndhorn Elves
+Reanimate
+Phyrexian Tower
+Necropotence
+Allosaurus Shepherd
+Yavimaya, Cradle of Growth
+Urborg, Tomb of Yawgmoth
+Shifting Woodland
+Nature's Rhythm
+Sylvan Safekeeper
+
+@boros 2620
+Esper Sentinel|87
+Deflecting Swat|84
+Ancient Tomb|84
+Enlightened Tutor|78
+Silence|77
+Ragavan, Nimble Pilferer|77
+Simian Spirit Guide|76
+Swords to Plowshares|76
+Grand Abolisher|75
+Ranger-Captain of Eos|72
+Drannith Magistrate
+Voice of Victory
+Archivist of Oghma
+Urza's Saga
+Imperial Recruiter
+Red Elemental Blast
+Ethersworn Canonist
+Hexing Squelcher
+Pyroblast
+Path to Exile
+Aven Mindcensor
+Professional Face-Breaker
+Gamble
+Deafening Silence
+Tataru Taru
+Jeska's Will
+Archon of Emeria
+City of Traitors
+Recruiter of the Guard
+Redirect Lightning
+Combat Celebrant
+Boromir, Warden of the Tower
+Magus of the Moon
+Smothering Tithe
+Sokenzan, Crucible of Defiance
+Blade Historian
+Ornithopter
+Eiganjo, Seat of the Empire
+Orim's Chant
+Loyal Apprentice
+
+@simic 6939
+Birds of Paradise|93
+Fierce Guardianship|91
+Mystic Remora|90
+Force of Will|89
+Rhystic Study|89
+Boseiju, Who Endures|88
+Finale of Devastation|86
+Otawara, Soaring City|86
+Flusterstorm|84
+Ancient Tomb|83
+Llanowar Elves
+Pact of Negation
+Swan Song
+Mental Misstep
+Elvish Mystic
+Force of Negation
+Delighted Halfling
+Mindbreak Trap
+Fyndhorn Elves
+Hullbreaker Horror
+Thrasios, Triton Hero
+Elvish Spirit Guide
+Chord of Calling
+Enduring Vitality
+Gaea's Cradle
+Seedborn Muse
+Worldly Tutor
+Phyrexian Metamorph
+Consecrated Sphinx
+Nature's Rhythm
+Green Sun's Zenith
+Endurance
+The One Ring
+Crop Rotation
+An Offer You Can't Refuse
+Faerie Mastermind
+Cyclonic Rift
+Veil of Summer
+Mirage Mirror
+Wan Shi Tong, Librarian
+
+@esper 10374
+Rhystic Study|95
+Demonic Tutor|94
+Vampiric Tutor|93
+Mystic Remora|92
+Force of Will|92
+Esper Sentinel|90
+Thassa's Oracle|90
+Enlightened Tutor|89
+Dark Ritual|88
+Ancient Tomb|87
+Silence
+Demonic Consultation
+Tainted Pact
+Smothering Tithe
+Swan Song
+Force of Negation
+Flusterstorm
+Fierce Guardianship
+Otawara, Soaring City
+Orcish Bowmasters
+Mental Misstep
+Mindbreak Trap
+Grand Abolisher
+Swords to Plowshares
+Lotho, Corrupt Shirriff
+Imperial Seal
+Pact of Negation
+Ranger-Captain of Eos
+An Offer You Can't Refuse
+The One Ring
+Mystical Tutor
+Wishclaw Talisman
+Opposition Agent
+Cyclonic Rift
+Voice of Victory
+Gleaming Splendor
+Drannith Magistrate
+Urza's Saga
+Borne Upon a Wind
+Mockingbird
+
+@grixis 11531
+Dark Ritual|96
+Demonic Tutor|96
+Vampiric Tutor|94
+Rhystic Study|94
+Mystic Remora|93
+Thassa's Oracle|92
+Underworld Breach|92
+Ancient Tomb|91
+Force of Will|91
+Demonic Consultation|89
+Tainted Pact
+Brain Freeze
+Mystical Tutor
+Flusterstorm
+Pact of Negation
+Gamble
+Simian Spirit Guide
+Cabal Ritual
+Mental Misstep
+Fierce Guardianship
+Imperial Seal
+Ragavan, Nimble Pilferer
+Deflecting Swat
+Borne Upon a Wind
+Wishclaw Talisman
+Rite of Flame
+Otawara, Soaring City
+Hexing Squelcher
+Necropotence
+An Offer You Can't Refuse
+Mindbreak Trap
+Chain of Vapor
+Swan Song
+Red Elemental Blast
+Wheel of Fortune
+Jeska's Will
+Valley Floodcaller
+Orcish Bowmasters
+Ad Nauseam
+Final Fortune
+
+@jund 2565
+Demonic Tutor|92
+Vampiric Tutor|92
+Birds of Paradise|88
+Dark Ritual|87
+Ignoble Hierarch|86
+Ancient Tomb|81
+Simian Spirit Guide|76
+Veil of Summer|76
+Deflecting Swat|75
+Elvish Spirit Guide|75
+Boseiju, Who Endures
+Imperial Seal
+Worldly Tutor
+Diabolic Intent
+Culling the Weak
+Underworld Breach
+Ragavan, Nimble Pilferer
+Hexing Squelcher
+Pyroblast
+Red Elemental Blast
+Gamble
+Crop Rotation
+Culling Ritual
+Tinder Wall
+Orcish Bowmasters
+Reanimate
+Cabal Ritual
+Deathrite Shaman
+Entomb
+Delighted Halfling
+Shifting Woodland
+Abrupt Decay
+Eldritch Evolution
+Gaea's Cradle
+Emergence Zone
+Rite of Flame
+Orcish Lumberjack
+Wishclaw Talisman
+Noxious Revival
+Ad Nauseam
+
+@naya 2593
+Birds of Paradise|86
+Esper Sentinel|83
+Enlightened Tutor|82
+Boseiju, Who Endures|80
+Delighted Halfling|78
+Worldly Tutor|78
+Ancient Tomb|77
+Silence|76
+Gaea's Cradle|75
+Ranger-Captain of Eos|70
+Finale of Devastation
+Elvish Spirit Guide
+Crop Rotation
+Grand Abolisher
+Simian Spirit Guide
+Chord of Calling
+Eladamri's Call
+Eldritch Evolution
+Swords to Plowshares
+Avacyn's Pilgrim
+Voice of Victory
+Deflecting Swat
+Ragavan, Nimble Pilferer
+Smothering Tithe
+Veil of Summer
+Red Elemental Blast
+Llanowar Elves
+Pyroblast
+Bloom Tender
+Nature's Rhythm
+Archivist of Oghma
+Badgermole Cub
+Sylvan Library
+Elvish Mystic
+Tinder Wall
+Gamble
+Hexing Squelcher
+Drannith Magistrate
+Kiki-Jiki, Mirror Breaker
+Imperial Recruiter
+
+@bant 4254
+Birds of Paradise|93
+Boseiju, Who Endures|88
+Noble Hierarch|88
+Force of Will|88
+Mystic Remora|87
+Rhystic Study|86
+Esper Sentinel|86
+Fierce Guardianship|86
+Gaea's Cradle|84
+Otawara, Soaring City|84
+Silence
+Enlightened Tutor
+Ancient Tomb
+Finale of Devastation
+Delighted Halfling
+Crop Rotation
+Flusterstorm
+Mindbreak Trap
+Mental Misstep
+Swan Song
+Ranger-Captain of Eos
+Chord of Calling
+Pact of Negation
+Emiel the Blessed
+Eternal Witness
+Voice of Victory
+Faerie Mastermind
+Force of Negation
+Nature's Rhythm
+Mockingbird
+Badgermole Cub
+Smothering Tithe
+Swords to Plowshares
+Grand Abolisher
+Kinnan, Bonder Prodigy
+Spellseeker
+Phyrexian Metamorph
+Veil of Summer
+Wargate
+Eldritch Evolution
+
+@abzan 2432
+Birds of Paradise|92
+Boseiju, Who Endures|85
+Vampiric Tutor|84
+Orcish Bowmasters|82
+Ranger-Captain of Eos|81
+Delighted Halfling|81
+Ancient Tomb|81
+Gaea's Cradle|81
+Opposition Agent|78
+Avacyn's Pilgrim|76
+Elves of Deep Shadow
+Crop Rotation
+Drannith Magistrate
+Deathrite Shaman
+Chord of Calling
+Esper Sentinel
+Carrion Feeder
+Phyrexian Tower
+Deafening Silence
+Sylvan Safekeeper
+Demonic Tutor
+Bloom Tender
+Badgermole Cub
+The Queen of Dale
+Worldly Tutor
+Shang-Chi, Master of Kung Fu
+Nature's Rhythm
+Archon of Emeria
+Green Sun's Zenith
+Devoted Druid
+Enduring Vitality
+Tyvar, Jubilant Brawler
+Formidable Speaker
+Aven Interrupter
+Yavimaya, Cradle of Growth
+Wall of Roots
+Llanowar Elves
+Swords to Plowshares
+Grand Abolisher
+Eidolon of Rhetoric
+
+@jeskai 3792
+Rhystic Study|93
+Enlightened Tutor|92
+Mystic Remora|91
+Force of Will|89
+Ancient Tomb|88
+Fierce Guardianship|88
+Underworld Breach|87
+Esper Sentinel|86
+Mystical Tutor|86
+Silence|86
+Deflecting Swat
+Brain Freeze
+Smothering Tithe
+Gamble
+Flusterstorm
+Sevinne's Reclamation
+Mental Misstep
+Otawara, Soaring City
+Swan Song
+Force of Negation
+Pact of Negation
+Jeska's Will
+Mindbreak Trap
+Intuition
+An Offer You Can't Refuse
+Ragavan, Nimble Pilferer
+Swords to Plowshares
+Gleaming Splendor
+Rite of Flame
+Ranger-Captain of Eos
+Simian Spirit Guide
+Borne Upon a Wind
+Chain of Vapor
+Pyroblast
+Red Elemental Blast
+The One Ring
+Gifts Ungiven
+Wheel of Fortune
+Into the Flood Maw
+Valley Floodcaller
+
+@sultai 5960
+Demonic Tutor|94
+Rhystic Study|93
+Vampiric Tutor|93
+Mystic Remora|92
+Birds of Paradise|92
+Thassa's Oracle|90
+Force of Will|90
+Dark Ritual|87
+Boseiju, Who Endures|86
+Ancient Tomb|84
+Tainted Pact
+Demonic Consultation
+Deathrite Shaman
+Flusterstorm
+Swan Song
+Fierce Guardianship
+Mental Misstep
+Otawara, Soaring City
+Mindbreak Trap
+Pact of Negation
+Force of Negation
+Imperial Seal
+Mystical Tutor
+Veil of Summer
+Orcish Bowmasters
+Culling Ritual
+Delighted Halfling
+Elvish Spirit Guide
+The One Ring
+Worldly Tutor
+Noxious Revival
+Borne Upon a Wind
+Opposition Agent
+Gaea's Cradle
+Crop Rotation
+Abrupt Decay
+Finale of Devastation
+Elves of Deep Shadow
+An Offer You Can't Refuse
+Necropotence
+
+@mardu 4462
+Demonic Tutor|94
+Vampiric Tutor|93
+Dark Ritual|92
+Esper Sentinel|89
+Enlightened Tutor|89
+Silence|87
+Ancient Tomb|87
+Grand Abolisher|85
+Underworld Breach|84
+Deflecting Swat|83
+Gamble
+Lotho, Corrupt Shirriff
+Ragavan, Nimble Pilferer
+Imperial Seal
+Diabolic Intent
+Orcish Bowmasters
+Ranger-Captain of Eos
+Voice of Victory
+Wishclaw Talisman
+Simian Spirit Guide
+Cabal Ritual
+Sevinne's Reclamation
+Culling the Weak
+Smothering Tithe
+Rite of Flame
+Final Fortune
+Pyroblast
+Beseech the Mirror
+Swords to Plowshares
+Hexing Squelcher
+Red Elemental Blast
+Necropotence
+Ad Nauseam
+Tainted Pact
+The Queen of Dale
+Entomb
+Reanimate
+Jeska's Will
+Tataru Taru
+Wheel of Fortune
+
+@temur 7315
+Birds of Paradise|92
+Boseiju, Who Endures|86
+Mystic Remora|84
+Rhystic Study|83
+Ancient Tomb|82
+Fierce Guardianship|82
+Deflecting Swat|80
+Otawara, Soaring City|80
+Gaea's Cradle|79
+Force of Will|79
+Crop Rotation
+Flusterstorm
+Mental Misstep
+Finale of Devastation
+Pact of Negation
+Mindbreak Trap
+Veil of Summer
+Chord of Calling
+Eternal Witness
+Snap
+Elvish Spirit Guide
+Delighted Halfling
+Spellseeker
+Hexing Squelcher
+Noxious Revival
+Shifting Woodland
+Nature's Rhythm
+Gamble
+Swan Song
+Cloud of Faeries
+Enduring Vitality
+Worldly Tutor
+Badgermole Cub
+Underworld Breach
+Force of Negation
+Minamo, School at Water's Edge
+Wild Growth
+Formidable Speaker
+Brain Freeze
+Emergence Zone
+
+@yore-tiller 5400
+Demonic Tutor|98
+Vampiric Tutor|97
+Mystic Remora|97
+Rhystic Study|97
+Force of Will|96
+Enlightened Tutor|96
+Underworld Breach|96
+Dark Ritual|96
+Esper Sentinel|95
+Silence|95
+Flusterstorm
+Brain Freeze
+Ancient Tomb
+Thassa's Oracle
+Tainted Pact
+Mental Misstep
+Fierce Guardianship
+Demonic Consultation
+Swan Song
+Pact of Negation
+Smothering Tithe
+Gamble
+Mystical Tutor
+Force of Negation
+Imperial Seal
+Deflecting Swat
+Sevinne's Reclamation
+Lotho, Corrupt Shirriff
+Ragavan, Nimble Pilferer
+Borne Upon a Wind
+Otawara, Soaring City
+Wishclaw Talisman
+Simian Spirit Guide
+Chain of Vapor
+Ranger-Captain of Eos
+Mindbreak Trap
+Grand Abolisher
+Ad Nauseam
+An Offer You Can't Refuse
+Cabal Ritual
+
+@glint-eye 1011
+Vampiric Tutor|96
+Demonic Tutor|96
+Rhystic Study|94
+Mystic Remora|93
+Birds of Paradise|92
+Thassa's Oracle|91
+Force of Will|91
+Tainted Pact|88
+Ancient Tomb|86
+Flusterstorm|86
+Underworld Breach
+Mental Misstep
+Demonic Consultation
+Dark Ritual
+Boseiju, Who Endures
+Brain Freeze
+Pact of Negation
+Hexing Squelcher
+Fierce Guardianship
+Deflecting Swat
+Deathrite Shaman
+Ignoble Hierarch
+Mystical Tutor
+Veil of Summer
+Imperial Seal
+Swan Song
+Mindbreak Trap
+Otawara, Soaring City
+Gamble
+Borne Upon a Wind
+Crop Rotation
+Ragavan, Nimble Pilferer
+Elvish Spirit Guide
+An Offer You Can't Refuse
+Simian Spirit Guide
+Culling Ritual
+Valley Floodcaller
+Noxious Revival
+Wishclaw Talisman
+Force of Negation
+
+@dune-brood 566
+Demonic Tutor|95
+Birds of Paradise|95
+Vampiric Tutor|94
+Esper Sentinel|91
+Silence|90
+Enlightened Tutor|90
+Ignoble Hierarch|86
+Deflecting Swat|86
+Boseiju, Who Endures|86
+Deathrite Shaman|83
+Ancient Tomb
+Ranger-Captain of Eos
+Orcish Bowmasters
+Worldly Tutor
+Gaea's Cradle
+Diabolic Intent
+Veil of Summer
+Eldritch Evolution
+Grand Abolisher
+Finale of Devastation
+Abrupt Decay
+Swords to Plowshares
+Birthing Pod
+Voice of Victory
+Kiki-Jiki, Mirror Breaker
+Felidar Guardian
+Pyroblast
+Red Elemental Blast
+Karmic Guide
+Drannith Magistrate
+Opposition Agent
+Imperial Seal
+Survival of the Fittest
+Delighted Halfling
+Lotho, Corrupt Shirriff
+Crop Rotation
+Chord of Calling
+Mayhem Devil
+Vivien on the Hunt
+Ragavan, Nimble Pilferer
+
+@ink-treader 1648
+Birds of Paradise|94
+Rhystic Study|94
+Mystic Remora|94
+Enlightened Tutor|93
+Force of Will|92
+Esper Sentinel|92
+Silence|90
+Fierce Guardianship|90
+Boseiju, Who Endures|89
+Deflecting Swat|86
+Flusterstorm
+Mental Misstep
+Mindbreak Trap
+Noble Hierarch
+Pact of Negation
+Swan Song
+Force of Negation
+Underworld Breach
+Otawara, Soaring City
+Gamble
+Brain Freeze
+Elvish Spirit Guide
+Ancient Tomb
+An Offer You Can't Refuse
+Sevinne's Reclamation
+Borne Upon a Wind
+Veil of Summer
+Simian Spirit Guide
+Smothering Tithe
+Mystical Tutor
+Ragavan, Nimble Pilferer
+Delighted Halfling
+Noxious Revival
+Ranger-Captain of Eos
+Intuition
+Crop Rotation
+Gaea's Cradle
+Gleaming Splendor
+Worldly Tutor
+Pyroblast
+
+@witch-maw 5013
+Demonic Tutor|97
+Rhystic Study|97
+Vampiric Tutor|96
+Birds of Paradise|95
+Mystic Remora|95
+Force of Will|94
+Esper Sentinel|93
+Silence|91
+Thassa's Oracle|89
+Enlightened Tutor|89
+Flusterstorm
+Swan Song
+Boseiju, Who Endures
+Smothering Tithe
+Ancient Tomb
+Mental Misstep
+Pact of Negation
+Tainted Pact
+Orcish Bowmasters
+Noble Hierarch
+Force of Negation
+Mindbreak Trap
+Lotho, Corrupt Shirriff
+Otawara, Soaring City
+Demonic Consultation
+Ranger-Captain of Eos
+Deathrite Shaman
+Fierce Guardianship
+Finale of Devastation
+Grand Abolisher
+Delighted Halfling
+Gaea's Cradle
+Kinnan, Bonder Prodigy
+Eldritch Evolution
+Veil of Summer
+Mockingbird
+Voice of Victory
+Imperial Seal
+Swords to Plowshares
+Devoted Druid
+
+@five-color 11828
+Demonic Tutor|92
+Vampiric Tutor|91
+Rhystic Study|87
+Mystic Remora|87
+Birds of Paradise|84
+Silence|82
+Esper Sentinel|80
+Enlightened Tutor|78
+Flusterstorm|78
+Ancient Tomb|77
+Force of Will
+Mental Misstep
+Fierce Guardianship
+Swan Song
+Boseiju, Who Endures
+Deflecting Swat
+Pact of Negation
+Mindbreak Trap
+Smothering Tithe
+Ignoble Hierarch
+Ragavan, Nimble Pilferer
+Noble Hierarch
+Lotho, Corrupt Shirriff
+Elvish Spirit Guide
+Deathrite Shaman
+Thassa's Oracle
+Underworld Breach
+Dark Ritual
+Tainted Pact
+Imperial Seal
+Demonic Consultation
+An Offer You Can't Refuse
+Brain Freeze
+Simian Spirit Guide
+Otawara, Soaring City
+Gleaming Splendor
+Orcish Bowmasters
+Mystical Tutor
+Delighted Halfling
+Sevinne's Reclamation

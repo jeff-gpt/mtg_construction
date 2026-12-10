@@ -12,6 +12,14 @@ Basic lands: Plains 94%.
 
 **Mana rocks**: Sol Ring 83% · Arcane Signet 59% · Mind Stone 27% · Marble Diamond 19% · Thought Vessel 16% · Throne of Eldraine 13% · The Mind Stone 12% · Patchwork Banner 11% · Heraldic Banner 11% · Fellwar Stone 10% · then Commander's Sphere, Nyx Lotus, Caged Sun, Thran Dynamo
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Utility**: Eiganjo, Seat of the Empire · Serra's Sanctum · Nykthos, Shrine to Nyx · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Pearl Medallion · Fellwar Stone · Lion's Eye Diamond
+- **Basics**: mostly Plains. Fetchlands only thin the deck or trigger landfall here.
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Swords to Plowshares — Opt #1 (83%) / Upg #1 (81%)
@@ -50,3 +58,13 @@ Basic lands: Plains 94%.
 **Optimized-leaning**: Ancient Tomb (land) #15 · Drannith Magistrate #21 · The One Ring #22 · Urza's Saga (land) #26 · Silence #31 · Rebuff the Wicked #34 · Archivist of Oghma #36 · Recruiter of the Guard #38
 
 **Upgraded-leaning**: Knight of the White Orchid #23 · Oketra's Monument #25 · Stroke of Midnight #28 · Sword of the Animist #32 · Soul Warden #34 · The Wind Crystal #38 · Sun Titan #39 · Castle Ardenvale (land) #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 1,459 decks)
+_Source: edhrec.com/staples/mono-white/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Enlightened Tutor 87% · 2. Swords to Plowshares 80% · 3. Ancient Tomb 78% · 4. Esper Sentinel 73% · 5. Urza's Saga 73% · 6. Silence 71% · 7. Path to Exile 65% · 8. Drannith Magistrate 58% · 9. Smothering Tithe 58% · 10. Grand Abolisher 57%
+Then: Eiganjo, Seat of the Empire · The One Ring · Gleaming Splendor · Ranger-Captain of Eos · Ancient Den · Deafening Silence · Vexing Bauble · Ethersworn Canonist · Archivist of Oghma · Tezzeret, Cruel Captain · Orim's Chant · Pearl Medallion · Recruiter of the Guard · Walking Ballista · Bilbo's Gambit · Reprieve · City of Traitors · Blind Obedience · Aven Mindcensor · Inventors' Fair · Touch the Spirit Realm · Nykthos, Shrine to Nyx · Voice of Victory · Crystal Vein · Mishra's Workshop · Archon of Emeria · Angel's Grace · Land Tax · Portable Hole · Manifold Key
+
+**Not in the Upgraded/Optimized lists above**: Gleaming Splendor #13 · Ranger-Captain of Eos #14 · Ancient Den #15 · Deafening Silence #16 · Vexing Bauble #17 · Ethersworn Canonist #18 · Tezzeret, Cruel Captain #20 · Orim's Chant #21 · Walking Ballista #24 · Bilbo's Gambit #25 · City of Traitors #27 · Blind Obedience #28 · Aven Mindcensor #29 · Inventors' Fair #30 · Touch the Spirit Realm #31 · Voice of Victory #33 · Crystal Vein #34 · Mishra's Workshop #35 · Archon of Emeria #36 · Angel's Grace #37 · Portable Hole #39 · Manifold Key #40
+<!-- cedh:end -->

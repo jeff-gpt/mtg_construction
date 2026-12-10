@@ -12,6 +12,21 @@ Basic lands: Swamp 98%, Plains 98%.
 
 **Mana rocks**: Sol Ring 84% · Arcane Signet 80% · Talisman of Hierarchy 54% · Orzhov Signet 52% · Fellwar Stone 23% · Mind Stone 21% · Thought Vessel 14% · Commander's Sphere 12% · The Soul Stone 5.8% · Pristine Talisman 5.3% · then Charcoal Diamond, Marble Diamond
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Scrubland
+- **Shocklands**: Godless Shrine
+- **Fetchlands** (finds the land types shown): Marsh Flats (Plains/Swamp) · Flooded Strand (Plains) · Polluted Delta (Swamp) · Bloodstained Mire (Swamp) · Windswept Heath (Plains) · Verdant Catacombs (Swamp) · Arid Mesa (Plains)
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Caves of Koilos
+- **Checklands** (untapped with duals and shocks): Isolated Chapel
+- **Battlebond lands**: Vault of Champions
+- **Horizon lands**: Silent Clearing
+- **Utility**: Eiganjo, Seat of the Empire · Takenuma, Abandoned Mire · Urborg, Tomb of Yawgmoth · Phyrexian Tower · Bojuka Bog · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Hierarchy · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Swords to Plowshares — Opt #1 (73%) / Upg #1 (68%)
@@ -48,3 +63,13 @@ Basic lands: Swamp 98%, Plains 98%.
 **Optimized-leaning**: Demonic Tutor #3 · Vampiric Tutor #8 · Exquisite Blood #10 · Teferi's Protection #13 · Enlightened Tutor #14 · Bolas's Citadel #19 · Deadly Rollick #32 · Bloodthirsty Conqueror #36 · Grand Abolisher #37 · Ancient Tomb (land) #40
 
 **Upgraded-leaning**: Despark #12 · Inkshield #17 · Swiftfoot Boots #19 · Deadly Dispute #23 · Generous Gift #30 · Village Rites #31 · Rogue's Passage (land) #33 · Pitiless Plunderer #34 · Elenda, the Dusk Rose #35 · Fracture #38
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 1,666 decks)
+_Source: edhrec.com/staples/orzhov/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Demonic Tutor 89% · 2. Dark Ritual 88% · 3. Vampiric Tutor 87% · 4. Esper Sentinel 84% · 5. Swords to Plowshares 84% · 6. Enlightened Tutor 83% · 7. Ancient Tomb 79% · 8. Silence 78% · 9. Grand Abolisher 77% · 10. Orcish Bowmasters 73%
+Then: Imperial Seal · Ranger-Captain of Eos · Smothering Tithe · Opposition Agent · Drannith Magistrate · Archivist of Oghma · Culling the Weak · Animate Dead · Entomb · Diabolic Intent · Deadly Rollick · Lotho, Corrupt Shirriff · Wishclaw Talisman · Reanimate · Path to Exile · Voice of Victory · Cabal Ritual · The One Ring · Necropotence · Dauthi Voidwalker · The Queen of Dale · Urza's Saga · Gleaming Splendor · Phyrexian Tower · Urborg, Tomb of Yawgmoth · Beseech the Mirror · Necromancy · Orim's Chant · Blind Obedience · Dance of the Dead
+
+**Not in the Upgraded/Optimized lists above**: Silence #8 · Orcish Bowmasters #10 · Imperial Seal #11 · Ranger-Captain of Eos #12 · Opposition Agent #14 · Drannith Magistrate #15 · Archivist of Oghma #16 · Culling the Weak #17 · Animate Dead #18 · Entomb #19 · Diabolic Intent #20 · Wishclaw Talisman #23 · Voice of Victory #26 · Cabal Ritual #27 · The One Ring #28 · Necropotence #29 · Dauthi Voidwalker #30 · The Queen of Dale #31 · Urza's Saga #32 · Gleaming Splendor #33 · Beseech the Mirror #36 · Necromancy #37 · Orim's Chant #38 · Dance of the Dead #40
+<!-- cedh:end -->

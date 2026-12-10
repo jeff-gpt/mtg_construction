@@ -12,6 +12,21 @@ Basic lands: Forest 98%, Plains 98%.
 
 **Mana rocks**: Sol Ring 76% · Arcane Signet 57% · Selesnya Signet 18% · Talisman of Unity 15% · Thought Vessel 8.2% · Patchwork Banner 7.4% · Commander's Sphere 6.0%
 
+<!-- price-insensitive:start -->
+### Price-insensitive manabase
+_Built from rules, not EDHREC data: the best lands and fast mana for this identity, ignoring cost. Banned cards (Mana Crypt, Jeweled Lotus, Dockside Extortionist) are left out._
+- **Original duals** (Reserved List, no drawback): Savannah
+- **Shocklands**: Temple Garden
+- **Fetchlands** (finds the land types shown): Windswept Heath (Plains/Forest) · Flooded Strand (Plains) · Wooded Foothills (Forest) · Marsh Flats (Plains) · Verdant Catacombs (Forest) · Arid Mesa (Plains) · Misty Rainforest (Forest)
+- **Any colour**: Command Tower · City of Brass · Mana Confluence · Exotic Orchard · Forbidden Orchard
+- **Painlands**: Brushland
+- **Checklands** (untapped with duals and shocks): Sunpetal Grove
+- **Battlebond lands**: Bountiful Promenade
+- **Horizon lands**: Horizon Canopy
+- **Utility**: Boseiju, Who Endures · Eiganjo, Seat of the Empire · Gaea's Cradle · Yavimaya, Cradle of Growth · Ancient Tomb · City of Traitors · Urza's Saga
+- **Fast mana** (Lion's Eye Diamond for combo; Mox Opal only with many artifacts): Sol Ring · Mana Vault · Grim Monolith · Chrome Mox · Mox Diamond · Lotus Petal · Arcane Signet · Fellwar Stone · Talisman of Unity · Lion's Eye Diamond
+<!-- price-insensitive:end -->
+
 ## Staples
 **Core**:
 - Swords to Plowshares — Opt #1 (75%) / Upg #1 (71%)
@@ -46,3 +61,13 @@ Basic lands: Forest 98%, Plains 98%.
 **Optimized-leaning**: Enlightened Tutor #4 · Worldly Tutor #8 · Sylvan Library #18 · Grand Abolisher #25 · Walking Ballista #29 · Heliod, Sun-Crowned #30 · Destiny Spinner #31 · Finale of Devastation #32 · Sterling Grove #33 · Eternal Witness #35 · Hall of Heliod's Generosity (land) #37 · Delighted Halfling #39
 
 **Upgraded-leaning**: Rogue's Passage (land) #14 · Rampant Growth #15 · Swiftfoot Boots #17 · Farseek #19 · Kodama's Reach #27 · Champion of Lambholt #28 · Akroma's Will #32 · Flawless Maneuver #34 · Austere Command #35 · Hardened Scales #38 · Lightning Greaves #39 · Felidar Retreat #40
+
+<!-- cedh:start -->
+## cEDH staples (bracket 5, 1,838 decks)
+_Source: edhrec.com/staples/selesnya/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
+
+**Top 40**: 1. Birds of Paradise 84% · 2. Boseiju, Who Endures 83% · 3. Esper Sentinel 81% · 4. Eladamri's Call 81% · 5. Worldly Tutor 78% · 6. Avacyn's Pilgrim 78% · 7. Gaea's Cradle 78% · 8. Enlightened Tutor 75% · 9. Silence 75% · 10. Ranger-Captain of Eos 75%
+Then: Crop Rotation · Swords to Plowshares · Finale of Devastation · Delighted Halfling · Elvish Spirit Guide · Ancient Tomb · Drannith Magistrate · Green Sun's Zenith · Llanowar Elves · Chord of Calling · Elvish Mystic · Grand Abolisher · Veil of Summer · Fyndhorn Elves · Badgermole Cub · Formidable Speaker · Yavimaya, Cradle of Growth · Wild Growth · Nature's Rhythm · Endurance · Sylvan Library · Deafening Silence · Legolas's Quick Reflexes · Walking Ballista · Kutzil, Malamet Exemplar · Voice of Victory · Collector Ouphe · Path to Exile · Carpet of Flowers · Archivist of Oghma
+
+**Not in the Upgraded/Optimized lists above**: Gaea's Cradle #7 · Silence #9 · Ranger-Captain of Eos #10 · Crop Rotation #11 · Elvish Spirit Guide #15 · Ancient Tomb #16 · Drannith Magistrate #17 · Green Sun's Zenith #18 · Chord of Calling #20 · Veil of Summer #23 · Fyndhorn Elves #24 · Badgermole Cub #25 · Formidable Speaker #26 · Nature's Rhythm #29 · Endurance #30 · Deafening Silence #32 · Legolas's Quick Reflexes #33 · Voice of Victory #36 · Collector Ouphe #37 · Carpet of Flowers #39 · Archivist of Oghma #40
+<!-- cedh:end -->
