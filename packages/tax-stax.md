@@ -11,7 +11,7 @@
 | Stopped by | Creature wipes (most pieces are creatures); opponents who stay on cheap creature spells |
 | Fits | Stax and control, brackets 3–5. In bracket 3, Drannith Magistrate and Grand Arbiter are Game Changers |
 | Shares pieces with | Pillow fort (taxes on attacking); taxing draw engines |
-| Played in | [Grand Arbiter v1](../decks/grand-arbiter-b4-v1.md) |
+| Played in | [Grand Arbiter v1.1](../decks/grand-arbiter-b4-v1.1.md) |
 
 ## How it works
 - **The taxes:** each opponent spell costs 1 or 2 more. Over turns 3–6 that's one fewer spell per opponent per turn.
@@ -19,5 +19,6 @@
 - **Payoffs:** Rhystic Study and Smothering Tithe ask opponents to pay again, on top of the tax. Usually they can't.
 
 ## Notes
+- **One symmetric tax, not two, in an artifact-heavy deck.** Thalia and Vryn Wingmare tax your own colourless rocks too, which no colour discount covers. Grand Arbiter v1.1 kept the cheaper Thalia and cut Vryn for Ranger-Captain of Eos.
 - **Avoid "spells per turn" locks with a combo finisher.** Rule of Law, Archon of Emeria, Ethersworn Canonist and Damping Sphere all stop loops that cast many spells, such as Dramatic Scepter.
 - **Avoid artifact-wide taxes in a rock-heavy deck.** Sphere of Resistance and Thorn of Amethyst hit your own colourless artifacts, which a white–blue cost reducer doesn't discount.

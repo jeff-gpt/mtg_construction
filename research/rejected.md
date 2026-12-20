@@ -28,3 +28,6 @@ Check this file before researching, so nothing is tested twice without a reason.
 | 2026-12-11 | Gush | Y'shtola v1.2 back-test | Free mana value 5, but bounces two of the deck's few Island-typed lands | a basics-heavy build |
 | 2026-12-11 | The Mindskinner | Y'shtola v1.2 back-test | Anti-synergy for burn: prevents her damage (turns it into mill) | a mill route is researched (see backlog: Mindcrank) |
 | 2026-12-11 | Small drain/draw engines (Psychosis Crawler, Queza, Gixian Puppeteer, Kang, Sygg, Indulging Patrician, Lunar Convocation) | Y'shtola v1.2 back-test | Small, no loop; her own end-step draw already covers Sygg's job | — |
+| 2026-12-20 | Vryn Wingmare | Grand Arbiter v1.1 | Worse for this deck: a second copy of Thalia's tax on the deck's 20 artifacts, at 3 mana; replaced by Ranger-Captain of Eos | the deck drops most of its artifacts |
+| 2026-12-20 | Monologue Tax | Grand Arbiter v1.1 | Pays only on an opponent's second spell each turn, which the stax pieces suppress | a non-stax Azorius control build |
+| 2026-12-20 | Fellwar Stone or Arcane Signet → Mox Opal | Grand Arbiter v1.1 | Simulated turn-4 casting fell to 67–69%: in Azorius the 2-mana rocks supply colour the colourless fast mana doesn't. Opal replaced a land instead | — |

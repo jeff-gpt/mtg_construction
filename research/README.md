@@ -6,7 +6,7 @@ It's a separate branch from deck building:
 
 | Folder | Holds | Changes when |
 |---|---|---|
-| [construction-strategy/](../construction-strategy/) | Core building principles (v3) | The principles themselves change |
+| [construction-strategy/](../construction-strategy/) | Core building principles: core, archetypes, history | The principles themselves change |
 | **research/** (here) | Hypotheses, evidence, verdicts, rejected ideas | Any research session |
 | [packages/](../packages/README.md) | Proven, reusable card packages | A finding here is adopted |
 | [decks/](../decks/) | Decklists built from the strategy with packages | A deck goes through build and review |
@@ -43,7 +43,7 @@ Updated by the skill's step 6. A saturated commander is only reopened for a chan
 | Commander | Deck version researched | Status | Notes |
 |---|---|---|---|
 | Y'shtola, Night's Blessed | v1.2 | saturated (2026-12-11, card pool to December 2026) | Full pass via the blind back-test; it stopped on saturation. Untested leftovers are in the backlog |
-| Grand Arbiter Augustin IV | v1 | open | Not yet researched |
+| Grand Arbiter Augustin IV | v1.1 | open | Not yet researched |
 
 ## Finding statuses
 - **candidate:** generated, not yet compared

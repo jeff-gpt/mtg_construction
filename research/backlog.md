@@ -29,7 +29,7 @@
   - **Commander status table:** added to the README.
   - **Back-test procedure:** written out.
 - [ ] **Re-calibrate the default budgets** after the next 2–3 sessions. The full-pass defaults rest on a single run.
-- [ ] **Second back-test with the improved skill:** does it now raise control or turbo, and find Mox Amber and the land count? Use a different case to avoid overfitting, for example Grand Arbiter v1 after it's reviewed.
+- [ ] **Second back-test with the improved skill:** does it now raise control or turbo, and find Mox Amber and the land count? Use a different case to avoid overfitting, for example Grand Arbiter v1.1 after it's reviewed.
 
 ## Tooling to build
 - [ ] `scripts/hook_search.py`: Scryfall search for each hook, within a colour identity, least popular first (Scryfall's `edhrec_rank`).

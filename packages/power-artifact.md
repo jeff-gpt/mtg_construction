@@ -11,7 +11,7 @@
 | Stopped by | Artifact or enchantment removal; Null Rod effects |
 | Fits | Turbo, brackets 4–5. The monoliths are mana-positive rocks anyway, so the package costs few extra slots |
 | Shares pieces with | Dramatic Scepter (outlet); mana-positive rocks |
-| Played in | [Grand Arbiter v1](../decks/grand-arbiter-b4-v1.md) as the backup win. Grim Monolith is in [Y'shtola v1.3](../decks/yshtola-b4-v1.3.md) as ramp only |
+| Played in | [Grand Arbiter v1.1](../decks/grand-arbiter-b4-v1.1.md) as the backup win. Grim Monolith is in [Y'shtola v1.3](../decks/yshtola-b4-v1.3.md) as ramp only |
 
 ## How it works
 - **Grim Monolith with Power Artifact:** taps for {C}{C}{C}, and untapping costs {2} instead of {4}. That's 1 extra mana a loop.

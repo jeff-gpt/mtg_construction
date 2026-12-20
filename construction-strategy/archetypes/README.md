@@ -1,0 +1,26 @@
+# Archetypes
+
+What changes by archetype. Choose the archetype at [core step 2](../core.md#2-choose-the-archetype), then use its file. Its numbers and rules take priority over core wherever they differ ([precedence](../README.md#precedence)).
+
+A file is written only once we've built a deck in that archetype, so every rule in it has a deck behind it. For the others, use the profile row below and say in the deck notes that the numbers are untested.
+
+## Profiles for bracket 4 ⚙️
+Working numbers: a draft from v2's research and our builds. Scale toward the [core skeleton](../core.md#6-fill-the-roles) for brackets 2–3, and toward cEDH numbers for bracket 5. Land figures assume a commander costing about 4.
+
+| Archetype | File | Lands | Fast mana | Win | Interaction | Target win turn | Commander castable by (≈70% on the play) |
+|---|---|---|---|---|---|---|---|
+| Control | [control.md](control.md) | 32–34 | high | the commander's engine, plus 1 tutorable combo finisher | counters, removal, wipes | 8+ | its mana value |
+| Stax | [stax.md](stax.md) | 31–34 | high | 1 combo finisher behind the lock, plus a backup sharing an outlet | taxes and locks first, then counters | 8+ | its mana value |
+| Turbo / combo | not written | 28–31 | as much as possible | 2 compact combos sharing pieces | protection-heavy, free counters | 4–6 | its mana value − 1, or the turn the combo needs it |
+| Midrange / value | not written | 34–36 | medium | engine and combat | removal-heavy | 7–9 | its mana value |
+| Aggro / voltron | not written | 32–35 | medium | commander damage or a wide board | protection for the commander | 6–8 | its mana value; the least forgiving of a miss |
+| Group drain / slug | not written | 33–35 | medium | engine with amplifiers | pillow fort | 7–9 | its mana value |
+
+## Decks built, by archetype
+| Archetype | Decks | Reviewed |
+|---|---|---|
+| Control | [Y'shtola v1.3](../../decks/yshtola-b4-v1.3.md) (Esper, bracket 4) | round 1 |
+| Stax | [Grand Arbiter v1.1](../../decks/grand-arbiter-b4-v1.1.md) (Azorius, bracket 4) | not yet; v1.1 re-applies Y'shtola's round 1 |
+
+## Writing a new archetype file
+Copy [TEMPLATE.md](TEMPLATE.md) when the first deck of a new archetype is built. Move that archetype's row out of "not written", and keep the profile table's numbers in step with the file.

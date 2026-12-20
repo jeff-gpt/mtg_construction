@@ -11,7 +11,7 @@
 | Stopped by | Artifact removal. Null Rod and Collector Ouphe effects. Countering the Scepter |
 | Fits | Turbo, brackets 4–5. A deck with lots of rocks gets it nearly free |
 | Shares pieces with | Power Artifact monoliths (shared outlet: Walking Ballista); mana-positive rock packages |
-| Played in | [Grand Arbiter v1](../decks/grand-arbiter-b4-v1.md) as the main win, with Orim's Chant as a second imprint. Documented as the turbo option for [Y'shtola](../decks/yshtola-packages.md) |
+| Played in | [Grand Arbiter v1.1](../decks/grand-arbiter-b4-v1.1.md) as the main win, with Orim's Chant as a second imprint. Documented as the turbo option for [Y'shtola](../decks/yshtola-packages.md) |
 
 ## How it works
 1. Imprint Dramatic Reversal on Isochron Scepter.

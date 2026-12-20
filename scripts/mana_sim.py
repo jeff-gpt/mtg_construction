@@ -61,6 +61,8 @@ def rock_model(card, ident):
         return ("free", [ANY])
     if n in ("Lotus Petal", "Mana Vault", "Grim Monolith", "Lion's Eye Diamond", "Mox Amber"):
         return None  # one-shot, combo, or (Mox Amber) needs a legend first: left out
+    if n == "Mox Opal":
+        return ("opal", [ANY])  # metalcraft: played only once 2 other simulated rocks are out
     if card["cmc"] > 2:
         return None
     if "{C}{C}" in o:
@@ -102,6 +104,8 @@ def main(path, games=40000):
             if cols == ANY or (isinstance(cols, set) and c in cols):
                 src[c] += w
     for n, (cost, out) in rm.items():
+        if cost == "opal":
+            continue  # conditional: not counted as a coloured source
         for o in out[:1]:
             for c in ident:
                 if o == ANY:
@@ -196,13 +200,15 @@ def main(path, games=40000):
                     if not any(c in lm for c in hand): continue
                     hand.remove(next(c for c in hand if c in lm))
                 hand.remove(m); rocks.append(rm[m][1])
+            if "Mox Opal" in hand and len(rocks) >= 2:
+                hand.remove("Mox Opal"); rocks.append(rm["Mox Opal"][1])
             sources = [s for n in bf for s in srcs_of(n)] + [s for r in rocks for s in r]
             burst = list(sources)
             if "Lotus Petal" in hand: burst.append(ANY)
             if "Mana Vault" in hand and burst: burst = spend(burst, 1) + ["C", "C", "C"]
             if can_pay(burst):
                 return turn
-            for r in sorted((r for r in hand if r in rm and rm[r][0] != "free"), key=lambda r: rm[r][0]):
+            for r in sorted((r for r in hand if r in rm and rm[r][0] not in ("free", "opal")), key=lambda r: rm[r][0]):
                 if len(sources) >= rm[r][0]:
                     sources = spend(sources, rm[r][0]); hand.remove(r); rocks.append(rm[r][1])
             bf += late; late = []
