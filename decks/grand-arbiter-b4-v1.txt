@@ -1,0 +1,119 @@
+# Commander
+1 Grand Arbiter Augustin IV
+
+# Dramatic Scepter (5)
+1 Isochron Scepter
+1 Dramatic Reversal
+1 Orim's Chant
+1 Walking Ballista
+1 Aetherflux Reservoir
+
+# Power Artifact monoliths (3)
+1 Power Artifact
+1 Grim Monolith
+1 Basalt Monolith
+
+# Stax pieces (9)
+1 Thalia, Guardian of Thraben
+1 Vryn Wingmare
+1 Lavinia, Azorius Renegade
+1 Drannith Magistrate
+1 Aven Mindcensor
+1 Thalia, Heretic Cathar
+1 Spelltithe Enforcer
+1 Winter Orb
+1 Rest in Peace
+
+# Pillow fort (4)
+1 Propaganda
+1 Ghostly Prison
+1 Windborn Muse
+1 Archon of Absolution
+
+# Tutors (5)
+1 Enlightened Tutor
+1 Mystical Tutor
+1 Idyllic Tutor
+1 Fabricate
+1 Spellseeker
+
+# Card advantage (10)
+1 Rhystic Study
+1 Mystic Remora
+1 Esper Sentinel
+1 The One Ring
+1 Narset, Parter of Veils
+1 Fact or Fiction
+1 Preordain
+1 Brainstorm
+1 Ponder
+1 Sensei's Divining Top
+
+# Ramp (11)
+1 Sol Ring
+1 Mana Vault
+1 Chrome Mox
+1 Mox Diamond
+1 Mox Amber
+1 Lotus Petal
+1 Arcane Signet
+1 Talisman of Progress
+1 Azorius Signet
+1 Fellwar Stone
+1 Smothering Tithe
+
+# Counterspells (8)
+1 Force of Will
+1 Force of Negation
+1 Fierce Guardianship
+1 Pact of Negation
+1 Mana Drain
+1 Counterspell
+1 Swan Song
+1 Dovin's Veto
+
+# Removal (7)
+1 Swords to Plowshares
+1 Path to Exile
+1 Teferi, Time Raveler
+1 An Offer You Can't Refuse
+1 Generous Gift
+1 Council's Judgment
+1 Prismatic Ending
+
+# Board wipes (3)
+1 Supreme Verdict
+1 Farewell
+1 Cyclonic Rift
+
+# Protection (2)
+1 Teferi's Protection
+1 Grand Abolisher
+
+# Lands (32)
+1 Tundra
+1 Hallowed Fountain
+1 Flooded Strand
+1 Polluted Delta
+1 Windswept Heath
+1 Marsh Flats
+1 Scalding Tarn
+1 Arid Mesa
+1 Misty Rainforest
+1 Command Tower
+1 City of Brass
+1 Mana Confluence
+1 Adarkar Wastes
+1 Glacial Fortress
+1 Sea of Clouds
+1 Port Town
+1 Deserted Beach
+1 Gemstone Caverns
+1 Otawara, Soaring City
+1 Eiganjo, Seat of the Empire
+1 Ancient Tomb
+1 Urza's Saga
+1 Strip Mine
+1 Floodfarm Verge
+4 Island
+4 Plains

@@ -1,0 +1,125 @@
+# Commander
+1 Y'shtola, Night's Blessed
+
+# Exquisite Blood drain (3)
+1 Exquisite Blood
+1 Sanguine Bond
+1 Enduring Tenacity
+
+# Burn amplifiers (2)
+1 Delney, Streetwise Lookout
+1 Bloodletter of Aclazotz
+
+# Curiosity package (3)
+1 Curiosity
+1 Ophidian Eye
+1 Tandem Lookout
+
+# Tax and drain (5)
+1 Kambal, Consul of Allocation
+1 Propaganda
+1 Ghostly Prison
+1 Sheoldred, the Apocalypse
+1 Lotho, Corrupt Shirriff
+
+# Tutors (5)
+1 Demonic Tutor
+1 Vampiric Tutor
+1 Enlightened Tutor
+1 Mystical Tutor
+1 Imperial Seal
+
+# Card advantage (12)
+1 Rhystic Study
+1 Mystic Remora
+1 Esper Sentinel
+1 Necropotence
+1 The One Ring
+1 Bolas's Citadel
+1 Dig Through Time
+1 Fact or Fiction
+1 Black Market Connections
+1 Phyrexian Arena
+1 Syphon Mind
+1 Brainstorm
+
+# Ramp (12)
+1 Sol Ring
+1 Mana Vault
+1 Grim Monolith
+1 Chrome Mox
+1 Mox Diamond
+1 Mox Amber
+1 Lotus Petal
+1 Arcane Signet
+1 Talisman of Dominance
+1 Talisman of Progress
+1 Talisman of Hierarchy
+1 Smothering Tithe
+
+# Counterspells (8)
+1 Force of Will
+1 Force of Negation
+1 Fierce Guardianship
+1 Pact of Negation
+1 Mana Drain
+1 Swan Song
+1 Counterspell
+1 Dovin's Veto
+
+# Removal (10)
+1 Swords to Plowshares
+1 Path to Exile
+1 Snuff Out
+1 Deadly Rollick
+1 Dismember
+1 Anguished Unmaking
+1 Void Rend
+1 Vindicate
+1 Teferi, Time Raveler
+1 Orcish Bowmasters
+
+# Board wipes (3)
+1 Toxic Deluge
+1 Farewell
+1 Cyclonic Rift
+
+# Protection (3)
+1 Teferi's Protection
+1 Grand Abolisher
+1 Opposition Agent
+
+# Lands (33)
+1 Tundra
+1 Underground Sea
+1 Scrubland
+1 Hallowed Fountain
+1 Watery Grave
+1 Godless Shrine
+1 Flooded Strand
+1 Polluted Delta
+1 Marsh Flats
+1 Arid Mesa
+1 Scalding Tarn
+1 Misty Rainforest
+1 Verdant Catacombs
+1 Bloodstained Mire
+1 Windswept Heath
+1 Raffine's Tower
+1 Gemstone Caverns
+1 Morphic Pool
+1 Command Tower
+1 City of Brass
+1 Mana Confluence
+1 Sea of Clouds
+1 Glacial Fortress
+1 Drowned Catacomb
+1 Caves of Koilos
+1 Isolated Chapel
+1 Silent Clearing
+1 Otawara, Soaring City
+1 Ancient Tomb
+1 Urza's Saga
+1 Island
+1 Plains
+1 Swamp

@@ -15,3 +15,14 @@ Each file lists the manabase first (lands, then mana rocks) and then general sta
 | Wedges | [Abzan WBG](staples/abzan.md) · [Jeskai URW](staples/jeskai.md) · [Sultai BGU](staples/sultai.md) · [Mardu RWB](staples/mardu.md) · [Temur GUR](staples/temur.md) |
 | Four-colour | [Yore-Tiller (no G)](staples/yore-tiller.md) · [Glint-Eye (no W)](staples/glint-eye.md) · [Dune-Brood (no U)](staples/dune-brood.md) · [Ink-Treader (no B)](staples/ink-treader.md) · [Witch-Maw (no R)](staples/witch-maw.md) |
 | Five-colour | [WUBRG](staples/five-color.md) |
+
+## Construction strategy
+How to build a deck for a given bracket and archetype: [construction-strategy/v3.md](construction-strategy/v3.md) (version 3: archetypes, packages, commander audit, lands and rocks together, review loop; [v2](construction-strategy/v2.md) and [v1](construction-strategy/v1.md) kept). Reusable card packages: [packages/](packages/README.md).
+
+Research into new ways to play and win, kept separate from the strategy: [research/](research/README.md) (knowledge base: findings, hooks, win routes, rejected ideas, backlog). Run it with the project skill `mtg-line-research` (`.claude/skills/mtg-line-research/`). Adopted findings become packages; decks pick them up through normal builds.
+
+## Decks
+- [Y'shtola, Night's Blessed — Bracket 4, v1.3](decks/yshtola-b4-v1.3.md) ([list](decks/yshtola-b4-v1.3.txt); [packages](decks/yshtola-packages.md); earlier lists kept for comparison)
+- [Grand Arbiter Augustin IV — Bracket 4 stax, v1](decks/grand-arbiter-b4-v1.md) ([list](decks/grand-arbiter-b4-v1.txt))
+
+Check a list with `/usr/bin/python3 scripts/deck_check.py decks/<deck>.txt` (legality, Game Changers, curve, price) and `/usr/bin/python3 scripts/mana_sim.py decks/<deck>.txt` (coloured sources, land-count formulas, casting simulation). Build a card page with an Archidekt export button: `/usr/bin/python3 scripts/build_deck_html.py decks/<deck>.txt` (writes `data/deck-<deck>.html`); plain Archidekt text: `scripts/to_archidekt.py`.
