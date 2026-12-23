@@ -1,0 +1,14 @@
+{
+  "_doc": "Goldfish goals for Grand Arbiter v1.1 (scripts/goldfish.py). Slots list the cards that can fill them. 'after': cast free once the loop makes infinite mana. 'rock_mana': Dramatic Reversal untaps nonland permanents, so the rocks must make at least 3 to net mana from a {2} Scepter activation.",
+  "goals": [
+    {"type": "castable", "card": "$commander", "name": "commander castable"},
+    {"type": "online", "name": "lock: commander + 2 stax pieces", "section": "Stax pieces", "count": 2, "with_commander": true},
+    {"type": "combo", "name": "Dramatic Scepter", "win": true,
+     "slots": [["Isochron Scepter"], ["Dramatic Reversal"], ["Walking Ballista", "Aetherflux Reservoir"]],
+     "after": ["Walking Ballista", "Aetherflux Reservoir"], "activation": "{2}", "rock_mana": 3},
+    {"type": "combo", "name": "Power Artifact", "win": true,
+     "slots": [["Power Artifact"], ["Grim Monolith", "Basalt Monolith"], ["Walking Ballista"]],
+     "after": ["Walking Ballista"], "deploy": ["Grim Monolith", "Basalt Monolith"]},
+    {"type": "any", "name": "WIN (either combo)", "of": ["Dramatic Scepter", "Power Artifact"]}
+  ]
+}

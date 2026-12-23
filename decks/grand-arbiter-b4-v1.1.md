@@ -14,7 +14,7 @@ Re-applies the first review round's general advice (strategy v3, section 7: fewe
 
 | Out | In | Why |
 |---|---|---|
-| Port Town | Mox Opal | Trade a land for a mana-positive rock. The deck has 20 artifacts, so metalcraft is realistic, and Opal is legendary, so it also turns on Mox Amber. 31 lands is the fewest that keeps turn-4 casting at 70% |
+| Port Town | Mox Opal | Trade a land for a mana-positive rock. The deck has 20 artifacts, so metalcraft is realistic. (Opal does *not* turn on Mox Amber: Amber needs a legendary creature or planeswalker, and Opal is an artifact.) 31 lands is the fewest that keeps turn-4 casting at 70% |
 | Vryn Wingmare | Ranger-Captain of Eos | Vryn was a second copy of Thalia's tax on the deck's own artifacts. Ranger-Captain is a creature (no self-tax), a third tutor for Walking Ballista, and a one-turn lock to protect the combo turn |
 
 Tested and rejected:
@@ -73,7 +73,7 @@ Tested and rejected:
 |---|---|
 | Isochron Scepter | Enlightened, Fabricate |
 | Dramatic Reversal | Mystical, Spellseeker |
-| Walking Ballista | Fabricate, Urza's Saga (mana value 0), Ranger-Captain of Eos (mana value 1 or less) |
+| Walking Ballista | Fabricate, Ranger-Captain of Eos (mana value 1 or less). *Not* Urza's Saga: it needs a mana cost of exactly {0} or {1}, and Ballista's is {X}{X} (Scryfall ruling) |
 | Aetherflux Reservoir | Enlightened, Fabricate |
 | Power Artifact | Enlightened, Idyllic Tutor |
 | Grim and Basalt Monolith | Enlightened, Fabricate |
