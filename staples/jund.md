@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/jund, /lands/jund, /mana-rocks/jund), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (304,475 decks).
-> Staples cover Optimized (bracket 4, 10,683 decks) and Upgraded (bracket 3, 31,423 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 10,683 decks) and Upgraded (the old bracket 3, now brackets 3–4; 31,423 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -64,7 +64,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Sakura-Tribe Elder #13 · Braids, Arisen Nightmare #17 · Putrefy #18 · Terminate #23 · Rampant Growth #24 · Exploration Broodship #29 · Horizon Explorer #30 · Oracle of Mul Daya #31 · Lightning Greaves #32 · Tear Asunder #33 · Chaos Warp #35 · Titania, Protector of Argoth #36
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 2,565 decks)
+## cEDH staples (top of bracket 5, 2,565 decks)
 _Source: edhrec.com/staples/jund/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 92% · 2. Vampiric Tutor 92% · 3. Birds of Paradise 88% · 4. Dark Ritual 87% · 5. Ignoble Hierarch 86% · 6. Ancient Tomb 81% · 7. Simian Spirit Guide 76% · 8. Veil of Summer 76% · 9. Deflecting Swat 75% · 10. Elvish Spirit Guide 75%

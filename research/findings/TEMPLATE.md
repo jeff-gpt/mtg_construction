@@ -4,7 +4,7 @@
 |---|---|
 | Date | YYYY-MM-DD |
 | Scope | Commander, colour identity, or general |
-| Bracket | |
+| Bracket | (Wizards' brackets of 2026-12-14: see construction-strategy/core.md §1) |
 | Status | candidate / testing / adopted / second angle / rejected |
 | Source | How it was found: hook search, edge search, Commander Spellbook, new set, reviewer, back-test |
 | Why unplayed | worse / too new / needs a different deck / overlooked / anti-synergy, plus one line |

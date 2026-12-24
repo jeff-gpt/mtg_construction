@@ -1,12 +1,12 @@
 # Y'shtola, Night's Blessed: Bracket 5, version 1.3
 
-> **Bracket (re-labelled 2026-12-24):** built as the old bracket 4 (Optimized). Under [Wizards' 2026-12-14 brackets](../construction-strategy/core.md#1-bracket-rules-come-first) that is **bracket 5 (Unlimited)**: 25 Game Changers, against the new bracket 4's 6 (at most 3 of them fast mana), and the two-card Exquisite Blood combo. The `b4` in the file names is kept, so links and version history still match.
+> **Bracket (re-labelled 2026-12-24):** built as the old bracket 4 (Optimized). Under [Wizards' 2026-12-14 brackets](../construction-strategy/core.md#1-bracket-rules-come-first) that is **bracket 5 (Unlimited)**: 25 Game Changers, against the new bracket 4's 6 (at most 3 of them fast mana), and the two-card Exquisite Blood combo. Its files, earlier versions included, were renamed from `b4` to `b5` the same day.
 
 > Version 1.3 answers the reviewer's first round of feedback. The direction is **grindy control** with Y'shtola as the engine. Price is ignored.
-> - Decklist: [yshtola-b4-v1.3.txt](yshtola-b4-v1.3.txt), 100 cards. Its sections are the packages.
+> - Decklist: [yshtola-b5-v1.3.txt](yshtola-b5-v1.3.txt), 100 cards. Its sections are the packages.
 > - Package map: [yshtola-packages.md](yshtola-packages.md), with every win and engine package, including the turbo ones not taken.
-> - Check it with `/usr/bin/python3 scripts/deck_check.py decks/yshtola-b4-v1.3.txt` and `/usr/bin/python3 scripts/mana_sim.py decks/yshtola-b4-v1.3.txt`.
-> - Card page: `/usr/bin/python3 scripts/build_deck_html.py decks/yshtola-b4-v1.3.txt`, which has an Archidekt export.
+> - Check it with `/usr/bin/python3 scripts/deck_check.py decks/yshtola-b5-v1.3.txt` and `/usr/bin/python3 scripts/mana_sim.py decks/yshtola-b5-v1.3.txt`.
+> - Card page: `/usr/bin/python3 scripts/build_deck_html.py decks/yshtola-b5-v1.3.txt`, which has an Archidekt export.
 
 **Commander:** Y'shtola, Night's Blessed {1}{W}{U}{B}, a 2/4 with vigilance.
 - Whenever you cast a noncreature spell with mana value 3 or more, she deals 2 damage to each opponent and you gain 2 life.
@@ -85,13 +85,13 @@ Game Changers: 22 (Grim Monolith added) on the list of the time; 25 on the 2026-
 5. **Second finisher:** is one combo (Exquisite Blood) plus the burn enough, or should Aetherflux Reservoir come in as a backup?
 
 ## Version history
-- v1 (2026-12-10): first build from the strategy. List: [yshtola-b4-v1.txt](yshtola-b4-v1.txt).
-- v1.1 (2026-12-10): cut the Thassa's Oracle combo. Added Ghostly Prison, Ophidian Eye and Syphon Mind. List: [yshtola-b4-v1.1.txt](yshtola-b4-v1.1.txt).
+- v1 (2026-12-10): first build from the strategy. List: [yshtola-b5-v1.txt](yshtola-b5-v1.txt).
+- v1.1 (2026-12-10): cut the Thassa's Oracle combo. Added Ghostly Prison, Ophidian Eye and Syphon Mind. List: [yshtola-b5-v1.1.txt](yshtola-b5-v1.1.txt).
 - v1.2 (2026-12-10): manabase from the strategy-v2 research.
   - 36 lands.
   - Cut Dark Ritual, Grim Monolith and Exotic Orchard.
   - Added Gemstone Caverns, Morphic Pool and Sea of Clouds.
-  - List: [yshtola-b4-v1.2.txt](yshtola-b4-v1.2.txt).
+  - List: [yshtola-b5-v1.2.txt](yshtola-b5-v1.2.txt).
 - v1.3 (2026-12-11): reviewer round 1.
   - Committed to control.
   - Organised the deck into packages.

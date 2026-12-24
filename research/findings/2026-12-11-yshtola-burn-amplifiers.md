@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola, Night's Blessed |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | adopted, not yet measured |
 | Source | Delney: EDHREC lift (in v1). Bloodletter: hook search on "life loss" while answering reviewer round 1 |
 | Why unplayed | Bloodletter: likely the {1}{B}{B}{B} cost in a three-colour deck |

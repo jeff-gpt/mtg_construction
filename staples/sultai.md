@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/sultai, /lands/sultai, /mana-rocks/sultai), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (384,367 decks).
-> Staples cover Optimized (bracket 4, 13,768 decks) and Upgraded (bracket 3, 36,608 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 13,768 decks) and Upgraded (the old bracket 3, now brackets 3–4; 36,608 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -60,7 +60,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rampant Growth #7 · Sakura-Tribe Elder #16 · Colossal Grave-Reaver #22 · Swiftfoot Boots #25 · Ripples of Undeath #26 · Hedron Crab #27 · Victimize #28 · Putrefy #30 · The Gitrog Monster #31 · Hedge Shredder #32 · Syr Konrad, the Grim #33 · Aftermath Analyst #34 · Tatyova, Benthic Druid #35 · Shifting Woodland (land) #36 · Teval's Judgment #38 · Living Death #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,960 decks)
+## cEDH staples (top of bracket 5, 5,960 decks)
 _Source: edhrec.com/staples/sultai/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 94% · 2. Rhystic Study 93% · 3. Vampiric Tutor 93% · 4. Mystic Remora 92% · 5. Birds of Paradise 92% · 6. Thassa's Oracle 90% · 7. Force of Will 90% · 8. Dark Ritual 87% · 9. Boseiju, Who Endures 86% · 10. Ancient Tomb 84%

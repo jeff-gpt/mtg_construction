@@ -1,6 +1,6 @@
 # Archetype: control
 
-> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Y'shtola v1.3](../../decks/yshtola-b4-v1.3.md) (Esper, bracket 5; built as the old bracket 4), after reviewer round 1. Numbers marked ⚙️ rest on that one deck.
+> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Y'shtola v1.3](../../decks/yshtola-b5-v1.3.md) (Esper, bracket 5; built as the old bracket 4), after reviewer round 1. Numbers marked ⚙️ rest on that one deck.
 
 ## In one line
 Answer everything that matters, draw more cards than the table, and let the commander's engine either win slowly or find one compact finisher.

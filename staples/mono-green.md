@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/mono-green, /lands/mono-green, /mana-rocks/mono-green), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (361,398 decks).
-> Staples cover Optimized (bracket 4, 10,626 decks) and Upgraded (bracket 3, 28,926 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 10,626 decks) and Upgraded (the old bracket 3, now brackets 3–4; 28,926 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -58,7 +58,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rampant Growth #11 · Kodama's Reach #17 · Swiftfoot Boots #19 · Mosswort Bridge (land) #22 · War Room (land) #34 · Fanatic of Rhonas #35 · Sakura-Tribe Elder #36 · Tamiyo's Safekeeping #37 · Unnatural Growth #39 · Selvala, Heart of the Wilds #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 3,289 decks)
+## cEDH staples (top of bracket 5, 3,289 decks)
 _Source: edhrec.com/staples/mono-green/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Crop Rotation 87% · 2. Boseiju, Who Endures 87% · 3. Green Sun's Zenith 86% · 4. Finale of Devastation 86% · 5. Yavimaya, Cradle of Growth 82% · 6. Ancient Tomb 82% · 7. Delighted Halfling 80% · 8. Chord of Calling 79% · 9. Gaea's Cradle 78% · 10. Nature's Rhythm 71%

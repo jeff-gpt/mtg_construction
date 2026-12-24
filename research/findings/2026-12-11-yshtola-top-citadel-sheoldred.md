@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola v1.2 (Citadel and Sheoldred already in) |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | rejected |
 | Source | Commander Spellbook `find-my-combos` on v1.2 (almost-included) during the [blind back-test](2026-12-11-yshtola-backtest.md) |
 | Why unplayed | overlooked; Top is 8% of Y'shtola decks |

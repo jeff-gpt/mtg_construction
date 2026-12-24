@@ -11,7 +11,7 @@
 | Stopped by | Removing the creature. Each aura on it is lost too, which costs you two cards |
 | Fits | Any archetype whose commander deals noncombat damage to each opponent (draws once per opponent) or attacks with evasion. Strongest in control and slug |
 | Shares pieces with | Damage amplifiers: Delney doubles a power-2-or-less creature's triggers, including the one Tandem Lookout grants. Bloodletter doubles life loss but not the number of triggers |
-| Played in | [Y'shtola v1.3](../decks/yshtola-b4-v1.3.md): Curiosity, Ophidian Eye, Tandem Lookout |
+| Played in | [Y'shtola v1.3](../decks/yshtola-b5-v1.3.md): Curiosity, Ophidian Eye, Tandem Lookout |
 
 ## How it works
 "Whenever enchanted creature deals damage to an opponent, you may draw a card."

@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Check a Commander decklist: size, singleton, legality, colour identity, Game Changers, curve and price.
+"""Check a Commander decklist: size, singleton, legality, colour identity, Game Changers, bracket, curve and price.
 
 Decklist format: one card per line as "1 Card Name", optionally followed by a printing,
 "1 Card Name (set) collector-number", which parse() drops (to_archidekt.py keeps it). Lines starting with "#" are section headings;
 the card under "# Commander" is the commander. Blank lines are ignored.
 
 usage: /usr/bin/python3 scripts/deck_check.py decks/<deck>.txt
+
+Bracket: the lowest of Wizards' 2026-12-14 brackets the Game Changers and the known mass land denial
+cards allow (see construction-strategy/core.md section 1). It can't see two-card combos or extra turns,
+which also keep a deck out of brackets 1-3, so check those by hand.
 Uses Scryfall's card API (cached in data/.scryfall_deck_cache.json) and, if present,
 the Card Kingdom price list that build_html.py saves in data/ck/.
 """
@@ -13,8 +17,48 @@ import collections, json, pathlib, re, sys, time, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CACHE = ROOT / "data" / ".scryfall_deck_cache.json"
-GC = {l.strip() for l in (ROOT / "scripts" / "game_changers.txt").read_text().splitlines()
-      if l.strip() and not l.startswith("#")}
+
+
+def load_gc():
+    """Game Changers by Wizards category, from the '# Category (n)' headings in game_changers.txt."""
+    cat, out = None, {}
+    for line in (ROOT / "scripts" / "game_changers.txt").read_text().splitlines():
+        line = line.strip()
+        if line.startswith("# ") and "(" in line and line.split("(")[0][2:].strip() in CATEGORIES:
+            cat = line.split("(")[0][2:].strip()
+        elif line and not line.startswith("#"):
+            out[line] = cat
+    return out
+
+
+CATEGORIES = {"Permanent Fast Mana", "Disruption", "Tutors", "Resource Advantage", "Combo Pieces"}
+GC_CAT = load_gc()
+GC = set(GC_CAT)
+# Mass land denial: allowed only in bracket 5. Wizards gives examples, not a list (Armageddon, Ruination,
+# Sunder, Winter Orb, Blood Moon); the rest is our reading of "destroy, bounce, keep tapped or change lands".
+MASS_LAND_DENIAL = {
+    "Armageddon", "Ravages of War", "Catastrophe", "Decree of Annihilation", "Jokulhaups", "Obliterate",
+    "Ruination", "Global Ruin", "Wildfire", "Destructive Force", "Boom // Bust", "Impending Disaster",
+    "Sunder", "Upheaval", "Cataclysm", "Rising Waters", "Winter Orb", "Static Orb", "Hokori, Dust Drinker",
+    "Tangle Wire", "Blood Moon", "Magus of the Moon", "Back to Basics", "Contamination",
+    "Stasis", "Mana Breach", "Ankh of Mishra", "Tsabo's Decree",
+}
+
+
+def bracket_floor(names):
+    """Lowest bracket the Game Changers and mass land denial allow, with the reasons."""
+    gcs = [n for n in names if n in GC]
+    fast = [n for n in gcs if GC_CAT[n] == "Permanent Fast Mana"]
+    mld = sorted(n for n in names if n in MASS_LAND_DENIAL)
+    if mld:
+        return 5, f"mass land denial: {', '.join(mld)}"
+    if len(gcs) > 6 or len(fast) > 3:
+        return 5, f"{len(gcs)} Game Changers, {len(fast)} fast mana (bracket 4 allows 6 and 3)"
+    if len(gcs) > 3 or fast:
+        return 4, f"{len(gcs)} Game Changers, {len(fast)} fast mana (bracket 3 allows 3 and 0)"
+    if gcs:
+        return 3, f"{len(gcs)} Game Changers"
+    return 1, "no Game Changers or mass land denial"
 BASICS = {"Plains", "Island", "Swamp", "Mountain", "Forest", "Wastes"}
 
 
@@ -107,6 +151,10 @@ def main(path):
     print(f"Average mana value of nonland cards: {avg:.2f}")
     print("Curve (nonland): " + "  ".join(f"{k}{'+' if k == 7 else ''}:{curve[k]}" for k in range(8)))
     print(f"Game Changers ({len(gcs)}): {', '.join(gcs)}")
+    by_cat = collections.Counter(GC_CAT[n] for n in gcs)
+    print("  by category: " + " · ".join(f"{c} {by_cat[c]}" for c in sorted(CATEGORIES) if by_cat[c]))
+    floor, why = bracket_floor({n for _, _, n in cards})
+    print(f"Lowest bracket allowed: {floor} ({why}). Two-card combos and extra turns are not checked.")
     by_section = collections.Counter()
     for s, q, _ in main_deck:
         by_section[s] += q

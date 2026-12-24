@@ -2,7 +2,7 @@
 """Add a price-insensitive manabase and the cEDH staples to every staples/*.md file.
 
 The manabase is built from rules (which cycles fit the colour identity), not from EDHREC data.
-The cEDH list comes from scripts/cedh_2026-12-10.txt (EDHREC bracket 5).
+The cEDH list comes from scripts/cedh_2026-12-10.txt (EDHREC's cEDH filter, the top of bracket 5).
 Safe to re-run: it replaces the blocks between its markers.
 
 usage: python3 scripts/price_insensitive.py
@@ -138,7 +138,7 @@ def cedh_block(slug, decks, cards, staples_text):
     top = [f"{i}. {n} {p}%" for i, (n, p) in enumerate(cards, 1) if p]
     rest = [n for n, p in cards if not p]
     new = [f"{n} #{i}" for i, (n, _) in enumerate(cards, 1) if n not in staples_text]
-    return [f"## cEDH staples (bracket 5, {decks:,} decks)",
+    return [f"## cEDH staples (top of bracket 5, {decks:,} decks)",
             f"_Source: edhrec.com/staples/{slug}/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._",
             "",
             "**Top 40**: " + " · ".join(top),

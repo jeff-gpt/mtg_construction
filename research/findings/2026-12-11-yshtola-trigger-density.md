@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola, Night's Blessed; any "noncreature spell with mana value 3 or more" commander |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | second angle (reasoned) |
 | Source | Hook search (enablers for "cast a noncreature spell costing 3 or more"): `-t:creature mv>=3 o:"untap up to"`, alternative-cost and rock queries. Found during the [blind back-test](2026-12-11-yshtola-backtest.md). It answers v1.3 reviewer question 4 (trigger density) |
 | Why unplayed | overlooked: Unwind 47%, Rewind 38%, Relic of Legends 50% of Y'shtola decks on EDHREC, but not in our lists; Treachery and Thran Dynamo are rarely played with her |

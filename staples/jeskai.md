@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/jeskai, /lands/jeskai, /mana-rocks/jeskai), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (383,004 decks).
-> Staples cover Optimized (bracket 4, 12,918 decks) and Upgraded (bracket 3, 35,211 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 12,918 decks) and Upgraded (the old bracket 3, now brackets 3–4; 35,211 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -63,7 +63,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Akroma's Will #22 · Seat of the Synod (land) #23 · Dispatch #24 · Ancient Den (land) #25 · Great Furnace (land) #26 · Karn's Bastion (land) #27 · Jeskai Ascendancy #29 · Jhoira, Weatherlight Captain #34 · Etherium Sculptor #35 · Enthusiastic Mechanaut #36 · Negate #37 · Storm-Kiln Artist #38 · Patrolling Peacemaker #39
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 3,792 decks)
+## cEDH staples (top of bracket 5, 3,792 decks)
 _Source: edhrec.com/staples/jeskai/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Rhystic Study 93% · 2. Enlightened Tutor 92% · 3. Mystic Remora 91% · 4. Force of Will 89% · 5. Ancient Tomb 88% · 6. Fierce Guardianship 88% · 7. Underworld Breach 87% · 8. Esper Sentinel 86% · 9. Mystical Tutor 86% · 10. Silence 86%

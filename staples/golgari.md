@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/golgari, /lands/golgari, /mana-rocks/golgari), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (492,005 decks).
-> Staples cover Optimized (bracket 4, 15,393 decks) and Upgraded (bracket 3, 43,117 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 15,393 decks) and Upgraded (the old bracket 3, now brackets 3–4; 43,117 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -61,7 +61,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Sakura-Tribe Elder #10 · Putrefy #13 · Cauldron of Essence #15 · Rampant Growth #19 · Swiftfoot Boots #26 · Rogue's Passage (land) #27 · Reliquary Tower (land) #28 · Moldervine Reclamation #29 · Victimize #33 · Haywire Mite #34 · Three Visits #35 · Deadly Dispute #36 · Tireless Provisioner #37 · Doubling Season #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 2,860 decks)
+## cEDH staples (top of bracket 5, 2,860 decks)
 _Source: edhrec.com/staples/golgari/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 89% · 2. Dark Ritual 89% · 3. Vampiric Tutor 86% · 4. Birds of Paradise 79% · 5. Boseiju, Who Endures 78% · 6. Veil of Summer 78% · 7. Worldly Tutor 76% · 8. Ancient Tomb 75% · 9. Deathrite Shaman 75% · 10. Crop Rotation 73%

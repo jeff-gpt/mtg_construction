@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/gruul, /lands/gruul, /mana-rocks/gruul), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (379,926 decks).
-> Staples cover Optimized (bracket 4, 9,055 decks) and Upgraded (bracket 3, 30,728 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 9,055 decks) and Upgraded (the old bracket 3, now brackets 3–4; 30,728 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -65,7 +65,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Mosswort Bridge (land) #18 · Unnatural Growth #24 · Sakura-Tribe Elder #29 · Vandalblast #32 · Decimate #33 · The Great Henge #34 · Tamiyo's Safekeeping #35 · Xenagos, God of Revels #38 · Goreclaw, Terror of Qal Sisma #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 4,256 decks)
+## cEDH staples (top of bracket 5, 4,256 decks)
 _Source: edhrec.com/staples/gruul/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Ancient Tomb 91% · 2. Worldly Tutor 90% · 3. Boseiju, Who Endures 88% · 4. Jeska's Will 87% · 5. Gamble 87% · 6. Pyroblast 86% · 7. Red Elemental Blast 85% · 8. Deflecting Swat 85% · 9. Veil of Summer 85% · 10. Birds of Paradise 82%

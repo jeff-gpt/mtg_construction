@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/azorius, /lands/azorius, /mana-rocks/azorius), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (342,764 decks).
-> Staples cover Optimized (bracket 4, 13,013 decks) and Upgraded (bracket 3, 28,674 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 13,013 decks) and Upgraded (the old bracket 3, now brackets 3–4; 28,674 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -61,7 +61,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Solemn Simulacrum #16 · Seat of the Synod (land) #23 · Ephemerate #25 · Ancient Den (land) #26 · Loran of the Third Path #28 · Etherium Sculptor #30 · Soulherder #31 · Rogue's Passage (land) #32 · Academy Ruins (land) #35 · Stroke of Midnight #37 · Foundry Inspector #38 · Eiganjo, Seat of the Empire (land) #39 · Dispatch #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 3,228 decks)
+## cEDH staples (top of bracket 5, 3,228 decks)
 _Source: edhrec.com/staples/azorius/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Rhystic Study 92% · 2. Enlightened Tutor 90% · 3. Mystic Remora 88% · 4. Fierce Guardianship 88% · 5. Force of Will 88% · 6. Smothering Tithe 84% · 7. Esper Sentinel 83% · 8. Ancient Tomb 83% · 9. Force of Negation 82% · 10. Silence 82%

@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/glint-eye, /lands/glint-eye, /mana-rocks/glint-eye), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (19,144 decks).
-> Staples cover Optimized (bracket 4, 914 decks) and Upgraded (bracket 3, 1,488 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 914 decks) and Upgraded (the old bracket 3, now brackets 3–4; 1,488 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 > ⚠️ Very small sample (under 1,000 Optimized decks): a few commanders (Maelstrom Wanderer, Averna, Prosper, Imoti) shape the Upgraded list.
@@ -56,7 +56,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Imoti, Celebrant of Bounty #16 · Beast Within #17 · Swiftfoot Boots #18 · Whispersilk Cloak #19 · Rampant Growth #21 · Wild-Magic Sorcerer #22 · Rogue's Passage (land) #23 · Kodama's Reach #24 · Call Forth the Tempest #25 · Prosper, Tome-Bound #26 · Abaddon the Despoiler #28 · Bloodbraid Elf #29 · Ancestral Vision #30 · Treasure Cruise #31 · Etali, Primal Storm #32 · Frantic Search #34 · Keeper of Secrets #35 · Aqueous Form #36 · Passionate Archaeologist #37 · Growth Spiral #38 · Shardless Agent #39 · Rashmi, Eternities Crafter #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 1,011 decks)
+## cEDH staples (top of bracket 5, 1,011 decks)
 _Source: edhrec.com/staples/glint-eye/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Vampiric Tutor 96% · 2. Demonic Tutor 96% · 3. Rhystic Study 94% · 4. Mystic Remora 93% · 5. Birds of Paradise 92% · 6. Thassa's Oracle 91% · 7. Force of Will 91% · 8. Tainted Pact 88% · 9. Ancient Tomb 86% · 10. Flusterstorm 86%

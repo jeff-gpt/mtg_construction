@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/rakdos, /lands/rakdos, /mana-rocks/rakdos), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (456,153 decks).
-> Staples cover Optimized (bracket 4, 14,670 decks) and Upgraded (bracket 3, 38,469 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 14,670 decks) and Upgraded (the old bracket 3, now brackets 3–4; 38,469 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -62,7 +62,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Big Score #23 · Sign in Blood #24 · Night's Whisper #25 · Abrade #29 · Rogue's Passage (land) #30 · Kardur, Doomscourge #31 · Blood Artist #33 · Reliquary Tower (land) #35 · Thrill of Possibility #36 · Mirkwood Bats #38 · Unexpected Windfall #39 · Infernal Grasp #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,316 decks)
+## cEDH staples (top of bracket 5, 5,316 decks)
 _Source: edhrec.com/staples/rakdos/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Dark Ritual 96% · 2. Demonic Tutor 93% · 3. Vampiric Tutor 91% · 4. Deflecting Swat 88% · 5. Red Elemental Blast 83% · 6. Ancient Tomb 82% · 7. Jeska's Will 82% · 8. Pyroblast 82% · 9. Simian Spirit Guide 79% · 10. Ragavan, Nimble Pilferer 77%

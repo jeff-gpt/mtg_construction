@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/ink-treader, /lands/ink-treader, /mana-rocks/ink-treader), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (82,615 decks).
-> Staples cover Optimized (bracket 4, 2,763 decks) and Upgraded (bracket 3, 7,410 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 2,763 decks) and Upgraded (the old bracket 3, now brackets 3–4; 7,410 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -62,7 +62,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Annie Joins Up #11 · Beast Within #13 · Rampant Growth #15 · Kodama's Reach #17 · Faeburrow Elder #21 · Dovin's Veto #23 · Boros Charm #26 · Éowyn, Shieldmaiden #28 · Arcane Denial #29 · Felidar Retreat #33 · Aragorn, King of Gondor #35 · An Offer You Can't Refuse #36 · Rites of Flourishing #39 · Lightning Greaves #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 1,648 decks)
+## cEDH staples (top of bracket 5, 1,648 decks)
 _Source: edhrec.com/staples/ink-treader/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 94% · 2. Rhystic Study 94% · 3. Mystic Remora 94% · 4. Enlightened Tutor 93% · 5. Force of Will 92% · 6. Esper Sentinel 92% · 7. Silence 90% · 8. Fierce Guardianship 90% · 9. Boseiju, Who Endures 89% · 10. Deflecting Swat 86%

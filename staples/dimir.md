@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/dimir, /lands/dimir, /mana-rocks/dimir), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (418,003 decks).
-> Staples cover Optimized (bracket 4, 15,701 decks) and Upgraded (bracket 3, 37,666 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 15,701 decks) and Upgraded (the old bracket 3, now brackets 3–4; 37,666 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -59,7 +59,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Swiftfoot Boots #16 · Frantic Search #18 · Drown in the Loch #23 · Withering Torment #25 · Propaganda #27 · Kindred Discovery #30 · Pongify #31 · Gray Merchant of Asphodel #33 · Victimize #34 · Hullbreaker Horror #35 · Consuming Aberration #36 · Infernal Grasp #37 · Go for the Throat #38 · Reality Shift #39 · Singularity Rupture #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,706 decks)
+## cEDH staples (top of bracket 5, 5,706 decks)
 _Source: edhrec.com/staples/dimir/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Vampiric Tutor 91% · 2. Demonic Tutor 90% · 3. Thassa's Oracle 88% · 4. Force of Will 87% · 5. Rhystic Study 86% · 6. Mystic Remora 86% · 7. Fierce Guardianship 86% · 8. Dark Ritual 85% · 9. Demonic Consultation 84% · 10. Mystical Tutor 83%

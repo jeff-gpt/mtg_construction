@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/boros, /lands/boros, /mana-rocks/boros), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (392,554 decks).
-> Staples cover Optimized (bracket 4, 9,741 decks) and Upgraded (bracket 3, 33,032 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 9,741 decks) and Upgraded (the old bracket 3, now brackets 3–4; 33,032 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -60,7 +60,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Slayers' Stronghold (land) #13 · Deflecting Palm #22 · Reliquary Tower (land) #23 · Solemn Simulacrum #24 · Sunhome, Fortress of the Legion (land) #26 · Faithless Looting #27 · Skullclamp #29 · Akroma's Will #30 · Sunforger #32 · Vandalblast #34 · Minas Tirith (land) #35 · Open the Armory #36 · Buried Ruin (land) #37 · Aurelia, the Warleader #39 · Sevinne's Reclamation #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 2,620 decks)
+## cEDH staples (top of bracket 5, 2,620 decks)
 _Source: edhrec.com/staples/boros/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Esper Sentinel 87% · 2. Deflecting Swat 84% · 3. Ancient Tomb 84% · 4. Enlightened Tutor 78% · 5. Silence 77% · 6. Ragavan, Nimble Pilferer 77% · 7. Simian Spirit Guide 76% · 8. Swords to Plowshares 76% · 9. Grand Abolisher 75% · 10. Ranger-Captain of Eos 72%

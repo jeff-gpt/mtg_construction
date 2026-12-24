@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola, Night's Blessed; any deck running the [Exquisite Blood drain](../../packages/exquisite-blood.md) |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | second angle (reasoned) |
 | Source | Hook search `id<=wub o:"whenever an opponent loses life"`, plus Commander Spellbook `find-my-combos` on v1.2. Conqueror pairs with 3 of the deck's cards. Found during the [blind back-test](2026-12-11-yshtola-backtest.md) |
 | Why unplayed | overlooked: 8% of Y'shtola decks. It's a creature, and the package favours enchantments for Enlightened Tutor |

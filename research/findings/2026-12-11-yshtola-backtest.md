@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | The `mtg-line-research` process, tested on Y'shtola, Night's Blessed v1.2 |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | adopted (process mostly works; four gaps listed below) |
 | Source | back-test |
 | Why unplayed | n/a (process test) |

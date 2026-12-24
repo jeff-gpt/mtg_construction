@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/mono-black, /lands/mono-black, /mana-rocks/mono-black), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (447,436 decks).
-> Staples cover Optimized (bracket 4, 20,336 decks) and Upgraded (bracket 3, 39,102 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 20,336 decks) and Upgraded (the old bracket 3, now brackets 3–4; 39,102 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -56,7 +56,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Defile #18 · Victimize #21 · Deadly Dispute #26 · Bontu's Monument #27 · Witch's Cottage (land) #28 · Morbid Opportunist #29 · Skullclamp #30 · Night's Whisper #35 · Accursed Marauder #37 · Village Rites #38 · Ashnod's Altar #39 · Pitiless Plunderer #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 4,674 decks)
+## cEDH staples (top of bracket 5, 4,674 decks)
 _Source: edhrec.com/staples/mono-black/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Dark Ritual 97% · 2. Demonic Tutor 92% · 3. Vampiric Tutor 90% · 4. Cabal Ritual 86% · 5. Ancient Tomb 82% · 6. Reanimate 79% · 7. Jet Medallion 78% · 8. Culling the Weak 76% · 9. Imperial Seal 75% · 10. Urborg, Tomb of Yawgmoth 75%

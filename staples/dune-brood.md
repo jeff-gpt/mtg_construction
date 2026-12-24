@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/dune-brood, /lands/dune-brood, /mana-rocks/dune-brood), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (16,829 decks).
-> Staples cover Optimized (bracket 4, 584 decks) and Upgraded (bracket 3, 1,424 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 584 decks) and Upgraded (the old bracket 3, now brackets 3–4; 1,424 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 > ⚠️ Very small sample (under 600 Optimized decks): treat the lower ranks as noisy.
@@ -67,7 +67,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rampant Growth #20 · Annie Joins Up #26 · Flawless Maneuver #27 · Adeline, Resplendent Cathar #29 · Ruinous Ultimatum #30 · Champion of Lambholt #31 · Blasphemous Act #33 · Beast Within #35 · Ohran Frostfang #36 · Kodama's Reach #38 · Skullclamp #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 566 decks)
+## cEDH staples (top of bracket 5, 566 decks)
 _Source: edhrec.com/staples/dune-brood/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 95% · 2. Birds of Paradise 95% · 3. Vampiric Tutor 94% · 4. Esper Sentinel 91% · 5. Silence 90% · 6. Enlightened Tutor 90% · 7. Ignoble Hierarch 86% · 8. Deflecting Swat 86% · 9. Boseiju, Who Endures 86% · 10. Deathrite Shaman 83%

@@ -1,6 +1,6 @@
 # Archetype: stax
 
-> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Grand Arbiter v1.3](../../decks/grand-arbiter-b4-v1.3.md) (Azorius, bracket 5; built as the old bracket 4). v1.1 re-applied the general lessons of the first Y'shtola review; v1.2 and v1.3 answered the human reviewer's notes ("more ways to break parity"; "the stax plan isn't helping you win"). Numbers marked ⚙️ rest on that one deck.
+> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Grand Arbiter v1.3](../../decks/grand-arbiter-b5-v1.3.md) (Azorius, bracket 5; built as the old bracket 4). v1.1 re-applied the general lessons of the first Y'shtola review; v1.2 and v1.3 answered the human reviewer's notes ("more ways to break parity"; "the stax plan isn't helping you win"). Numbers marked ⚙️ rest on that one deck.
 
 ## In one line
 Lock the table out of a resource your deck doesn't need, then spend that resource on a win the lock can't stop. **The lock and the win run on the same engine:** in Grand Arbiter v1.3 the lock takes lands, and both the ramp and the combo are rocks.

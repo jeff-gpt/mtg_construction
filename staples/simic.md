@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/simic, /lands/simic, /mana-rocks/simic), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (395,024 decks).
-> Staples cover Optimized (bracket 4, 13,328 decks) and Upgraded (bracket 3, 34,020 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 13,328 decks) and Upgraded (the old bracket 3, now brackets 3–4; 34,020 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -64,7 +64,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rogue's Passage (land) #20 · Alchemist's Refuge (land) #24 · Negate #25 · Aesi, Tyrant of Gyre Strait #27 · Scute Swarm #29 · Hardened Scales #30 · Sakura-Tribe Elder #32 · Explore #35 · Mosswort Bridge (land) #36 · Garruk's Uprising #38 · Avenger of Zendikar #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 6,939 decks)
+## cEDH staples (top of bracket 5, 6,939 decks)
 _Source: edhrec.com/staples/simic/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 93% · 2. Fierce Guardianship 91% · 3. Mystic Remora 90% · 4. Force of Will 89% · 5. Rhystic Study 89% · 6. Boseiju, Who Endures 88% · 7. Finale of Devastation 86% · 8. Otawara, Soaring City 86% · 9. Flusterstorm 84% · 10. Ancient Tomb 83%

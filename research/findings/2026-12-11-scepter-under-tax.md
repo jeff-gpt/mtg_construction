@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Grand Arbiter Augustin IV; in general, any tax-stax deck with a Scepter finisher |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | adopted (rules finding) |
 | Source | Anti-synergy check while building Grand Arbiter v1 |
 | Why unplayed | — (an interaction, not a card) |

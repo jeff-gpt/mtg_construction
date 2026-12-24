@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/grixis, /lands/grixis, /mana-rocks/grixis), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (500,015 decks).
-> Staples cover Optimized (bracket 4, 20,117 decks) and Upgraded (bracket 3, 45,031 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 20,117 decks) and Upgraded (the old bracket 3, now brackets 3–4; 45,031 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -63,7 +63,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rogue's Passage (land) #16 · Terminate #17 · Negate #20 · Vandalblast #22 · Propaganda #29 · Black Market Connections #30 · Withering Torment #32 · Big Score #33 · Bedevil #34 · Anger #35 · Rakdos Charm #37 · Thrill of Possibility #39 · The Black Gate (land) #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 11,531 decks)
+## cEDH staples (top of bracket 5, 11,531 decks)
 _Source: edhrec.com/staples/grixis/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Dark Ritual 96% · 2. Demonic Tutor 96% · 3. Vampiric Tutor 94% · 4. Rhystic Study 94% · 5. Mystic Remora 93% · 6. Thassa's Oracle 92% · 7. Underworld Breach 92% · 8. Ancient Tomb 91% · 9. Force of Will 91% · 10. Demonic Consultation 89%

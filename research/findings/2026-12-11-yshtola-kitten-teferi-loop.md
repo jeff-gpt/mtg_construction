@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola, Night's Blessed; any Esper deck with Teferi, Time Raveler and a cheap rock |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | second angle (reasoned, not simulated) |
 | Source | Commander Spellbook `find-my-combos` on v1.2 (almost-included: Teferi + Displacer Kitten + Sol Ring / Mana Vault), then a rules check against Y'shtola's trigger. Found during the [blind back-test](2026-12-11-yshtola-backtest.md) |
 | Why unplayed | overlooked: 9% of Y'shtola decks on EDHREC; Teferi sits in the removal slots, so the deck doesn't look like a combo deck |
@@ -41,7 +41,7 @@ Finishes:
 | Assembly turn | reasoned: turn 5–6 with Sol Ring out early; Teferi is often already on the battlefield as removal | reasoned: turn 5–6 |
 | Resilience | Teferi stops instant-speed responses to the loop itself (only abilities can interrupt). Kitten is a 2/2 that dies to any removal before the combo turn. Wipes hit both | each loop step is a trigger that can be answered by instant-speed enchantment removal. Survives creature wipes |
 | Speed | wins the turn it's assembled, at sorcery speed | wins on the next life gain, at any speed |
-| Bracket fit | fine in bracket 4 (no Game Changer added) | same |
+| Bracket fit | bracket 5. Displacer Kitten became a Game Changer (Combo Pieces) on 2026-12-14, so it adds one; when this was researched it added none | same; no Game Changers in the core |
 | Slots displaced | 1 (Kitten) | — |
 
 The two lines are stopped by different answers: the Blood loop by enchantment removal, the Kitten loop by creature removal before it starts. The Kitten loop is also the one way the deck uses Y'shtola herself as the kill.

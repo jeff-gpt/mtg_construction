@@ -100,8 +100,8 @@ Written for v1.2 (control was chosen for v1.3), in response to the reviewer's fe
   |---|---|---|
   | Grim Monolith | +1 turn 2 → 3 | Game Changer; also W3 |
   | Basalt Monolith | +0 turn 3, then untaps | W3 piece |
-  | Mox Amber | +1 at 0 | Needs a legend. v1.2 has Y'shtola, Delney, Kambal, Lotho, Vito, Sheoldred, Teferi |
-  | Mox Opal | +1 at 0 | Only with 3+ artifacts; weak here |
+  | Mox Amber | +1 at 0 | Game Changer since 2026-12-14. Needs a legend. v1.2 has Y'shtola, Delney, Kambal, Lotho, Vito, Sheoldred, Teferi |
+  | Mox Opal | +1 at 0 | Game Changer since 2026-12-14. Only with 3+ artifacts; weak here |
   | Mind Stone, Fellwar Stone | neutral rocks | Ramp, not mana-positive |
 
 - **Lands:**
@@ -119,7 +119,7 @@ Written for v1.2 (control was chosen for v1.3), in response to the reviewer's fe
 | Spell profile | More noncreature spells of mana value 3+ | Cheapest possible; most combo pieces don't trigger her |
 | Lands | 32–33 | 29–31 |
 | Cuts | Lotus Petal and cheap filler that doesn't trigger her | Propaganda, Ghostly Prison, Kambal, slow card advantage |
-| Bracket | Comfortably the old Bracket 4 (now the low end of bracket 5) | Edge of the old Brackets 4 and 5 (fast mana and 2-card combos aimed at turns 4–6; now bracket 5, toward the cEDH end) |
+| Bracket | Bracket 5, low end (the old bracket 4) | Bracket 5, toward the cEDH end (fast mana and 2-card combos aimed at turns 4–6) |
 
 **Recommendation: control.** Two of the reviewer's four points (synergy, the Curiosity package) only pay off
 in a Y'shtola engine deck. Her trigger wants spells of mana value 3 or more, which turbo cuts. And dropping

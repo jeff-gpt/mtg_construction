@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/temur, /lands/temur, /mana-rocks/temur), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (345,589 decks).
-> Staples cover Optimized (bracket 4, 12,595 decks) and Upgraded (bracket 3, 31,796 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 12,595 decks) and Upgraded (the old bracket 3, now brackets 3–4; 31,796 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -65,7 +65,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Temur Battlecrier #20 · Growth Spiral #24 · Dragon Tempest #25 · Lathliss, Dragon Queen #26 · Arcane Denial #27 · Atarka, World Render #29 · Mosswort Bridge (land) #31 · Kessig Wolf Run (land) #33 · Sarkhan, Soul Aflame #35 · Rapid Hybridization #36 · Elemental Bond #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 7,315 decks)
+## cEDH staples (top of bracket 5, 7,315 decks)
 _Source: edhrec.com/staples/temur/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 92% · 2. Boseiju, Who Endures 86% · 3. Mystic Remora 84% · 4. Rhystic Study 83% · 5. Ancient Tomb 82% · 6. Fierce Guardianship 82% · 7. Deflecting Swat 80% · 8. Otawara, Soaring City 80% · 9. Gaea's Cradle 79% · 10. Force of Will 79%

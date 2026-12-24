@@ -3,7 +3,7 @@
 Notes and data for building Magic: The Gathering Commander decks.
 
 ## Staples by colour identity
-Each file lists the manabase first (lands, then mana rocks) and then general staples, using EDHREC data filtered to the Upgraded and Optimized brackets. Each file also has a price-insensitive manabase and the cEDH (bracket 5) staples, because this project ignores card price. [METHOD.md](METHOD.md) explains how a staple is defined and where the data comes from.
+Each file lists the manabase first (lands, then mana rocks) and then general staples, using EDHREC data from its Upgraded and Optimized filters (the old brackets 3 and 4; see METHOD.md for how they map to Wizards' current brackets). Each file also has a price-insensitive manabase and the cEDH staples (the top of bracket 5), because this project ignores card price. [METHOD.md](METHOD.md) explains how a staple is defined and where the data comes from.
 
 | Colours | Identity |
 |---|---|
@@ -27,7 +27,7 @@ Reusable card packages: [packages/](packages/README.md).
 Research into new ways to play and win, kept separate from the strategy: [research/](research/README.md) (knowledge base: findings, hooks, win routes, rejected ideas, backlog). Run it with the project skill `mtg-line-research` (`.claude/skills/mtg-line-research/`). Adopted findings become packages; decks pick them up through normal builds.
 
 ## Decks
-- [Y'shtola, Night's Blessed — Bracket 4, v1.3](decks/yshtola-b4-v1.3.md) ([list](decks/yshtola-b4-v1.3.txt); [packages](decks/yshtola-packages.md); earlier lists kept for comparison)
-- [Grand Arbiter Augustin IV — Bracket 4 stax, v1.3](decks/grand-arbiter-b4-v1.3.md) ([list](decks/grand-arbiter-b4-v1.3.txt))
+- [Y'shtola, Night's Blessed — Bracket 5 control, v1.3](decks/yshtola-b5-v1.3.md) ([list](decks/yshtola-b5-v1.3.txt); [packages](decks/yshtola-packages.md); earlier lists kept for comparison)
+- [Grand Arbiter Augustin IV — Bracket 5 stax, v1.3](decks/grand-arbiter-b5-v1.3.md) ([list](decks/grand-arbiter-b5-v1.3.txt))
 
 Check a list with `/usr/bin/python3 scripts/deck_check.py decks/<deck>.txt` (legality, Game Changers, curve, price) and `/usr/bin/python3 scripts/mana_sim.py decks/<deck>.txt` (coloured sources, land-count formulas, casting simulation). Build a card page with an Archidekt export button: `/usr/bin/python3 scripts/build_deck_html.py decks/<deck>.txt` (writes `data/deck-<deck>.html`); plain Archidekt text: `scripts/to_archidekt.py`.

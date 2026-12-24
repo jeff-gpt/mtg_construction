@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/esper, /lands/esper, /mana-rocks/esper), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (480,550 decks).
-> Staples cover Optimized (bracket 4, 24,799 decks) and Upgraded (bracket 3, 46,702 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 24,799 decks) and Upgraded (the old bracket 3, now brackets 3–4; 46,702 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -64,7 +64,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Baleful Strix #15 · Arcane Denial #18 · Damn #19 · Brainstorm #27 · Authority of the Consuls #30 · Despark #32 · Negate #35 · Supreme Verdict #36 · Phyrexian Arena #37 · Generous Gift #38 · Snuff Out #39 · Vindicate #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 10,374 decks)
+## cEDH staples (top of bracket 5, 10,374 decks)
 _Source: edhrec.com/staples/esper/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Rhystic Study 95% · 2. Demonic Tutor 94% · 3. Vampiric Tutor 93% · 4. Mystic Remora 92% · 5. Force of Will 92% · 6. Esper Sentinel 90% · 7. Thassa's Oracle 90% · 8. Enlightened Tutor 89% · 9. Dark Ritual 88% · 10. Ancient Tomb 87%

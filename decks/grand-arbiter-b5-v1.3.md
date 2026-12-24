@@ -1,11 +1,11 @@
 # Grand Arbiter Augustin IV: Bracket 5 stax, version 1.3
 
-> **Bracket (re-labelled 2026-12-24):** built as the old bracket 4 (Optimized). Under [Wizards' 2026-12-14 brackets](../construction-strategy/core.md#1-bracket-rules-come-first) that is **bracket 5 (Unlimited)**: 21 Game Changers (the new bracket 4 allows 6, at most 3 of them fast mana), and Armageddon, Ravages of War, Winter Orb, Static Orb and Hokori are mass land denial, which only bracket 5 allows. The `b4` in the file names is kept, so links and version history still match.
+> **Bracket (re-labelled 2026-12-24):** built as the old bracket 4 (Optimized). Under [Wizards' 2026-12-14 brackets](../construction-strategy/core.md#1-bracket-rules-come-first) that is **bracket 5 (Unlimited)**: 21 Game Changers (the new bracket 4 allows 6, at most 3 of them fast mana), and Armageddon, Ravages of War, Winter Orb, Static Orb and Hokori are mass land denial, which only bracket 5 allows. Its files, earlier versions included, were renamed from `b4` to `b5` the same day.
 
 > Built 2026-12-11 with [construction-strategy v3](../construction-strategy/history/v3.md), the first deck built from v3. v1.1 (2026-12-20) re-applies the first review round's general advice (see "Changes in v1.1"). v1.2 (2026-12-23) answers the human reviewer's note "include more ways to break parity" (see "Changes in v1.2"). v1.3 (2026-12-24) answers the reviewer's second note, that the stax plan wasn't helping the deck win (see "Changes in v1.3"). Price is ignored.
-> - Decklist: [grand-arbiter-b4-v1.3.txt](grand-arbiter-b4-v1.3.txt), 100 cards. Its sections are the packages.
-> - Check it with `/usr/bin/python3 scripts/deck_check.py decks/grand-arbiter-b4-v1.3.txt` and `/usr/bin/python3 scripts/mana_sim.py decks/grand-arbiter-b4-v1.3.txt`.
-> - Card page: `/usr/bin/python3 scripts/build_deck_html.py decks/grand-arbiter-b4-v1.3.txt`.
+> - Decklist: [grand-arbiter-b5-v1.3.txt](grand-arbiter-b5-v1.3.txt), 100 cards. Its sections are the packages.
+> - Check it with `/usr/bin/python3 scripts/deck_check.py decks/grand-arbiter-b5-v1.3.txt` and `/usr/bin/python3 scripts/mana_sim.py decks/grand-arbiter-b5-v1.3.txt`.
+> - Card page: `/usr/bin/python3 scripts/build_deck_html.py decks/grand-arbiter-b5-v1.3.txt`.
 
 **Commander:** Grand Arbiter Augustin IV {2}{W}{U}, a 2/3 and a Game Changer.
 - White spells you cast cost 1 less. Blue spells you cast cost 1 less, so a white-and-blue spell costs 2 less.
@@ -71,8 +71,8 @@ Tested and rejected:
 
 ## Strategy steps (v3, section 8)
 1. **Bracket and commander:**
-   - **Bracket 4** (old numbering; now bracket 5): Game Changers are unlimited, and mass land destruction and two-card combos are allowed.
-   - **Commander data:** on EDHREC (fetched 2026-12-11), Grand Arbiter has 1,631 bracket-4 decks and 258 cEDH decks. His tags: Stax 290, Control 199, Hatebears 76, Pillow Fort 51, Combo 42 and Prison 42.
+   - **Bracket 5** (built as the old bracket 4, which had the same freedoms): Game Changers are unlimited, and mass land denial and two-card combos are allowed.
+   - **Commander data:** on EDHREC (fetched 2026-12-11), Grand Arbiter has 1,631 decks in EDHREC's Optimized filter (the old bracket 4) and 258 cEDH decks, both now bracket 5. His tags: Stax 290, Control 199, Hatebears 76, Pillow Fort 51, Combo 42 and Prison 42.
 2. **Archetype: stax.**
    - **Commander-fit test:** he passes about as cleanly as possible, because his text *is* a stax piece. He taxes opponents and discounts his own spells, so symmetric taxes become one-sided.
    - **Win turn:** stax wins late. The target is turn 8 or later, with the combo as the closer.

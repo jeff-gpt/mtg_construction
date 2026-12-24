@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/bant, /lands/bant, /mana-rocks/bant), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (343,628 decks).
-> Staples cover Optimized (bracket 4, 11,312 decks) and Upgraded (bracket 3, 32,905 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 11,312 decks) and Upgraded (the old bracket 3, now brackets 3–4; 32,905 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -64,7 +64,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Forgotten Ancient #16 · Generous Gift #17 · Incubation Druid #18 · Rampant Growth #19 · Arcane Denial #20 · Inspiring Call #21 · Kami of Whispered Hopes #23 · Damning Verdict #28 · Kutzil, Malamet Exemplar #29 · Sphere Grid #30 · Fathom Mage #32 · Loran of the Third Path #39
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 4,254 decks)
+## cEDH staples (top of bracket 5, 4,254 decks)
 _Source: edhrec.com/staples/bant/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 93% · 2. Boseiju, Who Endures 88% · 3. Noble Hierarch 88% · 4. Force of Will 88% · 5. Mystic Remora 87% · 6. Rhystic Study 86% · 7. Esper Sentinel 86% · 8. Fierce Guardianship 86% · 9. Gaea's Cradle 84% · 10. Otawara, Soaring City 84%

@@ -19,8 +19,8 @@ Working numbers: a draft from v2's research and our builds, all built as the old
 ## Decks built, by archetype
 | Archetype | Decks | Reviewed |
 |---|---|---|
-| Control | [Y'shtola v1.3](../../decks/yshtola-b4-v1.3.md) (Esper, bracket 5; built as the old bracket 4) | round 1 |
-| Stax | [Grand Arbiter v1.3](../../decks/grand-arbiter-b4-v1.3.md) (Azorius, bracket 5; built as the old bracket 4) | two human notes answered: parity breakers (v1.2), one plan (v1.3); v1.1 re-applies Y'shtola's round 1 |
+| Control | [Y'shtola v1.3](../../decks/yshtola-b5-v1.3.md) (Esper, bracket 5; built as the old bracket 4) | round 1 |
+| Stax | [Grand Arbiter v1.3](../../decks/grand-arbiter-b5-v1.3.md) (Azorius, bracket 5; built as the old bracket 4) | two human notes answered: parity breakers (v1.2), one plan (v1.3); v1.1 re-applies Y'shtola's round 1 |
 
 ## Writing a new archetype file
 Copy [TEMPLATE.md](TEMPLATE.md) when the first deck of a new archetype is built. Move that archetype's row out of "not written", and keep the profile table's numbers in step with the file.

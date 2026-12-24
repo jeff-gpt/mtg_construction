@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/mono-blue, /lands/mono-blue, /mana-rocks/mono-blue), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (323,904 decks).
-> Staples cover Optimized (bracket 4, 16,975 decks) and Upgraded (bracket 3, 24,882 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 16,975 decks) and Upgraded (the old bracket 3, now brackets 3–4; 24,882 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -56,7 +56,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Aetherize #13 · Reality Shift #22 · Opt #25 · Preordain #26 · Laboratory Maniac #27 · Snap #31 · Archmage Emeritus #32 · Teferi's Ageless Insight #33 · Archmage's Charm #34 · Nykthos, Shrine to Nyx (land) #38 · Castle Vantress (land) #39 · War Room (land) #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,256 decks)
+## cEDH staples (top of bracket 5, 5,256 decks)
 _Source: edhrec.com/staples/mono-blue/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Rhystic Study 88% · 2. Force of Will 88% · 3. Mystic Remora 87% · 4. Fierce Guardianship 86% · 5. Ancient Tomb 82% · 6. Force of Negation 80% · 7. Urza's Saga 79% · 8. Swan Song 79% · 9. Otawara, Soaring City 77% · 10. The One Ring 76%

@@ -18,7 +18,7 @@ Each step has a section below.
 7. **Roles** (§6): fill the rest to the archetype's role counts, preferring cards that fill two roles or count as enablers.
 8. **Curve and cut to 99.**
 9. **Check:**
-   - `scripts/deck_check.py`: legality, Game Changers, curve and price
+   - `scripts/deck_check.py`: legality, Game Changers by category, the lowest bracket they and any mass land denial allow, curve and price. Check two-card combos and extra turns by hand
    - `scripts/mana_sim.py`: coloured sources and castability against the target
    - Commander Spellbook's find-my-combos with the whole list: unintended combos
 10. **Write the deck notes** (§7): packages as the decklist's sections (they become Archidekt categories), the package map, the commander audit, anti-synergies checked, questions for the reviewer.
@@ -36,7 +36,7 @@ Source: Wizards of the Coast, [Commander Brackets beta update of 2026-12-14](htt
 | 5 Unlimited | unlimited | not stated | yes | yes | yes |
 
 - **Old and new numbers.** The old brackets 4 (Optimized) and 5 (cEDH) were merged into the new **bracket 5, Unlimited**. It covers cEDH but isn't limited to it: "the strongest possible decks you can, prioritizing victory over everything", with no restrictions. The new **bracket 4, High-Power**, is carved from the top of the old bracket 3: "explosive and powerful decks that are well tuned". Brackets 2 and 3 were renamed from Core and Upgraded to Battlecruiser and Clash.
-- **Decks labelled before 2026-12-14:** "bracket 4" in older deck notes, archetype files and packages means the old Optimized bracket: unlimited Game Changers and mass land destruction allowed. That is the new bracket 5. Re-label a deck when it's next revised, and check it against the new bracket 4 if that's its target.
+- **This repo uses the new numbers.** Everything was re-labelled on 2026-12-24: both decks so far were built as the old bracket 4 (Optimized) and are now bracket 5, files renamed from `b4` to `b5`. Only [history/](history/) and the EDHREC filter names in `staples/` (Optimized, Upgraded) keep the old numbering; [METHOD.md](../METHOD.md) maps them.
 - **Extra turns:** the old "no chaining extra turns" became an intent test: *"Do you intend to take more than one additional turn?"* Brackets 1–3 answer no. Wizards' rule of thumb: no more than one extra-turn card per deck.
 - **Two-card combos:** brackets 1–3 allow none. Bracket 3 lost its "before turn six" exception, so a late two-card combo no longer fits there. A combo that happens with an opponent's cards isn't barred, but Wizards suggests not winning with one by accident in brackets 1–3.
 - **Mass land denial:** allowed only in bracket 5. Armageddon, Ravages of War and Winter Orb-style locks put a deck in bracket 5.
@@ -212,7 +212,7 @@ Each deck goes through: build, review, revise, generalise.
 ## Tooling
 | Status | Tool | What it does |
 |---|---|---|
-| Built | `scripts/deck_check.py` | Count, singleton rule, legality, colour identity, Game Changers, curve, sections, Card Kingdom price |
+| Built | `scripts/deck_check.py` | Count, singleton rule, legality, colour identity, Game Changers by category, lowest bracket allowed (Game Changers and known mass land denial; not combos or extra turns), curve, sections, Card Kingdom price |
 | Built | `scripts/mana_sim.py` | Coloured sources against Karsten's table, both land formulas, castability simulation (conservative: see §5) |
 | Built | `scripts/build_deck_html.py`, `scripts/to_archidekt.py` | Card page with an Archidekt export; plain Archidekt text |
 | To build | Commander Spellbook import | Combo packages for each colour identity |

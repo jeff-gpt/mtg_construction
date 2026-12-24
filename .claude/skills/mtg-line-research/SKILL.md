@@ -52,7 +52,7 @@ Stop at the **first** rule that fires, and report which one it was:
    - If the commander is marked saturated, only do a reopen scope.
    - *Blind back-tests read none of these yet:* see Back-testing.
 2. **Read the commander's text** from Scryfall (cached by `scripts/deck_check.py` in `data/.scryfall_deck_cache.json`). Never write a card's text from memory.
-3. **Note the constraints:** the bracket and the user's preferences. The user doesn't play Thassa's Oracle combos; price is ignored.
+3. **Note the constraints:** the bracket, as Wizards defined it on 2026-12-14 (`construction-strategy/core.md` §1), and the user's preferences. The user doesn't play Thassa's Oracle combos; price is ignored.
 4. **Write down the deck's own hooks and constraints** before generating anything. Step 3's anti-synergy check needs them. This means:
    - the commander's stats, such as power 2 for Delney
    - what the deck's engines trigger on
@@ -122,7 +122,7 @@ For each candidate ranked high enough to test, fill in the comparison table in `
 | Assembly turn | the simulator if available (see Tooling), else reason it out and **say it's reasoned** |
 | Resilience | which common answers stop it; do opponents' usual answers already cover it? |
 | Speed | the turn it wins, or how many turns once set up |
-| Bracket fit | Game Changers, two-card combo rules, minimum game length |
+| Bracket fit | Game Changers (count, and Permanent Fast Mana in brackets 3–4), two-card combos (brackets 4–5 only), mass land denial (bracket 5 only), expected turns of setup |
 | Cost in slots | what it displaces |
 
 **Verdict:**

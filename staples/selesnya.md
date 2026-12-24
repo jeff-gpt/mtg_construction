@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/selesnya, /lands/selesnya, /mana-rocks/selesnya), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (310,737 decks).
-> Staples cover Optimized (bracket 4, 7,841 decks) and Upgraded (bracket 3, 26,155 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 7,841 decks) and Upgraded (the old bracket 3, now brackets 3–4; 26,155 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -63,7 +63,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rogue's Passage (land) #14 · Rampant Growth #15 · Swiftfoot Boots #17 · Farseek #19 · Kodama's Reach #27 · Champion of Lambholt #28 · Akroma's Will #32 · Flawless Maneuver #34 · Austere Command #35 · Hardened Scales #38 · Lightning Greaves #39 · Felidar Retreat #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 1,838 decks)
+## cEDH staples (top of bracket 5, 1,838 decks)
 _Source: edhrec.com/staples/selesnya/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 84% · 2. Boseiju, Who Endures 83% · 3. Esper Sentinel 81% · 4. Eladamri's Call 81% · 5. Worldly Tutor 78% · 6. Avacyn's Pilgrim 78% · 7. Gaea's Cradle 78% · 8. Enlightened Tutor 75% · 9. Silence 75% · 10. Ranger-Captain of Eos 75%

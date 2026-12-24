@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/naya, /lands/naya, /mana-rocks/naya), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (433,821 decks).
-> Staples cover Optimized (bracket 4, 13,617 decks) and Upgraded (bracket 3, 43,780 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 13,617 decks) and Upgraded (the old bracket 3, now brackets 3–4; 43,780 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -64,7 +64,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Etali, Primal Storm #25 · Zacama, Primal Calamity #26 · Chaos Warp #27 · Etali, Primal Conqueror #29 · Mosswort Bridge (land) #31 · Ghalta, Primal Hunger #32 · Kessig Wolf Run (land) #33 · Skullclamp #34 · Apex Altisaur #35 · Regisaur Alpha #37 · Ghalta, Stampede Tyrant #38 · Return of the Wildspeaker #39
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 2,593 decks)
+## cEDH staples (top of bracket 5, 2,593 decks)
 _Source: edhrec.com/staples/naya/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 86% · 2. Esper Sentinel 83% · 3. Enlightened Tutor 82% · 4. Boseiju, Who Endures 80% · 5. Delighted Halfling 78% · 6. Worldly Tutor 78% · 7. Ancient Tomb 77% · 8. Silence 76% · 9. Gaea's Cradle 75% · 10. Ranger-Captain of Eos 70%

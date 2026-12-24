@@ -11,7 +11,7 @@
 | Stopped by | Enchantment or creature removal in response to the loop (it's a chain of triggers, so each one can be answered). "Can't gain life" effects. Tainted Remedy, which turns your life gain into life loss |
 | Fits | Control, midrange and slug as the finisher. Turbo as a backup. Brackets 4–5 (a two-card combo; bracket 3 has allowed none since 2026-12-14). No Game Changers in the core |
 | Shares pieces with | Life-gain engines (Y'shtola's trigger, Kambal) start it |
-| Played in | [Y'shtola v1.3](../decks/yshtola-b4-v1.3.md): Exquisite Blood, Sanguine Bond, Enduring Tenacity |
+| Played in | [Y'shtola v1.3](../decks/yshtola-b5-v1.3.md): Exquisite Blood, Sanguine Bond, Enduring Tenacity |
 
 ## How it works
 1. An opponent loses life, so Exquisite Blood gains you that much.

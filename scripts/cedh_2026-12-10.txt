@@ -1,4 +1,4 @@
-# EDHREC cEDH (bracket 5) staples, top 40 per colour identity, fetched 2026-12-10, 2-year window.
+# EDHREC cEDH staples (the top of bracket 5), top 40 per colour identity, fetched 2026-12-10, 2-year window.
 # Source: https://edhrec.com/staples/{slug}/cedh
 # Format: "@slug decks", then one card per line in rank order, "Card|NN" where EDHREC shows a %.
 

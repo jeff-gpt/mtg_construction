@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/yore-tiller, /lands/yore-tiller, /mana-rocks/yore-tiller), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (70,213 decks).
-> Staples cover Optimized (bracket 4, 3,207 decks) and Upgraded (bracket 3, 5,628 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 3,207 decks) and Upgraded (the old bracket 3, now brackets 3–4; 5,628 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 > ⚠️ Small sample: a few artifact commanders (Urza, Sai, Emry, Jhoira, Breya) dominate this identity, so many of these "staples" are artifact-deck cards rather than generic picks.
@@ -56,7 +56,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Avacyn, Angel of Horror #3 · Brainstorm #5 · Nissa, Leyline Tamer #6 · Darksteel Angel #11 · Fatehold Charm #16 · The Theorist, Jace Beleren #17 · Archon of Cruelty #19 · Skrelv's Hive (land) #20 · Flawless Maneuver #22 · Brainsurge #23 · Proteus Staff #24 · Memnarch, the Warden #25 · Identity Echo #26 · Grand Crescendo #27 · Serra's Emissary #28 · Thought Monitor #29 · Dispatch #32 · Thopter Spy Network #34 · White Sun's Twilight #35 · Despark #36 · Secure the Wastes #37 · Elspeth, Sun's Champion #38
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,400 decks)
+## cEDH staples (top of bracket 5, 5,400 decks)
 _Source: edhrec.com/staples/yore-tiller/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 98% · 2. Vampiric Tutor 97% · 3. Mystic Remora 97% · 4. Rhystic Study 97% · 5. Force of Will 96% · 6. Enlightened Tutor 96% · 7. Underworld Breach 96% · 8. Dark Ritual 96% · 9. Esper Sentinel 95% · 10. Silence 95%

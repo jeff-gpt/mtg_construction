@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/mono-white, /lands/mono-white, /mana-rocks/mono-white), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (315,333 decks).
-> Staples cover Optimized (bracket 4, 8,787 decks) and Upgraded (bracket 3, 26,931 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 8,787 decks) and Upgraded (the old bracket 3, now brackets 3–4; 26,931 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -60,7 +60,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Knight of the White Orchid #23 · Oketra's Monument #25 · Stroke of Midnight #28 · Sword of the Animist #32 · Soul Warden #34 · The Wind Crystal #38 · Sun Titan #39 · Castle Ardenvale (land) #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 1,459 decks)
+## cEDH staples (top of bracket 5, 1,459 decks)
 _Source: edhrec.com/staples/mono-white/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Enlightened Tutor 87% · 2. Swords to Plowshares 80% · 3. Ancient Tomb 78% · 4. Esper Sentinel 73% · 5. Urza's Saga 73% · 6. Silence 71% · 7. Path to Exile 65% · 8. Drannith Magistrate 58% · 9. Smothering Tithe 58% · 10. Grand Abolisher 57%

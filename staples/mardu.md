@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/mardu, /lands/mardu, /mana-rocks/mardu), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (421,194 decks).
-> Staples cover Optimized (bracket 4, 15,976 decks) and Upgraded (bracket 3, 42,463 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 15,976 decks) and Upgraded (the old bracket 3, now brackets 3–4; 42,463 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -58,7 +58,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Vault of the Archangel (land) #11 · Rogue's Passage (land) #13 · Deadly Dispute #15 · Adeline, Resplendent Cathar #16 · Pitiless Plunderer #18 · Windcrag Siege #22 · Morbid Opportunist #24 · Isshin, Two Heavens as One #27 · Professional Face-Breaker #28 · Mirkwood Bats #29 · Impact Tremors #31 · Generous Gift #32 · Akroma's Will #34 · Reconnaissance #35 · Voice of Victory #36 · Anim Pakal, Thousandth Moon #38 · Faithless Looting #39 · Crackling Doom #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 4,462 decks)
+## cEDH staples (top of bracket 5, 4,462 decks)
 _Source: edhrec.com/staples/mardu/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 94% · 2. Vampiric Tutor 93% · 3. Dark Ritual 92% · 4. Esper Sentinel 89% · 5. Enlightened Tutor 89% · 6. Silence 87% · 7. Ancient Tomb 87% · 8. Grand Abolisher 85% · 9. Underworld Breach 84% · 10. Deflecting Swat 83%

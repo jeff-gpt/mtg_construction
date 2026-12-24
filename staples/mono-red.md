@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/mono-red, /lands/mono-red, /mana-rocks/mono-red), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (403,691 decks).
-> Staples cover Optimized (bracket 4, 18,846 decks) and Upgraded (bracket 3, 30,922 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 18,846 decks) and Upgraded (the old bracket 3, now brackets 3–4; 30,922 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -57,7 +57,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Unexpected Windfall #20 · Rogue's Passage (land) #24 · The Fire Crystal #27 · Bolt Bend #28 · Demand Answers #31 · Neheb, the Eternal #34 · Solemn Simulacrum #36 · Castle Embereth (land) #37 · Runaway Steam-Kin #38 · Spinerock Knoll (land) #39 · Fiery Emancipation #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,042 decks)
+## cEDH staples (top of bracket 5, 5,042 decks)
 _Source: edhrec.com/staples/mono-red/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Jeska's Will 85% · 2. Deflecting Swat 85% · 3. Pyroblast 81% · 4. Ancient Tomb 81% · 5. Red Elemental Blast 80% · 6. Simian Spirit Guide 76% · 7. Urza's Saga 71% · 8. Lightning Bolt 68% · 9. The One Ring 60% · 10. Abrade 59%

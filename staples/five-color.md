@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/five-color, /lands/five-color, /mana-rocks/five-color), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (733,683 decks).
-> Staples cover Optimized (bracket 4, 27,777 decks) and Upgraded (bracket 3, 59,326 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 27,777 decks) and Upgraded (the old bracket 3, now brackets 3–4; 59,326 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -62,7 +62,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Rampant Growth #17 · Blasphemous Act #18 · Garruk's Uprising #20 · Cascading Cataracts (land) #21 · Dryad of the Ilysian Grove #25 · Leyline of the Guildpact #27 · Swiftfoot Boots #28 · Beast Within #30 · Kindred Discovery #31 · Rhythm of the Wild #32 · Temur Ascendancy #34 · Sanctum Weaver #37 · Yavimaya, Cradle of Growth (land) #38 · Sythis, Harvest's Hand #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 11,828 decks)
+## cEDH staples (top of bracket 5, 11,828 decks)
 _Source: edhrec.com/staples/five-color/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 92% · 2. Vampiric Tutor 91% · 3. Rhystic Study 87% · 4. Mystic Remora 87% · 5. Birds of Paradise 84% · 6. Silence 82% · 7. Esper Sentinel 80% · 8. Enlightened Tutor 78% · 9. Flusterstorm 78% · 10. Ancient Tomb 77%

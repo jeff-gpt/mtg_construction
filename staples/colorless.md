@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/colorless, /lands/colorless, /mana-rocks/colorless), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (103,090 decks).
-> Staples cover Optimized (bracket 4, 4,893 decks) and Upgraded (bracket 3, 9,067 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 4,893 decks) and Upgraded (the old bracket 3, now brackets 3–4; 9,067 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -62,7 +62,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Tomb of the Spirit Dragon (land) #21 · Temple of the False God (land) #24 · Eldritch Immunity #30 · Solemn Simulacrum #32 · Kozilek's Command #36 · Scavenger Grounds (land) #37
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 749 decks)
+## cEDH staples (top of bracket 5, 749 decks)
 _Source: edhrec.com/staples/colorless/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Forsaken Monument 95% · 2. Mystic Forge 92% · 3. Ancient Tomb 91% · 4. Urza's Power Plant 91% · 5. Urza's Tower 91% · 6. Urza's Mine 91% · 7. Urza's Saga 90% · 8. The One Ring 87% · 9. All Is Dust 87% · 10. Sensei's Divining Top 86%

@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola, Night's Blessed; in general, any commander that damages each opponent |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | adopted (reviewer-sourced) |
 | Source | Reviewer feedback round 1: "no reason not to play curiosity package". **Our process missed it**, so it's the target of the Y'shtola back-test |
 | Why unplayed | overlooked by our build: Ophidian Eye was in v1.1, the other pieces weren't. EDHREC listed Tandem Lookout as a high-lift card |

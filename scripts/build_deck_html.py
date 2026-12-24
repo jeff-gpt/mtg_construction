@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render a decklist (decks/*.txt) as a page of card images at data/deck-<name>.html.
 
-usage: /usr/bin/python3 scripts/build_deck_html.py decks/yshtola-b4-v1.2.txt
+usage: /usr/bin/python3 scripts/build_deck_html.py decks/yshtola-b5-v1.2.txt
 
 Reuses the staples pages' Scryfall image cache and Card Kingdom prices (build_html.py),
 the deck checker's card data (deck_check.py) and the Archidekt converter (to_archidekt.py).

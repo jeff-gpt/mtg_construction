@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/abzan, /lands/abzan, /mana-rocks/abzan), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (260,277 decks).
-> Staples cover Optimized (bracket 4, 8,629 decks) and Upgraded (bracket 3, 27,326 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 8,629 decks) and Upgraded (the old bracket 3, now brackets 3–4; 27,326 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -56,7 +56,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Swiftfoot Boots #18 · Rampant Growth #19 · Beast Within #20 · Sakura-Tribe Elder #21 · Access Tunnel (land) #24 · Arbor Adherent #25 · Ripples of Undeath #26 · Rogue's Passage (land) #28 · Kodama's Reach #29 · Lightning Greaves #30 · Jaws of Defeat #31 · Sylvan Caryatid #32 · Dusk // Dawn #33 · Peregrin Took #34 · Despark #35 · Reliquary Tower (land) #36 · The Gaffer #37 · Treebeard, Gracious Host #38 · Samwise Gamgee #39 · The Battle of Bywater #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 2,432 decks)
+## cEDH staples (top of bracket 5, 2,432 decks)
 _Source: edhrec.com/staples/abzan/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Birds of Paradise 92% · 2. Boseiju, Who Endures 85% · 3. Vampiric Tutor 84% · 4. Orcish Bowmasters 82% · 5. Ranger-Captain of Eos 81% · 6. Delighted Halfling 81% · 7. Ancient Tomb 81% · 8. Gaea's Cradle 81% · 9. Opposition Agent 78% · 10. Avacyn's Pilgrim 76%

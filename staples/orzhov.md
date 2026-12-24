@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/orzhov, /lands/orzhov, /mana-rocks/orzhov), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (395,985 decks).
-> Staples cover Optimized (bracket 4, 12,283 decks) and Upgraded (bracket 3, 36,233 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 12,283 decks) and Upgraded (the old bracket 3, now brackets 3–4; 36,233 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -65,7 +65,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Despark #12 · Inkshield #17 · Swiftfoot Boots #19 · Deadly Dispute #23 · Generous Gift #30 · Village Rites #31 · Rogue's Passage (land) #33 · Pitiless Plunderer #34 · Elenda, the Dusk Rose #35 · Fracture #38
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 1,666 decks)
+## cEDH staples (top of bracket 5, 1,666 decks)
 _Source: edhrec.com/staples/orzhov/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 89% · 2. Dark Ritual 88% · 3. Vampiric Tutor 87% · 4. Esper Sentinel 84% · 5. Swords to Plowshares 84% · 6. Enlightened Tutor 83% · 7. Ancient Tomb 79% · 8. Silence 78% · 9. Grand Abolisher 77% · 10. Orcish Bowmasters 73%

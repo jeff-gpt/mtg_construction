@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/witch-maw, /lands/witch-maw, /mana-rocks/witch-maw), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (82,786 decks).
-> Staples cover Optimized (bracket 4, 4,596 decks) and Upgraded (bracket 3, 6,412 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 4,596 decks) and Upgraded (the old bracket 3, now brackets 3–4; 6,412 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 > ⚠️ Atraxa-style decks (proliferate, poison, Phyrexians) dominate this identity, so the Upgraded list has many theme cards.
@@ -61,7 +61,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Cultivate #15 · Infectious Inquiry #21 · Vraska's Fall #22 · Bloated Contaminator #23 · Venerated Rotpriest #24 · Experimental Augury #26 · Cankerbloom #27 · Brokers Ascendancy #28 · Skrelv, Defector Mite #29 · Heroic Intervention #30 · Ichor Rats #32 · Phyresis Outbreak #33 · Unnatural Restoration #35 · Dreamtide Whale #36 · Infectious Bite #38 · Deepglow Skate #39 · Ixhel, Scion of Atraxa #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 5,013 decks)
+## cEDH staples (top of bracket 5, 5,013 decks)
 _Source: edhrec.com/staples/witch-maw/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Demonic Tutor 97% · 2. Rhystic Study 97% · 3. Vampiric Tutor 96% · 4. Birds of Paradise 95% · 5. Mystic Remora 95% · 6. Force of Will 94% · 7. Esper Sentinel 93% · 8. Silence 91% · 9. Thassa's Oracle 89% · 10. Enlightened Tutor 89%

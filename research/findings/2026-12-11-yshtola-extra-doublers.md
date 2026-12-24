@@ -4,7 +4,7 @@
 |---|---|
 | Date | 2026-12-11 |
 | Scope | Y'shtola, Night's Blessed |
-| Bracket | 4 |
+| Bracket | 5 (researched as the old bracket 4) |
 | Status | rejected |
 | Source | Hook search `id<=wub o:"additional time"` during the [blind back-test](2026-12-11-yshtola-backtest.md) |
 | Why unplayed | Roaming Throne: overlooked (11% of Y'shtola decks). Wizard's Staff: anti-synergy (found by this comparison) |

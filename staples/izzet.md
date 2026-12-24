@@ -2,7 +2,7 @@
 
 > Source: EDHREC (edhrec.com/staples/izzet, /lands/izzet, /mana-rocks/izzet), fetched 2026-12-10, default 2-year window.
 > Only counts decks whose colour identity is exactly this one. Lands and mana rocks cover all brackets (435,751 decks).
-> Staples cover Optimized (bracket 4, 20,677 decks) and Upgraded (bracket 3, 37,207 decks). See [METHOD.md](../METHOD.md).
+> Staples cover EDHREC's Optimized filter (the old bracket 4, now bracket 5; 20,677 decks) and Upgraded (the old bracket 3, now brackets 3–4; 37,207 decks). See [METHOD.md](../METHOD.md).
 > Only the top ~10 of each EDHREC list shows a %. Later entries are listed in rank order.
 
 ## Manabase
@@ -64,7 +64,7 @@ _Built from rules, not EDHREC data: the best lands and fast mana for this identi
 **Upgraded-leaning**: Negate #15 · Swiftfoot Boots #17 · Big Score #19 · Mana Geyser #22 · Expressive Iteration #24 · Goblin Electromancer #27 · Guttersnipe #28 · Stormcatch Mentor #33 · Mizzix's Mastery #34 · Coruscation Mage #38 · Abrade #40
 
 <!-- cedh:start -->
-## cEDH staples (bracket 5, 9,891 decks)
+## cEDH staples (top of bracket 5, 9,891 decks)
 _Source: edhrec.com/staples/izzet/cedh, fetched 2026-12-10. cEDH lists are effectively price-insensitive._
 
 **Top 40**: 1. Fierce Guardianship 90% · 2. Mystic Remora 90% · 3. Deflecting Swat 88% · 4. Jeska's Will 86% · 5. Mystical Tutor 85% · 6. Gamble 85% · 7. Flusterstorm 84% · 8. Underworld Breach 82% · 9. Ancient Tomb 81% · 10. An Offer You Can't Refuse 80%
