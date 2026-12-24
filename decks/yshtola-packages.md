@@ -119,7 +119,7 @@ Written for v1.2 (control was chosen for v1.3), in response to the reviewer's fe
 | Spell profile | More noncreature spells of mana value 3+ | Cheapest possible; most combo pieces don't trigger her |
 | Lands | 32–33 | 29–31 |
 | Cuts | Lotus Petal and cheap filler that doesn't trigger her | Propaganda, Ghostly Prison, Kambal, slow card advantage |
-| Bracket | Comfortably Bracket 4 | Edge of Bracket 4 and 5 (fast mana and 2-card combos aimed at turns 4–6) |
+| Bracket | Comfortably the old Bracket 4 (now the low end of bracket 5) | Edge of the old Brackets 4 and 5 (fast mana and 2-card combos aimed at turns 4–6; now bracket 5, toward the cEDH end) |
 
 **Recommendation: control.** Two of the reviewer's four points (synergy, the Curiosity package) only pay off
 in a Y'shtola engine deck. Her trigger wants spells of mana value 3 or more, which turbo cuts. And dropping

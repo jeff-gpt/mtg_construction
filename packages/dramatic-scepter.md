@@ -9,7 +9,7 @@
 | Needs | 3 cards plus rocks. Scepter 2 and Reversal 2 to set up, then 2 a loop |
 | Found by | Mystical: Dramatic Reversal. Enlightened: Isochron Scepter, Aetherflux Reservoir. Black tutors: any. Urza's Saga: none of them (the Saga finds 0–1 cost artifacts) |
 | Stopped by | Artifact removal. Null Rod and Collector Ouphe effects. Countering the Scepter |
-| Fits | Turbo, brackets 4–5. A deck with lots of rocks gets it nearly free |
+| Fits | Turbo, brackets 4–5 (a two-card combo). No Game Changers in the core. A deck with lots of rocks gets it nearly free |
 | Shares pieces with | Power Artifact monoliths (shared outlet: Walking Ballista); mana-positive rock packages |
 | Played in | [Grand Arbiter v1.3](../decks/grand-arbiter-b4-v1.3.md) as the main win, with Orim's Chant as a second imprint. Documented as the turbo option for [Y'shtola](../decks/yshtola-packages.md) |
 

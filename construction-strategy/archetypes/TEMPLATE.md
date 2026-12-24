@@ -5,7 +5,7 @@
 ## In one line
 <how this archetype wins, and what it does until then>
 
-## Numbers (bracket 4) ⚙️
+## Numbers (bracket 5) ⚙️
 | | Range | Evidence |
 |---|---|---|
 | Lands | | |
@@ -13,7 +13,7 @@
 | Castability target | | |
 | Target win turn | | |
 
-## Role counts (bracket 4) ⚙️
+## Role counts (bracket 5) ⚙️
 <the deck's sections, with counts, as built; overrides core §6>
 
 ## How it wins

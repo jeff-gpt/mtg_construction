@@ -23,7 +23,7 @@ For each of the 32 colour identities:
 The staples pages do not include mana rocks (Sol Ring and others are on the rocks page). They do include utility lands, which are marked "(land)".
 
 ## How the staples lists are grouped
-The top 40 of the Optimized (bracket 4) list and the top 40 of the Upgraded (bracket 3) list were merged:
+The top 40 of the Optimized (bracket 4) list and the top 40 of the Upgraded (bracket 3) list were merged. These are EDHREC's labels as fetched on 2026-12-10, before Wizards' 2026-12-14 update renumbered the brackets (see [core §1](construction-strategy/core.md#1-bracket-rules-come-first)): Optimized and cEDH are now both bracket 5, and Upgraded is now bracket 3, Clash.
 - **Core**: in both top-40s, sorted by average rank. These are the most reliable staples for the colour identity.
 - **Optimized-leaning**: only in bracket 4. These are mostly tutors, free counterspells, fast mana, Ancient Tomb and The One Ring. Many of them are on Wizards' Game Changers list, which limits how many a deck can run in brackets 1–3.
 - **Upgraded-leaning**: only in bracket 3. These are more often ramp spells, value cards and commander-themed cards.

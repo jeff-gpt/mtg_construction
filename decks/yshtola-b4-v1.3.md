@@ -1,4 +1,6 @@
-# Y'shtola, Night's Blessed: Bracket 4 (Optimized), version 1.3
+# Y'shtola, Night's Blessed: Bracket 5, version 1.3
+
+> **Bracket (re-labelled 2026-12-24):** built as the old bracket 4 (Optimized). Under [Wizards' 2026-12-14 brackets](../construction-strategy/core.md#1-bracket-rules-come-first) that is **bracket 5 (Unlimited)**: 25 Game Changers, against the new bracket 4's 6 (at most 3 of them fast mana), and the two-card Exquisite Blood combo. The `b4` in the file names is kept, so links and version history still match.
 
 > Version 1.3 answers the reviewer's first round of feedback. The direction is **grindy control** with Y'shtola as the engine. Price is ignored.
 > - Decklist: [yshtola-b4-v1.3.txt](yshtola-b4-v1.3.txt), 100 cards. Its sections are the packages.
@@ -73,7 +75,7 @@ The lower land count costs about 5 points on turn-4 Y'shtola in the simulation. 
 | Underground River | Grim Monolith | Fewer lands, more mana-positive rocks |
 | Adarkar Wastes | Mox Amber | Mox Amber works with 6 other legends (Delney, Kambal, Lotho, Sheoldred, Teferi; Y'shtola herself) |
 
-Game Changers: 22 (Grim Monolith added). Card Kingdom total: about $8,025.
+Game Changers: 22 (Grim Monolith added) on the list of the time; 25 on the 2026-12-14 list, which added Mana Drain, Mox Amber and Gemstone Caverns. Card Kingdom total: about $8,025.
 
 ## Questions for the pro (round 2)
 1. **Curiosity auras:** they lose you two cards if Y'shtola dies. Is Tandem Lookout plus one aura enough, or keep both auras?

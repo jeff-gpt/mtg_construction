@@ -9,7 +9,7 @@
 | Needs | 2 cards plus an outlet. Power Artifact {U}{U}, Grim Monolith 2 or Basalt 3 |
 | Found by | Enlightened: Power Artifact, Rings, Grim and Basalt Monolith. Black tutors: any |
 | Stopped by | Artifact or enchantment removal; Null Rod effects |
-| Fits | Turbo, brackets 4–5. The monoliths are mana-positive rocks anyway, so the package costs few extra slots |
+| Fits | Turbo, brackets 4–5 (a two-card combo). Grim Monolith is a Permanent Fast Mana Game Changer, so in bracket 4 it uses one of the 3 fast mana slots; Basalt Monolith doesn't. The monoliths are mana-positive rocks anyway, so the package costs few extra slots |
 | Shares pieces with | Dramatic Scepter (outlet); mana-positive rocks |
 | Played in | [Grand Arbiter v1.3](../decks/grand-arbiter-b4-v1.3.md) as the backup win. Grim Monolith is in [Y'shtola v1.3](../decks/yshtola-b4-v1.3.md) as ramp only |
 

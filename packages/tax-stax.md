@@ -9,7 +9,7 @@
 | Needs | 2–4 cheap pieces (2–3 mana each), down by turn 3 |
 | Found by | Few direct tutors for creatures in white and blue. Idyllic/Enlightened for enchantment taxes. Mostly drawn |
 | Stopped by | Creature wipes (most pieces are creatures); opponents who stay on cheap creature spells |
-| Fits | Stax and control, brackets 3–5. In bracket 3, Drannith Magistrate and Grand Arbiter are Game Changers |
+| Fits | Stax and control, brackets 3–5. Drannith Magistrate, Grand Arbiter, Rhystic Study and Smothering Tithe are Game Changers, which count against bracket 3's 3 and bracket 4's 6. The taxes aren't mass land denial, so they fit below bracket 5; Winter Orb-style locks added to them don't |
 | Shares pieces with | Pillow fort (taxes on attacking); taxing draw engines |
 | Played in | [Grand Arbiter v1.3](../decks/grand-arbiter-b4-v1.3.md) |
 

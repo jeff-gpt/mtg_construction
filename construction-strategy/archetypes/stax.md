@@ -1,11 +1,11 @@
 # Archetype: stax
 
-> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Grand Arbiter v1.3](../../decks/grand-arbiter-b4-v1.3.md) (Azorius, bracket 4). v1.1 re-applied the general lessons of the first Y'shtola review; v1.2 and v1.3 answered the human reviewer's notes ("more ways to break parity"; "the stax plan isn't helping you win"). Numbers marked ⚙️ rest on that one deck.
+> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Grand Arbiter v1.3](../../decks/grand-arbiter-b4-v1.3.md) (Azorius, bracket 5; built as the old bracket 4). v1.1 re-applied the general lessons of the first Y'shtola review; v1.2 and v1.3 answered the human reviewer's notes ("more ways to break parity"; "the stax plan isn't helping you win"). Numbers marked ⚙️ rest on that one deck.
 
 ## In one line
 Lock the table out of a resource your deck doesn't need, then spend that resource on a win the lock can't stop. **The lock and the win run on the same engine:** in Grand Arbiter v1.3 the lock takes lands, and both the ramp and the combo are rocks.
 
-## Numbers (bracket 4) ⚙️
+## Numbers (bracket 5) ⚙️
 | | Range | Evidence |
 |---|---|---|
 | Lands | 31–34 | Grand Arbiter v1.1: 31, the fewest that kept the castability target |
@@ -14,7 +14,7 @@ Lock the table out of a resource your deck doesn't need, then spend that resourc
 | Target win turn | 8+ | stax wins late; the combo closes |
 | Average mana value | about 2.2 | Grand Arbiter v1.3: 2.22. Lock pieces must land early |
 
-## Role counts (bracket 4) ⚙️
+## Role counts (bracket 5) ⚙️
 As built in Grand Arbiter v1.3. They override the core skeleton.
 
 | Role | Count | Note |
@@ -63,6 +63,10 @@ Rules that follow:
 - **Rocks, then commander, then the symmetric lock.** A tax the commander cancels still hits the commander himself, and everything cast before him.
 - **Symmetric mana locks are for when you're ahead on board.** Armageddon and Static Orb on turn 2 lock you too.
 - **Count the breakers like a package:** at least as many breakers as symmetric locks, and the locks shouldn't stop the win. Check them in the commander audit.
+
+## Bracket
+- **A mana lock is bracket 5 only.** Brackets 1–4 allow no mass land denial. Wizards' original examples were Armageddon, Ruination, Sunder, Winter Orb and Blood Moon, so land destruction, untap locks and land-type changers all count. Grand Arbiter v1.3 is bracket 5 for that reason alone.
+- **Stax in bracket 4** has to lock a different axis: taxes (Lodestone Golem, Grand Arbiter, Thalia), spells-per-turn locks, or hand and graveyard hate. Its win can still be a two-card combo. Count the Game Changers: Grand Arbiter, Drannith Magistrate, the fast mana and the taxing draw engines are all on the list, and only 6 are allowed. Untested.
 
 ## Commander fit
 - **Best sign:** the commander's text *is* a stax piece, or it breaks the symmetry of the deck's locks. Grand Arbiter taxes opponents and discounts your white and blue spells, so a symmetric tax becomes one-sided.

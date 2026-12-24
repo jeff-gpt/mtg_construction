@@ -12,7 +12,7 @@
 | Needs | Cards to assemble from nothing, and the mana to cast them |
 | Found by | Which tutors find each piece (Demonic, Vampiric, Imperial Seal: anything. Enlightened: artifacts and enchantments. Mystical: instants and sorceries. Worldly: creatures) |
 | Stopped by | Common answers at the table |
-| Fits | Archetypes (turbo, control, midrange, aggro, slug) and brackets. Two-card combos: not brackets 1–2; bracket 3 only late in the game |
+| Fits | Archetypes (turbo, control, midrange, aggro, slug) and brackets. Two-card combos: brackets 4–5 only. Count the package's Game Changers against bracket 4's 6 (at most 3 fast mana) |
 | Shares pieces with | Other packages using the same cards |
 | Played in | Decks in `decks/` that run it |
 

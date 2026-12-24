@@ -1,4 +1,6 @@
-# Grand Arbiter Augustin IV: Bracket 4 stax, version 1.3
+# Grand Arbiter Augustin IV: Bracket 5 stax, version 1.3
+
+> **Bracket (re-labelled 2026-12-24):** built as the old bracket 4 (Optimized). Under [Wizards' 2026-12-14 brackets](../construction-strategy/core.md#1-bracket-rules-come-first) that is **bracket 5 (Unlimited)**: 21 Game Changers (the new bracket 4 allows 6, at most 3 of them fast mana), and Armageddon, Ravages of War, Winter Orb, Static Orb and Hokori are mass land denial, which only bracket 5 allows. The `b4` in the file names is kept, so links and version history still match.
 
 > Built 2026-12-11 with [construction-strategy v3](../construction-strategy/history/v3.md), the first deck built from v3. v1.1 (2026-12-20) re-applies the first review round's general advice (see "Changes in v1.1"). v1.2 (2026-12-23) answers the human reviewer's note "include more ways to break parity" (see "Changes in v1.2"). v1.3 (2026-12-24) answers the reviewer's second note, that the stax plan wasn't helping the deck win (see "Changes in v1.3"). Price is ignored.
 > - Decklist: [grand-arbiter-b4-v1.3.txt](grand-arbiter-b4-v1.3.txt), 100 cards. Its sections are the packages.
@@ -43,7 +45,7 @@ v1.1 had one real parity breaker: the commander's discount. Apart from Winter Or
 |---|---|---|---|
 | Thalia, Guardian of Thraben | Lodestone Golem | Nonartifact spells cost 1 more | Grand Arbiter's discount cancels it on every white or blue spell, and our 20 artifacts are exempt. Thalia was the reverse: she taxed our artifacts, which no discount covers. Opponents pay 2 more for every nonartifact spell, creatures included |
 | Spelltithe Enforcer | Static Orb | Players untap at most two permanents | Sol Ring and Ancient Tomb make 2 each from two untaps; Grim and Basalt Monolith untap with their own abilities; Dramatic Reversal and Power Artifact untap outside the untap step; the commander makes our spells 1–2 cheaper. A 2.19 average mana value lives on 2–4 mana a turn, but opponents' decks don't |
-| Dovin's Veto | Armageddon | Destroy all lands | 12 ramp pieces, 9 of them nonland, survive it; Teferi's Protection phases our lands out so they survive too. It costs 3 with the discount. Bracket 4 allows mass land destruction |
+| Dovin's Veto | Armageddon | Destroy all lands | 12 ramp pieces, 9 of them nonland, survive it; Teferi's Protection phases our lands out so they survive too. It costs 3 with the discount. Bracket 5 allows mass land denial (the old bracket 4 did too) |
 
 Sequencing, now the rule for every piece:
 - **Rocks, then commander, then the lock.** Lodestone Golem taxes Grand Arbiter himself, because his discount works only on the battlefield. Cast him first.
@@ -69,7 +71,7 @@ Tested and rejected:
 
 ## Strategy steps (v3, section 8)
 1. **Bracket and commander:**
-   - **Bracket 4:** Game Changers are unlimited, and mass land destruction and two-card combos are allowed.
+   - **Bracket 4** (old numbering; now bracket 5): Game Changers are unlimited, and mass land destruction and two-card combos are allowed.
    - **Commander data:** on EDHREC (fetched 2026-12-11), Grand Arbiter has 1,631 bracket-4 decks and 258 cEDH decks. His tags: Stax 290, Control 199, Hatebears 76, Pillow Fort 51, Combo 42 and Prison 42.
 2. **Archetype: stax.**
    - **Commander-fit test:** he passes about as cleanly as possible, because his text *is* a stax piece. He taxes opponents and discounts his own spells, so symmetric taxes become one-sided.
@@ -79,7 +81,7 @@ Tested and rejected:
    - **Backup:** Power Artifact with Grim or Basalt Monolith. It shares the Ballista outlet.
    - **Tutor coverage:** every piece can be found by at least 2 tutors (table below).
 4. **Commander audit:** see the section below.
-5. **Game Changers:** 18, including the commander.
+5. **Game Changers:** 18, including the commander, on the list of the time. 21 on the 2026-12-14 list (`deck_check.py`): Mana Drain and the fast mana (Mox Opal, Mox Amber, Gemstone Caverns) joined it.
 6. **Mana:**
    - **Lands:** 31 plus 12 ramp pieces, one below v3's stax range of 32–34. The formulas say 34. The rocks, now including Mox Opal, make up the difference.
    - **Casting the commander:** castable by turn 4 in 70% of games on the play, which meets v3's target of about 70% by his mana value. 31 is the fewest lands that still hit it.

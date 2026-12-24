@@ -3,6 +3,8 @@
 > The general method: everything here applies to every deck, whatever its archetype or colours. Archetype numbers and rules are in [archetypes/](archetypes/README.md). **Where an archetype file disagrees with this one, the archetype file wins** ([precedence](README.md#precedence)). How the layers fit together: [README.md](README.md).
 >
 > Written 2026-12-20 by splitting [v3](history/v3.md). Sources are listed at the end. Numbers marked ⚙️ are working numbers from our builds, to be checked as more decks are built.
+>
+> Updated 2026-12-24: §1 and the other bracket references follow Wizards' 2026-12-14 brackets update.
 
 ## The build order
 Each step has a section below.
@@ -11,7 +13,7 @@ Each step has a section below.
 2. **Archetype** (§2): choose one, run the commander-fit test, then open the archetype's file. Write down the target win turn and castability target.
 3. **Win packages** (§3): one main and at most one backup, from the [package library](../packages/README.md) or new entries. Check tutor coverage.
 4. **Commander audit** (§4): choose engine packages and set the enabler density target.
-5. **Game Changers:** in bracket 3, choose 3. In brackets 4–5, take what the packages and roles need.
+5. **Game Changers:** in bracket 3, choose up to 3, none of them Permanent Fast Mana. In bracket 4, choose up to 6, at most 3 of them Permanent Fast Mana. In bracket 5, take what the packages and roles need.
 6. **Mana** (§5): the archetype's land range, then trade lands for mana-positive rocks, then check coloured sources with the simulator.
 7. **Roles** (§6): fill the rest to the archetype's role counts, preferring cards that fill two roles or count as enablers.
 8. **Curve and cut to 99.**
@@ -23,21 +25,29 @@ Each step has a section below.
 11. **Review** (§7).
 
 ## 1. Bracket rules come first
-Source: Wizards of the Coast, bracket updates of 2025-10-21 and 2026-02-09.
+Source: Wizards of the Coast, [Commander Brackets beta update of 2026-12-14](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026), which replaces the 2025-10-21 and 2026-02-09 rules. The brackets are still a beta, and Wizards calls them expectations for a pregame talk rather than a list of rules. This repo treats them as hard rules anyway, so a deck's bracket means the same thing every time.
 
-| Bracket | Game Changers | Game should last at least | Win conditions |
-|---|---|---|---|
-| 1 Exhibition | 0 | 9 turns | Thematic, or deliberately weak |
-| 2 Core | 0 | 8 turns | Build up slowly, visible on the board, can be stopped |
-| 3 Upgraded | up to 3 | 6 turns | "One big turn from hand", after building up resources |
-| 4 Optimized | unlimited | 4 turns | "Lethal, consistent, and fast" |
-| 5 cEDH | unlimited | any turn | Built for the competitive metagame |
+| Bracket | Game Changers | Turns of setup before losing (about) | Two-card combos | Extra turns | Mass land denial |
+|---|---|---|---|---|---|
+| 1 Exhibition | 0 | 9 | no | no more than one | no |
+| 2 Battlecruiser | 0 | 8 | no | no more than one | no |
+| 3 Clash | up to 3, none of them Permanent Fast Mana | 7 | no, at any point in the game | no more than one | no |
+| 4 High-Power | up to 6, at most 3 of them Permanent Fast Mana | 5 | yes | yes | no |
+| 5 Unlimited | unlimited | not stated | yes | yes | yes |
 
-- **Tutors:** the limit on tutors was removed in October 2025. Only the Game Changers list restricts them now.
-- **Lower-bracket limits:** brackets 1–2 allow no game-ending combos, no extra-turn chains and no mass land destruction. Bracket 3 allows no mass land destruction, no chained extra turns and no two-card combos in the early game. ⚠️ Unconfirmed: check the current Wizards formats page.
-- **Game Changers:** 53 cards, in `scripts/game_changers.txt`. ⚠️ Re-check before relying on it, because Wizards planned more changes for 2026.
-- **Banned:** Jeweled Lotus, Mana Crypt, Dockside Extortionist and Hullbreacher, among others.
-- **In bracket 3,** choosing which 3 Game Changers to take is the biggest decision in the deck.
+- **Old and new numbers.** The old brackets 4 (Optimized) and 5 (cEDH) were merged into the new **bracket 5, Unlimited**. It covers cEDH but isn't limited to it: "the strongest possible decks you can, prioritizing victory over everything", with no restrictions. The new **bracket 4, High-Power**, is carved from the top of the old bracket 3: "explosive and powerful decks that are well tuned". Brackets 2 and 3 were renamed from Core and Upgraded to Battlecruiser and Clash.
+- **Decks labelled before 2026-12-14:** "bracket 4" in older deck notes, archetype files and packages means the old Optimized bracket: unlimited Game Changers and mass land destruction allowed. That is the new bracket 5. Re-label a deck when it's next revised, and check it against the new bracket 4 if that's its target.
+- **Extra turns:** the old "no chaining extra turns" became an intent test: *"Do you intend to take more than one additional turn?"* Brackets 1–3 answer no. Wizards' rule of thumb: no more than one extra-turn card per deck.
+- **Two-card combos:** brackets 1–3 allow none. Bracket 3 lost its "before turn six" exception, so a late two-card combo no longer fits there. A combo that happens with an opponent's cards isn't barred, but Wizards suggests not winning with one by accident in brackets 1–3.
+- **Mass land denial:** allowed only in bracket 5. Armageddon, Ravages of War and Winter Orb-style locks put a deck in bracket 5.
+- **Fast mana:** "Permanent Fast Mana" is now a Game Changer category: Ancient Tomb, Chrome Mox, Gaea's Cradle, Gemstone Caverns, Grim Monolith, Lion's Eye Diamond, Mana Vault, Mishra's Workshop, Mox Amber, Mox Diamond, Mox Opal and Serra's Sanctum. Bracket 3 allows none and bracket 4 allows 3. Sol Ring isn't on the list: "every Commander deck gets a Sol Ring".
+- **Tutors:** no bracket limits tutors directly. The strongest ones are Game Changers, in the Tutors category.
+- **Game Changers:** 59 cards in five categories: Permanent Fast Mana (12), Disruption (17), Tutors (15), Resource Advantage (11) and Combo Pieces (4). They're in `scripts/game_changers.txt`, grouped by category.
+  - **Added 2026-12-14:** Griselbrand and Sylvan Primordial (both also unbanned), Entomb, Demonic Consultation, Tainted Pact, Displacer Kitten, Mana Drain, Mox Opal, Mox Amber, Gemstone Caverns.
+  - **Removed 2026-12-14:** Biorhythm, Coalition Victory, Consecrated Sphinx, Panoptic Mirror.
+  - **Next Wizards check-ins:** 2027-03-08, 2027-06-21, 2027-10-04 and 2027-12-13. Re-check the list after each one.
+- **Banned:** Jeweled Lotus, Mana Crypt, Dockside Extortionist, Hullbreacher, Iona, Shield of Emeria and Sundering Titan, among others. Griselbrand and Sylvan Primordial were [unbanned on 2026-12-14](https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026).
+- **The big decision:** in bracket 3 it's which 3 Game Changers to take, with fast mana off the table. In bracket 4 it's which 6, and which 3 fast mana pieces.
 
 ## 2. Choose the archetype
 The archetype decides the land count, how much fast mana, which packages fit, the role counts and the target turn to win. Those numbers are in the [archetype profile table](archetypes/README.md) and each archetype's file.
@@ -50,7 +60,7 @@ The archetype decides the land count, how much fast mana, which packages fit, th
   - If yes, the commander is the engine, so build around it (§4).
   - If the deck would work as well with any commander of its colours, the commander is incidental (turbo or good-stuff). That's valid in brackets 4–5, but say so.
 - **The tension to look for:** an archetype's typical cards can turn the commander off. Turbo wants the cheapest possible cards; a commander that triggers on expensive spells, on creatures dying or on combat wants something else. Each archetype file lists its own fit signals.
-- **Bracket boundaries:** some archetypes change character across brackets, for example turbo at the edge of brackets 4 and 5. The archetype files say where.
+- **Bracket boundaries:** some archetypes change character across brackets. Stax built on mass land denial can only be bracket 5. Turbo in bracket 4 has at most 3 fast mana Game Changers. The archetype files say where.
 
 ## 3. Build from packages
 A **package** is a small set of cards that does one job together: win, run an engine, or make mana.
@@ -61,7 +71,7 @@ A **package** is a small set of cards that does one job together: win, run an en
 1. **Win packages:** one main win package and at most one backup. Prefer a backup that shares pieces or tutors with the main one. The archetype file says what shape the win should take.
 2. **Every card has a reason:** each card belongs to a package or fills a role. A card that only works with a piece you've cut goes too. That's how Vito left Y'shtola v1.3.
 3. **Tutor coverage:** every win piece should be findable by at least 2 of the deck's tutors. Prefer pieces the deck's narrow tutors can find: Enlightened finds artifacts and enchantments, Mystical finds instants and sorceries.
-4. **Bracket fit:** two-card combos are out of brackets 1–2 and the early game of bracket 3. Check the combo's speed against the bracket's minimum game length.
+4. **Bracket fit:** two-card combos are out of brackets 1–3 at any point in the game. Check the combo's speed against the bracket's expected turns of setup, and count its Game Changers (Displacer Kitten, Thassa's Oracle, Underworld Breach and the fast mana are on the list).
 5. **Archetype fit:** take packages whose "Fits" line includes the deck's archetype.
 6. **Size:** a win package should cost 2–5 slots. More than that is a theme, not a package, so count it as the plan's cards instead.
 
@@ -183,9 +193,9 @@ Roles are what's left after the win, engine and mana packages are chosen. Use th
 - **EDHREC's other guidance:** a couple of recursion spells; one or two cards that hate on common strategies; ramp and interaction that ideally cost 2–4 mana.
 
 ### How the numbers change by bracket
-- **Brackets 2–3:** follow the skeleton: 37–38 lands, about 10 ramp, about 12 card draw, about 12 removal and 3–6 wipes. Bracket 3 needs a clear finisher and some protection for it.
-- **Bracket 4:** use the archetype's numbers: fewer lands, cheaper and free interaction, tutors, a compact win.
-- **Bracket 5 (cEDH):** 27–30 lands but 40–50 mana sources in total; average mana value around 1.7–2.0; tutors in place of cantrips; free interaction; a 2- to 3-card combo. Mostly fast combo, midrange or stax: EDHREC says pure control doesn't really exist in cEDH.
+- **Brackets 2–3:** follow the skeleton: 37–38 lands, about 10 ramp, about 12 card draw, about 12 removal and 3–6 wipes. Bracket 3 needs a clear finisher and some protection for it, and the finisher can't be a two-card combo.
+- **Bracket 4 (High-Power, new on 2026-12-14):** between the skeleton and the archetype files' numbers. Six Game Changers and only 3 fast mana pieces mean fewer mana-positive rocks than our decks so far, so expect more lands than the archetype files say. ⚙️ Untested: no deck built for it yet.
+- **Bracket 5 (Unlimited, the old brackets 4 and 5):** use the archetype files' numbers. Their decks were built as the old bracket 4, so they're the low end of bracket 5: fewer lands, cheaper and free interaction, tutors, a compact win. At the cEDH end: 27–30 lands but 40–50 mana sources in total; average mana value around 1.7–2.0; tutors in place of cantrips; free interaction; a 2- to 3-card combo. Mostly fast combo, midrange or stax: EDHREC says pure control doesn't really exist in cEDH.
 - **Land data points:** EDHREC 2019 average 29–31 lands plus about 4 rocks; preconstructed decks 37 or more; Bennie Smith 36 minimum; Gavin Verhey 39–40; Sam Black 40 or more in casual decks, 27–30 in cEDH.
 
 ## 7. The review loop
@@ -212,14 +222,16 @@ Each deck goes through: build, review, revise, generalise.
 
 ## Open questions
 - Check the ⚙️ archetype numbers against more decks: one per archetype, in other colour combinations.
-- Confirm the bracket rules on two-card combos, extra turns and mass land destruction from the current Wizards page.
-- Confirm the Game Changers list as of December 2026.
+- Re-check the bracket rules and Game Changers list after Wizards' 2027-03-08 check-in.
+- Find bracket-4 (High-Power) numbers: land count and fast mana with at most 3 fast mana Game Changers.
 - Get The Command Zone #658 numbers from the episode itself.
 - Find sourced numbers for archetype land counts. EDHREC's average decks, filtered by commander tag, may give them.
 - **One plan, every card serves it** (from [stax](archetypes/stax.md#one-plan-the-lock-must-feed-the-win), Grand Arbiter v1.3): write the win plan as one line, then check each package serves it. Promote to the build order once a second deck confirms it.
 
 ## Sources
 All of v2's sources, plus the Y'shtola review (2026-12-11), whose feedback is recorded in the deck notes.
+- [Wizards: Commander Brackets beta update, Dec 14 2026](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026): the current rules
+- [Wizards: Commander banned and restricted, Dec 14 2026](https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026)
 - [Wizards: Commander Brackets beta update, Oct 21 2025](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-october-21-2025)
 - [Wizards: Commander Brackets beta update, Feb 9 2026](https://magic.wizards.com/en/news/announcements/commander-brackets-beta-update-february-9-2026)
 - [The Command Zone #658 show notes](https://edhrec.com/articles/the-command-zone-commander-deckbuilding-template-for-the-new-era-the-command-zone-658-mtg-edh-magic-gathering)
