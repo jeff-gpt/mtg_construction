@@ -1,6 +1,6 @@
 # Archetype: stax
 
-> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, [Grand Arbiter v1.3](../../decks/grand-arbiter-b5-v1.3.md) (Azorius, bracket 5; built as the old bracket 4). v1.1 re-applied the general lessons of the first Y'shtola review; v1.2 and v1.3 answered the human reviewer's notes ("more ways to break parity"; "the stax plan isn't helping you win"). Numbers marked ⚙️ rest on that one deck.
+> Applies on top of [core.md](../core.md) and takes priority over it wherever they differ. Evidence: one deck, Grand Arbiter v1.3 ([list](../../decks/grand-arbiter-b5-v1.3.txt); notes kept in [v1.5's](../../decks/grand-arbiter-b5-v1.5.md) "Earlier changes"), Azorius, built as the old bracket 4. **In v1.4 that deck left this archetype for [turbo](turbo.md)**: judged against bracket 5, a long mana lock was too slow (see "Bracket 5: the lock is too slow" below). v1.1 re-applied the general lessons of the first Y'shtola review; v1.2 and v1.3 answered the human reviewer's notes ("more ways to break parity"; "the stax plan isn't helping you win"). Numbers marked ⚙️ rest on that one deck.
 
 ## In one line
 Lock the table out of a resource your deck doesn't need, then spend that resource on a win the lock can't stop. **The lock and the win run on the same engine:** in Grand Arbiter v1.3 the lock takes lands, and both the ramp and the combo are rocks.
@@ -43,6 +43,13 @@ From Grand Arbiter v1.2 → v1.3. The reviewer's note: *"there are combos to end
 - **Each card should do two jobs from the plan.** In v1.3 a rock is ramp, lock breaker and combo mana; Tribute Mage finds Isochron Scepter, Grim Monolith or Winter Orb.
 - **Cut hate pieces that only stop opponents.** Drannith Magistrate, Aven Mindcensor and Rest in Peace answered specific strategies but did nothing for the plan. The main lock already slows every opposing plan.
 - **Test:** for each non-land card, say which step of the one-line plan it serves. If it serves none, it's a cut.
+
+## Bracket 5: the lock is too slow
+From the Grand Arbiter v1.4 critique, three reviewers judging v1.3 against bracket 5, where tuned decks win on turns 2–5.
+- **A lock that takes 3 turns and 10 mana to assemble loses to a table that wins on turn 4.** v1.3 needed the commander, Lodestone Golem and an Orb before it started tutoring; its combo needed 4 mana.
+- **Land locks don't break parity against tuned decks,** which run 10–15 rocks and dorks. Against them, Lavinia after a land wipe and locks on artifacts (Karn, the Great Creator; Blind Obedience; Static Orb) are what bite.
+- **So in bracket 5, either:** build a hard prison that lands on turns 1–2 off fast mana and doesn't need the commander first, or make the locks protect a fast combo, which is the [turbo](turbo.md) archetype. Grand Arbiter chose turbo.
+- **The numbers below are from v1.3** and fit the slower end of bracket 5 at best.
 
 ## Break parity
 The core idea of stax: **play locks that hit everyone, and build the deck so they hit you least.** A one-sided piece (Drannith Magistrate, Aven Mindcensor) is fine, but there's nothing to break. The strongest pieces are symmetric ones the deck is built to ignore. For every symmetric lock, name what in the list breaks it; if nothing does, it's an anti-synergy, not a lock.

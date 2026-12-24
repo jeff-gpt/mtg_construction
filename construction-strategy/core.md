@@ -226,7 +226,7 @@ Each deck goes through: build, review, revise, generalise.
 - Find bracket-4 (High-Power) numbers: land count and fast mana with at most 3 fast mana Game Changers.
 - Get The Command Zone #658 numbers from the episode itself.
 - Find sourced numbers for archetype land counts. EDHREC's average decks, filtered by commander tag, may give them.
-- **One plan, every card serves it** (from [stax](archetypes/stax.md#one-plan-the-lock-must-feed-the-win), Grand Arbiter v1.3): write the win plan as one line, then check each package serves it. Promote to the build order once a second deck confirms it.
+- **One plan, every card serves it** (from [stax](archetypes/stax.md#one-plan-the-lock-must-feed-the-win), Grand Arbiter v1.3; applied again in v1.4's turbo rebuild and v1.5's blind test, where every card had to be given a job in a piloting guide; see [turbo § the blind test](archetypes/turbo.md#testing-a-decks-cohesion-the-blind-test)): write the win plan as one line, then check each package serves it. Promote to the build order once a second deck confirms it.
 
 ## Sources
 All of v2's sources, plus the Y'shtola review (2026-12-11), whose feedback is recorded in the deck notes.

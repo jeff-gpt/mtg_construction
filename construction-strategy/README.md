@@ -105,7 +105,7 @@ Grand Arbiter Augustin IV, Azorius, is the deck that shaped most of this process
   - "The stax plan isn't helping you win" gave the rule that the lock must feed the win, and "one plan, every card serves it".
 - **Critique against the new bracket 5:** the mana lock took three turns while tables win in four, so the deck was rebuilt as turbo with cheap one-sided locks.
 - **Blind test:** a reviewer with only the list and the piloting guide scored that version 5/10. The leftover symmetric stax and a weak third combo pulled against the plan, and the guide had rules errors.
-- **Next version:** cuts both, and fixes the guide.
+- **v1.5:** cut both and fixed the guide; a second blind test scored it 6/10. Its [notes](../decks/grand-arbiter-b5-v1.5.md) and [piloting guide](../decks/grand-arbiter-b5-v1.5-pilot.md) are the current state, and [turbo.md](archetypes/turbo.md) holds the lessons.
 
 ## Versions of the strategy
 - **Core v4** (2026-12-20): v3 split into a general core and archetype files. Nothing was dropped; archetype-specific rules moved to their archetype.

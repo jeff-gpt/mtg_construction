@@ -43,7 +43,7 @@ Updated by the skill's step 6. A saturated commander is only reopened for a chan
 | Commander | Deck version researched | Status | Notes |
 |---|---|---|---|
 | Y'shtola, Night's Blessed | v1.2 | saturated (2026-12-11, card pool to December 2026) | Full pass via the blind back-test; it stopped on saturation. Untested leftovers are in the backlog |
-| Grand Arbiter Augustin IV | v1.3 | open | Not yet researched |
+| Grand Arbiter Augustin IV | v1.5 | open | Not yet researched. v1.4 and v1.5 came from a critique and a blind test, recorded in the deck notes, not research passes |
 
 ## Finding statuses
 - **candidate:** generated, not yet compared

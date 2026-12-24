@@ -1,0 +1,121 @@
+# Commander
+1 Grand Arbiter Augustin IV (dis) 112
+
+# Dramatic Scepter (6)
+1 Isochron Scepter (mrd) 188
+1 Dramatic Reversal (p30a) 24
+1 Orim's Chant (pls) 11
+1 Silence
+1 Walking Ballista (aer) 181
+1 Aetherflux Reservoir (brr) 2
+
+# Monolith combos (5)
+1 Power Artifact (atq) 11
+1 Rings of Brighthearth
+1 Grim Monolith (ulg) 126
+1 Basalt Monolith (lea) 231
+1 Thran Dynamo
+
+# Early lock (8)
+1 Lavinia, Azorius Renegade (tsr) 380
+1 Thalia, Heretic Cathar (inr) 351
+1 Drannith Magistrate
+1 Ranger-Captain of Eos (h1r) 5
+1 Blind Obedience
+1 Winter Orb (lea) 275
+1 Karn, the Great Creator
+1 Armageddon (por) 5
+
+# Tutors (9)
+1 Trinket Mage (tsr) 320
+1 Tribute Mage (h1r) 10
+1 Trophy Mage (aer) 48
+1 Enlightened Tutor (mir) 14
+1 Mystical Tutor (mir) 80
+1 Merchant Scroll
+1 Muddle the Mixture
+1 Fabricate (mrd) 35
+1 Spellseeker (bbd) 41
+
+# Card advantage (9)
+1 Rhystic Study (pcy) 45
+1 Mystic Remora (ice) 87
+1 Esper Sentinel (h2r) 2
+1 The One Ring (ltr) 246
+1 Narset, Parter of Veils (sld) 1041
+1 Preordain (brc) 92
+1 Brainstorm (ice) 61
+1 Ponder (tsr) 315
+1 Sensei's Divining Top (chk) 268
+
+# Ramp (12)
+1 Sol Ring (sld) 1074
+1 Mana Vault (lea) 259
+1 Chrome Mox (slc) 2003
+1 Mox Diamond (sth) 138
+1 Mox Amber (brr) 35
+1 Mox Opal (sld) 1072
+1 Lotus Petal (tmp) 294
+1 Arcane Signet (sld) 589
+1 Talisman of Progress (sld) 1052
+1 Azorius Signet
+1 Fellwar Stone (sld) 286
+1 Smothering Tithe (rna) 22
+
+# Counterspells (9)
+1 Force of Will (all) 28
+1 Force of Negation (h1r) 9
+1 Fierce Guardianship (c20) 35
+1 Pact of Negation (fut) 42
+1 Mana Drain (leg) 65
+1 Counterspell (7ed) 67★
+1 Swan Song (ths) 65
+1 Flusterstorm
+1 Mindbreak Trap
+
+# Removal (7)
+1 Swords to Plowshares (lea) 40
+1 Fateful Absence
+1 Teferi, Time Raveler (sld) 252
+1 Generous Gift (h1r) 2
+1 Council's Judgment (cns) 16
+1 Prismatic Ending (mh2) 384
+1 Cyclonic Rift (rvr) 313
+
+# Protection and hate (3)
+1 Teferi's Protection (c17) 8
+1 Grand Abolisher (m12) 19
+1 Grafdigger's Cage
+
+# Lands (31)
+1 Tundra (lea) 284
+1 Hallowed Fountain (rvr) 404
+1 Flooded Strand (ons) 316
+1 Polluted Delta (ons) 321
+1 Windswept Heath (ons) 328
+1 Marsh Flats (mh2) 437
+1 Scalding Tarn (mh2) 439
+1 Arid Mesa (mh2) 436
+1 Misty Rainforest (mh2) 438
+1 Command Tower (brc) 178
+1 City of Brass (arn) 71
+1 Mana Confluence (jou) 163
+1 Adarkar Wastes (7ed) 325★
+1 Glacial Fortress (m10) 226
+1 Sea of Clouds (bbd) 84
+1 Deserted Beach (mid) 260
+1 Gemstone Caverns (tsp) 274
+1 Otawara, Soaring City (neo) 271
+1 Eiganjo, Seat of the Empire (neo) 268
+1 Ancient Tomb (tmp) 315
+1 Urza's Saga (mh2) 259
+1 Exotic Orchard
+1 Floodfarm Verge (dsk) 259
+1 Island (ody) 338
+1 Island (7ed) 333★
+1 Island (pal03) 2
+1 Island (palp) 12
+1 Plains (usg) 331
+1 Plains (usg) 332
+1 Plains (usg) 333
+1 Plains (ody) 334
