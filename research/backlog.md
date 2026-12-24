@@ -34,4 +34,4 @@
 ## Tooling to build
 - [ ] `scripts/hook_search.py`: Scryfall search for each hook, within a colour identity, least popular first (Scryfall's `edhrec_rank`).
 - [ ] `scripts/combo_graph.py`: tag each card with the events it causes and triggers on, from its rules text; find loops (combos) and chains (engines); check against Commander Spellbook.
-- [ ] **Package assembly simulation:** now the general goldfish simulator, `scripts/goldfish.py` (plan and status in `scripts/goldfish_lib/README.md`). Phase 3's `assembled` goal makes step 4's comparisons numerical.
+- [ ] **Package assembly simulation** (extend `scripts/mana_sim.py`): how often a package is assembled by each turn, counting draws, tutors and mana. It makes step 4's comparisons numerical.

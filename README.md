@@ -28,6 +28,6 @@ Research into new ways to play and win, kept separate from the strategy: [resear
 
 ## Decks
 - [Y'shtola, Night's Blessed — Bracket 4, v1.3](decks/yshtola-b4-v1.3.md) ([list](decks/yshtola-b4-v1.3.txt); [packages](decks/yshtola-packages.md); earlier lists kept for comparison)
-- [Grand Arbiter Augustin IV — Bracket 4 stax, v1.1](decks/grand-arbiter-b4-v1.1.md) ([list](decks/grand-arbiter-b4-v1.1.txt))
+- [Grand Arbiter Augustin IV — Bracket 4 stax, v1.3](decks/grand-arbiter-b4-v1.3.md) ([list](decks/grand-arbiter-b4-v1.3.txt))
 
 Check a list with `/usr/bin/python3 scripts/deck_check.py decks/<deck>.txt` (legality, Game Changers, curve, price) and `/usr/bin/python3 scripts/mana_sim.py decks/<deck>.txt` (coloured sources, land-count formulas, casting simulation). Build a card page with an Archidekt export button: `/usr/bin/python3 scripts/build_deck_html.py decks/<deck>.txt` (writes `data/deck-<deck>.html`); plain Archidekt text: `scripts/to_archidekt.py`.

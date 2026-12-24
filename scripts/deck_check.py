@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Check a Commander decklist: size, singleton, legality, colour identity, Game Changers, curve and price.
 
-Decklist format: one card per line as "1 Card Name". Lines starting with "#" are section headings;
+Decklist format: one card per line as "1 Card Name", optionally followed by a printing,
+"1 Card Name (set) collector-number", which parse() drops (to_archidekt.py keeps it). Lines starting with "#" are section headings;
 the card under "# Commander" is the commander. Blank lines are ignored.
 
 usage: /usr/bin/python3 scripts/deck_check.py decks/<deck>.txt
@@ -29,7 +30,8 @@ def parse(path):
         m = re.match(r"^(\d+)\s+(.+)$", line)
         if not m:
             sys.exit(f"bad line: {line}")
-        cards.append((section, int(m.group(1)), m.group(2).strip()))
+        name = re.sub(r"\s+\([a-z0-9]+\)\s+\S+$", "", m.group(2).strip())  # drop "(set) number"
+        cards.append((section, int(m.group(1)), name))
     return cards
 
 

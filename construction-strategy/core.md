@@ -216,6 +216,7 @@ Each deck goes through: build, review, revise, generalise.
 - Confirm the Game Changers list as of December 2026.
 - Get The Command Zone #658 numbers from the episode itself.
 - Find sourced numbers for archetype land counts. EDHREC's average decks, filtered by commander tag, may give them.
+- **One plan, every card serves it** (from [stax](archetypes/stax.md#one-plan-the-lock-must-feed-the-win), Grand Arbiter v1.3): write the win plan as one line, then check each package serves it. Promote to the build order once a second deck confirms it.
 
 ## Sources
 All of v2's sources, plus the Y'shtola review (2026-12-11), whose feedback is recorded in the deck notes.

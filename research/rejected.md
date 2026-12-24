@@ -30,4 +30,9 @@ Check this file before researching, so nothing is tested twice without a reason.
 | 2026-12-11 | Small drain/draw engines (Psychosis Crawler, Queza, Gixian Puppeteer, Kang, Sygg, Indulging Patrician, Lunar Convocation) | Y'shtola v1.2 back-test | Small, no loop; her own end-step draw already covers Sygg's job | — |
 | 2026-12-20 | Vryn Wingmare | Grand Arbiter v1.1 | Worse for this deck: a second copy of Thalia's tax on the deck's 20 artifacts, at 3 mana; replaced by Ranger-Captain of Eos | the deck drops most of its artifacts |
 | 2026-12-20 | Monologue Tax | Grand Arbiter v1.1 | Pays only on an opponent's second spell each turn, which the stax pieces suppress | a non-stax Azorius control build |
+| 2026-12-23 | Thalia, Guardian of Thraben | Grand Arbiter v1.2 | Taxes the deck's own artifacts; Lodestone Golem taxes opponents' creatures too and skips them | the deck drops most of its artifacts |
+| 2026-12-23 | Spelltithe Enforcer | Grand Arbiter v1.2 | A one-sided tax with nothing to break; the slot went to Static Orb, a symmetric lock the rocks break | — |
+| 2026-12-23 | Back to Basics | Grand Arbiter v1.2 | 23 nonbasic lands, Tundra and Hallowed Fountain included: it would lock this deck too | a basics-heavy manabase rebuild |
+| 2026-12-24 | Drannith Magistrate, Aven Mindcensor, Rest in Peace | Grand Arbiter v1.3 | Hate pieces that only stop opponents' strategies; they don't serve the plan (mana lock into rock combo). Replaced by the artifact mages | the mana lock proves too weak against opposing combos |
+| 2026-12-24 | Windborn Muse, Fact or Fiction | Grand Arbiter v1.3 | A fourth attack tax and a 4-mana draw spell; the slots went to Ravages of War and Hokori | — |
 | 2026-12-20 | Fellwar Stone or Arcane Signet → Mox Opal | Grand Arbiter v1.1 | Simulated turn-4 casting fell to 67–69%: in Azorius the 2-mana rocks supply colour the colourless fast mana doesn't. Opal replaced a land instead | — |
