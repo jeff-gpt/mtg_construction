@@ -28,6 +28,9 @@ def convert(path):
         if not m:
             continue
         qty, card = m.groups()
+        # Scryfall marks some foil-only printings with a star ("67★");
+        # Archidekt's importer doesn't accept it, so use its foil tag.
+        card = re.sub(r"\) (\S+?)★$", r") \1 *F*", card)
         if category == "Commander":
             tag = "[Commander{top}]"
         elif category:

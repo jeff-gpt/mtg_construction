@@ -52,8 +52,8 @@
 1 Lotus Petal (tmp) 294
 1 Arcane Signet (sld) 589
 1 Talisman of Progress (sld) 1052
-1 Azorius Signet
-1 Fellwar Stone (sld) 286
+1 Azorius Signet (sld) 286
+1 Fellwar Stone (drk) 102
 1 Mind Stone
 1 Smothering Tithe (rna) 22
 
