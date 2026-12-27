@@ -11,23 +11,23 @@
 1 Power Artifact (atq) 11
 1 Grim Monolith (ulg) 126
 1 Basalt Monolith (lea) 231
-1 Thran Dynamo
+1 Thran Dynamo (uds) 139
 
 # Early lock (6)
 1 Lavinia, Azorius Renegade (tsr) 380
 1 Thalia, Heretic Cathar (inr) 351
-1 Drannith Magistrate
+1 Drannith Magistrate (iko) 11
 1 Ranger-Captain of Eos (h1r) 5
-1 Blind Obedience
-1 Karn, the Great Creator
+1 Blind Obedience (rvr) 303
+1 Karn, the Great Creator (sld) 253
 
 # Tutors (9)
 1 Trinket Mage (tsr) 320
 1 Tribute Mage (h1r) 10
 1 Enlightened Tutor (mir) 14
 1 Mystical Tutor (mir) 80
-1 Merchant Scroll
-1 Muddle the Mixture
+1 Merchant Scroll (hml) 33
+1 Muddle the Mixture (rvr) 315
 1 Idyllic Tutor (mor) 12
 1 Fabricate (mrd) 35
 1 Spellseeker (bbd) 41
@@ -54,7 +54,7 @@
 1 Talisman of Progress (sld) 1052
 1 Azorius Signet (sld) 286
 1 Fellwar Stone (drk) 102
-1 Mind Stone
+1 Mind Stone (wth) 153
 1 Smothering Tithe (rna) 22
 
 # Counterspells (11)
@@ -65,14 +65,14 @@
 1 Mana Drain (leg) 65
 1 Counterspell (7ed) 67★
 1 Swan Song (ths) 65
-1 Flusterstorm
-1 Mindbreak Trap
-1 Mental Misstep
-1 Spell Pierce
+1 Flusterstorm (mh3) 496
+1 Mindbreak Trap (zen) 57
+1 Mental Misstep (pewk) 2023a
+1 Spell Pierce (zen) 67
 
 # Removal (7)
 1 Swords to Plowshares (lea) 40
-1 Fateful Absence
+1 Fateful Absence (mid) 18
 1 Teferi, Time Raveler (sld) 252
 1 Generous Gift (h1r) 2
 1 Council's Judgment (cns) 16
@@ -80,12 +80,12 @@
 1 Cyclonic Rift (rvr) 313
 
 # Protection and hate (6)
-1 Silence
+1 Silence (tsr) 302
 1 Orim's Chant (pls) 11
 1 Grand Abolisher (m12) 19
-1 Tishana's Tidebinder
+1 Tishana's Tidebinder (lci) 81
 1 Teferi's Protection (c17) 8
-1 Grafdigger's Cage
+1 Grafdigger's Cage (dka) 149
 
 # Lands (31)
 1 Tundra (lea) 284
@@ -118,4 +118,4 @@
 1 Plains (usg) 332
 1 Plains (usg) 333
 1 Plains (ody) 334
-1 Reflecting Pool
+1 Reflecting Pool (tmp) 322

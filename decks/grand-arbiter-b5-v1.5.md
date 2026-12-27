@@ -112,7 +112,12 @@ Commander Spellbook (find-my-combos, 2026-12-24): combo A, and Power Artifact on
 - **Rocks:** 14 mana sources besides lands: 11 in Ramp (Smothering Tithe aside), plus Grim, Basalt and Thran Dynamo; Mana Vault and the monoliths make 3 each.
 
 ## Proxy printings
-Printings from v1.3 are kept where the card stayed. New cards since v1.4 have none chosen yet.
+Every card has a printing, chosen by v1.3's rules: old border wherever a printing exists, otherwise painted art in the oldest frame available, and no borderless, showcase or crossover art. That's 70 old-border cards and 30 without one.
+
+- **Kept from v1.3:** every card that stayed.
+- **Old border, added in v1.4–v1.5 (10):** Thran Dynamo, Merchant Scroll, Mind Stone and Reflecting Pool from their original printings (Urza's Destiny, Homelands, Weatherlight, Tempest); Blind Obedience and Muddle the Mixture from Ravnica Remastered's retro frame; Silence (Time Spiral Remastered), Flusterstorm (Modern Horizons 3), Karn, the Great Creator (Secret Lair, Mark Zug) and Mental Misstep (Eternal Weekend 2023 promo, Kai Carpenter).
+- **No old-border printing (6):** the 2003 frame for Mindbreak Trap and Spell Pierce (Zendikar) and Grafdigger's Cage (Dark Ascension); otherwise the original printing: Drannith Magistrate (Ikoria), Fateful Absence (Midnight Hunt), Tishana's Tidebinder (Lost Caverns of Ixalan).
+- **7th Edition foils** (Counterspell, Adarkar Wastes, Island) export with Archidekt's `*F*` tag; Archidekt may show the white-bordered picture.
 
 ## Questions for the reviewer
 1. **Cohesion:** does every card now serve "win, don't lose first, or protect the combo turn"? The blind test will be re-run on v1.5.
