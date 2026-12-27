@@ -74,7 +74,7 @@ def parse(path):
         m = re.match(r"^(\d+)\s+(.+)$", line)
         if not m:
             sys.exit(f"bad line: {line}")
-        name = re.sub(r"\s+\([a-z0-9]+\)\s+\S+$", "", m.group(2).strip())  # drop "(set) number"
+        name = re.sub(r"\s+\([a-z0-9]+\)\s+\S+(?:\s+\*F\*)?$", "", m.group(2).strip())  # drop "(set) number [*F*]"
         cards.append((section, int(m.group(1)), name))
     return cards
 

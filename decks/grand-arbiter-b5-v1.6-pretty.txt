@@ -1,0 +1,121 @@
+# Commander
+1 Grand Arbiter Augustin IV (dis) 112 *F*
+
+# Dramatic Scepter (4)
+1 Isochron Scepter (f08) 11 *F*
+1 Dramatic Reversal (sld) 1083 *F*
+1 Walking Ballista (pip) 880 *F*
+1 Aetherflux Reservoir (brr) 65 *F*
+
+# Power Artifact monoliths (4)
+1 Power Artifact (atq) 11
+1 Grim Monolith (ulg) 126 *F*
+1 Basalt Monolith (lea) 231
+1 Thran Dynamo (uds) 139 *F*
+
+# Early lock (6)
+1 Lavinia, Azorius Renegade (rvr) 370z *F*
+1 Thalia, Heretic Cathar (slc) 2016 *F*
+1 Drannith Magistrate (iko) 314 *F*
+1 Ranger-Captain of Eos (fca) 2 *F*
+1 Blind Obedience (rvr) 303z *F*
+1 Karn, the Great Creator (pwar) 1s *F*
+
+# Tutors (9)
+1 Trinket Mage (tsr) 320 *F*
+1 Tribute Mage (mh1) 73 *F*
+1 Enlightened Tutor (pal00) 6 *F*
+1 Mystical Tutor (sld) 334 *F*
+1 Merchant Scroll (8ed) 91 *F*
+1 Muddle the Mixture (rav) 60 *F*
+1 Idyllic Tutor (mor) 12 *F*
+1 Fabricate (sld) 7118
+1 Spellseeker (j20) 3 *F*
+
+# Card advantage (9)
+1 Rhystic Study (wot) 91 *F*
+1 Mystic Remora (sld) 406 *F*
+1 Esper Sentinel (pmh2) 12s *F*
+1 The One Ring (ltr) 748 *F*
+1 Narset, Parter of Veils (pwar) 61s *F*
+1 Preordain (soa) 151 *F*
+1 Brainstorm (mmq) 61 *F*
+1 Ponder (tsr) 315 *F*
+1 Sensei's Divining Top (chk) 268 *F*
+
+# Ramp (12)
+1 Sol Ring (ltc) 410z *F*
+1 Mana Vault (sld) 796 *F*
+1 Chrome Mox (mps) 9 *F*
+1 Mox Diamond (v10) 10 *F*
+1 Mox Opal (mps) 19 *F*
+1 Lotus Petal (mps) 15 *F*
+1 Arcane Signet (pip) 884 *F*
+1 Talisman of Progress (sld) 1052 *F*
+1 Azorius Signet (sld) 286 *F*
+1 Fellwar Stone (9ed) 297 *F*
+1 Mind Stone (mbc) 76 *F*
+1 Smothering Tithe (wot) 87 *F*
+
+# Counterspells (11)
+1 Force of Will (soa) 149 *F*
+1 Force of Negation (rfin) J1
+1 Fierce Guardianship (cmm) 489 *F*
+1 Pact of Negation (mp2) 16 *F*
+1 Mana Drain (otp) 67 *F*
+1 Counterspell (leb) 55
+1 Swan Song (ths) 65 *F*
+1 Flusterstorm (soa) 148 *F*
+1 Mindbreak Trap (otp) 68 *F*
+1 Mental Misstep (pmei) 2023-1 *F*
+1 Spell Pierce (mp2) 17 *F*
+
+# Removal (7)
+1 Swords to Plowshares (sld) 713
+1 Fateful Absence (dbl) 18 *F*
+1 Teferi, Time Raveler (pwar) 221s *F*
+1 Generous Gift (sld) 369 *F*
+1 Council's Judgment (sld) 7041 *F*
+1 Prismatic Ending (pf26) 3 *F*
+1 Cyclonic Rift (rvr) 313z *F*
+
+# Protection and hate (6)
+1 Silence (tsr) 302 *F*
+1 Orim's Chant (pls) 11 *F*
+1 Grand Abolisher (cmm) 460 *F*
+1 Tishana's Tidebinder (plci) 81s *F*
+1 Teferi's Protection (sta) 74 *F*
+1 Grafdigger's Cage (mb2) 222 *F*
+
+# Lands (31)
+1 Tundra (2ed) 285
+1 Hallowed Fountain (dis) 174 *F*
+1 Flooded Strand (ons) 316 *F*
+1 Polluted Delta (ons) 321 *F*
+1 Windswept Heath (ons) 328 *F*
+1 Marsh Flats (spg) 115 *F*
+1 Scalding Tarn (spg) 117 *F*
+1 Arid Mesa (spg) 114 *F*
+1 Misty Rainforest (spg) 116 *F*
+1 Command Tower (pip) 888 *F*
+1 City of Brass (7ed) 327 *F*
+1 Mana Confluence (eos) 160 *F*
+1 Adarkar Wastes (7ed) 325 *F*
+1 Glacial Fortress (sld) 456 *F*
+1 Sea of Clouds (bbd) 84 *F*
+1 Deserted Beach (dbl) 260 *F*
+1 Gemstone Caverns (eos) 151 *F*
+1 Otawara, Soaring City (neo) 414 *F*
+1 Eiganjo, Seat of the Empire (neo) 413 *F*
+1 Ancient Tomb (eos) 136 *F*
+1 Urza's Saga (slc) 48 *F*
+1 Floodfarm Verge (dsk) 330 *F*
+1 Island (pgru) 2
+1 Island (pgru) 2
+1 Island (pgru) 2
+1 Island (pgru) 2
+1 Plains (pgru) 1
+1 Plains (pgru) 1
+1 Plains (pgru) 1
+1 Plains (pgru) 1
+1 Reflecting Pool (eos) 171 *F*

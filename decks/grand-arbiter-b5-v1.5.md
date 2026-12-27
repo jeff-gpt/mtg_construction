@@ -119,6 +119,8 @@ Every card has a printing, chosen by v1.3's rules: old border wherever a printin
 - **No old-border printing (6):** the 2003 frame for Mindbreak Trap and Spell Pierce (Zendikar) and Grafdigger's Cage (Dark Ascension); otherwise the original printing: Drannith Magistrate (Ikoria), Fateful Absence (Midnight Hunt), Tishana's Tidebinder (Lost Caverns of Ixalan).
 - **7th Edition foils** (Counterspell, Adarkar Wastes, Island) export with Archidekt's `*F*` tag; Archidekt may show the white-bordered picture.
 
+**v1.6-pretty** ([list](grand-arbiter-b5-v1.6-pretty.txt), [Archidekt](grand-arbiter-b5-v1.6-pretty.archidekt.txt)) is the same 100 cards, each in its most expensive paper printing by Scryfall's USD prices (2026-12-27 bulk data; non-foil, foil or etched). Left out: gold border, Collector's Edition, 30th Anniversary Edition, oversized and memorabilia. About $57,000. Scryfall has no price for some Alpha and Beta cards, so a few picks (Tundra from Unlimited) aren't the true top printing.
+
 ## Questions for the reviewer
 1. **Cohesion:** does every card now serve "win, don't lose first, or protect the combo turn"? The blind test will be re-run on v1.5.
 2. **Locks:** six one-sided locks. Enough against cEDH, or should one become a counter?
